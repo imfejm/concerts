@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01T22:49:29.164126+00:00",
-  "count": 1384,
+  "updated": "2026-12-03T03:58:52.908768+00:00",
+  "count": 1325,
   "events": [
     {
       "title": "The Opening Party 2027",
@@ -233,13 +233,13 @@
       "genre": "jazz"
     },
     {
-      "title": "Klub zadán",
+      "title": "Miroslav Hloucal Quartet",
       "date": "13.01.2026",
-      "time": "19:00",
+      "time": "20:00",
       "venue": "Jazz Dock",
       "category": "hudba",
-      "url": "https://www.jazzdock.cz/cs/koncert/klub-zadan-344",
-      "image": "https://www.jazzdock.cz/media/cache/middle/uploads/images/interpreter/JAZZ%20DOCK%20nocni_foto_1200x900.webp",
+      "url": "https://www.jazzdock.cz/cs/koncert/miroslav-hloucal-quartet-8",
+      "image": "https://www.jazzdock.cz/media/cache/middle/uploads/images/interpreter/miroslav-hloucal-quartet-6630cea6c4fe0104893939.webp",
       "genre": "jazz"
     },
     {
@@ -273,16 +273,6 @@
       "genre": ""
     },
     {
-      "title": "ADONXS - DEATH OF A POP STAR TOUR",
-      "date": "15.01.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41150&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "https://palacakropolis.cz/images/photos/0026/6402/01_IMAGE_web_hp.jpg",
-      "genre": ""
-    },
-    {
       "title": "Klub zadán",
       "date": "15.01.2026",
       "time": "19:00",
@@ -303,14 +293,14 @@
       "genre": ""
     },
     {
-      "title": "UNITED FOR UKRAINE #6",
+      "title": "Open Call: Residencia de dramaturgia contemporánea en Praga",
       "date": "16.01.2026",
       "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41503&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "https://palacakropolis.cz/images/photos/0026/7351/unitedforukraine_2027_2_web_hp.jpg",
-      "genre": ""
+      "venue": "MeetFactory",
+      "category": "ostatní",
+      "url": "https://meetfactory.cz/cs/program/detail/open-call-residencia-de-dramaturgia-contemporanea-en-praga",
+      "image": "https://meetfactory.cz/media/images/rescaled/26_3_5_Anika_MeetFactory_Libor_Galia_27-320x426.jpg",
+      "genre": "experimental"
     },
     {
       "title": "Petr Kalfus Trio",
@@ -369,7 +359,7 @@
       "venue": "Jazz Dock",
       "category": "hudba",
       "url": "https://www.jazzdock.cz/cs/koncert/jazz-dock-orchestra-94",
-      "image": "https://www.jazzdock.cz/media/cache/middle/uploads/images/event/jazzdock-orchestra-upoutavka-leden-2027-6b094c7a0c558287576129.webp",
+      "image": "https://www.jazzdock.cz/media/cache/middle/uploads/images/event/jazzdock-orchestra-upoutavka-leden-2027-oprava-6b10456653836384514652.webp",
       "genre": "jazz"
     },
     {
@@ -463,16 +453,6 @@
       "genre": ""
     },
     {
-      "title": "SPITFIRE COMPANY & PAST CANCEL",
-      "date": "23.01.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41458&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
-    },
-    {
       "title": "Jan Andr & The Track Inspection",
       "date": "23.01.2026",
       "time": "19:00",
@@ -491,16 +471,6 @@
       "url": "https://www.jazzdock.cz/cs/koncert/le-chavendar-1-2",
       "image": "https://www.jazzdock.cz/media/cache/middle/uploads/images/interpreter/le-chavendar-6acde92fe8a18290076888.webp",
       "genre": "world music, jazz"
-    },
-    {
-      "title": "TANEČNÍ STUDIO LIGHT ŽIRAFY NETANČÍ",
-      "date": "24.01.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41182&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
     },
     {
       "title": "CATCH YOUR BREATH (US)",
@@ -533,16 +503,6 @@
       "genre": "indie pop, indie, pop, jazz"
     },
     {
-      "title": "TANEČNÍ STUDIO LIGHT ŽIRAFY NETANČÍ",
-      "date": "25.01.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41183&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
-    },
-    {
       "title": "MICO (CA)",
       "date": "25.01.2026",
       "time": "",
@@ -571,16 +531,6 @@
       "url": "https://www.jazzdock.cz/cs/koncert/petra-ernyei-quintet-2",
       "image": "https://www.jazzdock.cz/media/cache/middle/uploads/images/interpreter/img-2937-6b04775936a40333763155.webp",
       "genre": "jazz"
-    },
-    {
-      "title": "TANTEHORSE S(t)IGMA",
-      "date": "26.01.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41184&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
     },
     {
       "title": "Klub zadán",
@@ -653,16 +603,6 @@
       "genre": ""
     },
     {
-      "title": "TANTEHORSE S(t)IGMA",
-      "date": "29.01.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41639&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
-    },
-    {
       "title": "ADAM BEYER (SE)",
       "date": "29.01.2026",
       "time": "",
@@ -679,7 +619,7 @@
       "venue": "Jazz Dock",
       "category": "hudba",
       "url": "https://www.jazzdock.cz/cs/koncert/frantisek-uhlir-team-ft-andy-schofield-4",
-      "image": "https://www.jazzdock.cz/media/cache/middle/uploads/images/interpreter/frantisek-uhlir-team-feat-andy-schofield-uk-689c4e35b2a16421697687.webp",
+      "image": "https://www.jazzdock.cz/media/cache/middle/uploads/images/interpreter/frantisek-uhlir-team-feat-andy-schofield-uk-foto-by-miroslav-novy-6b101ab442e2c693463741.webp",
       "genre": "jazz"
     },
     {
@@ -700,16 +640,6 @@
       "category": "hudba",
       "url": "https://musicbar.cz/cs/program/pop-80s-90s-video-party-dj-jirka-neumann-969/",
       "image": "https://static.goout.cloud/musicbarcz/2021/08/a599cfe1-1920x1080-80s-lmb21_300-300x300.jpg",
-      "genre": ""
-    },
-    {
-      "title": "MIŘENKA ČECHOVÁ & SPITFIRE COMPANY BALETKY",
-      "date": "30.01.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41616&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
       "genre": ""
     },
     {
@@ -743,16 +673,6 @@
       "genre": ""
     },
     {
-      "title": "SPITFIRE COMPANY DVACETJEDNA",
-      "date": "31.01.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41186&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
-    },
-    {
       "title": "Dixieland MessengersNedělní Dixie",
       "date": "31.01.2026",
       "time": "16:00",
@@ -783,16 +703,6 @@
       "genre": "jazz"
     },
     {
-      "title": "TANTEHORSE IRIS",
-      "date": "02.02.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41188&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
-    },
-    {
       "title": "Lenka Nová",
       "date": "02.02.2026",
       "time": "20:00",
@@ -803,14 +713,24 @@
       "genre": "jazz"
     },
     {
-      "title": "INSANIA KŘEST ALBA NEO–NOE+HOST ZPUTNIK",
+      "title": "Beata Hlavenková a Kapela Snů",
       "date": "04.02.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
+      "time": "20:00",
+      "venue": "Jazz Dock",
       "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=40835&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
+      "url": "https://www.jazzdock.cz/cs/koncert/beata-hlavenkova-a-kapela-snu-7",
+      "image": "https://www.jazzdock.cz/media/cache/middle/uploads/images/interpreter/Beata%20Hlavenkov%C3%A1_%C5%BDijut%C4%9B_2_Foto%20Shotby.us.webp",
+      "genre": "jazz, písničkářství"
+    },
+    {
+      "title": "SEMPER ARENA (ALL NIGHT LONG)",
+      "date": "06.02.2026",
+      "time": "",
+      "venue": "Roxy",
+      "category": "hudba",
+      "url": "https://www.roxy.cz/events/detail/5245/semper-arena",
+      "image": "https://www.roxy.cz/upload/temp/semper-arena-pxp-g6re1xf7p4ry-crop-480-480.jpg",
+      "genre": "concert, drum&bass, electro, grime"
     },
     {
       "title": "Live Nation: Iceage",
@@ -883,16 +803,6 @@
       "genre": "rock, punk"
     },
     {
-      "title": "VÁCLAV HAVELKA & THE SNAKE BAND+DAVID BOULTER (TINDERSTICKS)",
-      "date": "11.02.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41133&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
-    },
-    {
       "title": "Live Nation: almost monday",
       "date": "12.02.2026",
       "time": "20.00",
@@ -913,6 +823,16 @@
       "genre": ""
     },
     {
+      "title": "Marc Ribot QuartetHurry Red Telephone (USA)",
+      "date": "12.02.2026",
+      "time": "20:00",
+      "venue": "Jazz Dock",
+      "category": "hudba",
+      "url": "https://www.jazzdock.cz/cs/koncert/marc-ribot-quartet-hurry-red-telephone-usa-1",
+      "image": "https://www.jazzdock.cz/media/cache/middle/uploads/images/event/upoutavka-marc-ribot-quartet-12-2-2027-oprava-6b104f9f6afd3990167980.webp",
+      "genre": "jazz"
+    },
+    {
       "title": "Jana Drdácká - Flamenco Element Revived",
       "date": "13.02.2026",
       "time": "19:00",
@@ -923,6 +843,16 @@
       "genre": "jazz"
     },
     {
+      "title": "Milan Svoboda Quartet",
+      "date": "14.02.2026",
+      "time": "20:00",
+      "venue": "Jazz Dock",
+      "category": "hudba",
+      "url": "https://www.jazzdock.cz/cs/koncert/milan-svoboda-quartet-18",
+      "image": "https://www.jazzdock.cz/media/cache/middle/uploads/images/interpreter/milan-svoboda-655618cdb7acc944495436.webp",
+      "genre": "fusion, jazz"
+    },
+    {
       "title": "GHINZU (BE)",
       "date": "15.02.2026",
       "time": "",
@@ -931,6 +861,16 @@
       "url": "https://www.roxy.cz/events/detail/5225/ghinzu",
       "image": "https://www.roxy.cz/upload/temp/1080x1080-twx9ti32tg0s-crop-480-480.png",
       "genre": "concert, drum&bass, electro, grime"
+    },
+    {
+      "title": "Jazz Dock Orchestra ft. Seamus Blake (USA)",
+      "date": "15.02.2026",
+      "time": "20:00",
+      "venue": "Jazz Dock",
+      "category": "hudba",
+      "url": "https://www.jazzdock.cz/cs/koncert/jazz-dock-orchestra-95",
+      "image": "https://www.jazzdock.cz/media/cache/middle/uploads/images/event/jazzdock-orchestra-upoutavka-unor-2027-03-6b1064c300dad435232194.webp",
+      "genre": "jazz"
     },
     {
       "title": "Live Nation: Look Mum No Computer",
@@ -961,16 +901,6 @@
       "url": "https://musicbar.cz/cs/program/debustrol-40-let/",
       "image": "https://static.goout.cloud/musicbarcz/2026/04/582c0cab-debustrol-iv-300x300.jpg",
       "genre": "thrash, metal"
-    },
-    {
-      "title": "THE MUSIC DIGEST (40)",
-      "date": "17.02.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41701&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
     },
     {
       "title": "Live Nation: Amble",
@@ -1013,16 +943,6 @@
       "genre": "concert, drum&bass, electro, grime"
     },
     {
-      "title": "LẨU–VYPRÁVĚNÍ U JÍDLA",
-      "date": "20.02.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41660&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
-    },
-    {
       "title": "Libor Šmoldas Organ Trio - Křest nového alba",
       "date": "20.02.2026",
       "time": "19:00",
@@ -1031,16 +951,6 @@
       "url": "https://www.jazzdock.cz/cs/koncert/libor-smoldas-organ-trio-24",
       "image": "https://www.jazzdock.cz/media/cache/middle/uploads/images/interpreter/12-libor-smoldas-copyright-ondrej-kosik-logo-6602c1a6b88a8196574763.webp",
       "genre": "jazz, blues, soul, funk"
-    },
-    {
-      "title": "TANTEHORSE S(t)IGMA",
-      "date": "21.02.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41158&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
     },
     {
       "title": "RFP Concerts: Dead Poet Society",
@@ -1053,24 +963,14 @@
       "genre": "indie rock, rock, indie"
     },
     {
-      "title": "SPITFIRE COMPANY KONEC ČLOVĚKA?!",
+      "title": "Luboš Soukup Quartet",
       "date": "22.02.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
+      "time": "20:00",
+      "venue": "Jazz Dock",
       "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41323&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
-    },
-    {
-      "title": "СОЮЗ (SOYUZ)/BY/PL",
-      "date": "23.02.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41530&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
+      "url": "https://www.jazzdock.cz/cs/koncert/lubos-soukup-quartet-9",
+      "image": "https://www.jazzdock.cz/media/cache/middle/uploads/images/interpreter/dsc07418a-2-6a7ae1fe4a228705899605.webp",
+      "genre": "jazz"
     },
     {
       "title": "Live Nation: Jacob Banks",
@@ -1113,16 +1013,6 @@
       "genre": "fusion, jazz"
     },
     {
-      "title": "SPITFIRE COMPANY & PAST CANCEL",
-      "date": "27.02.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41161&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
-    },
-    {
       "title": "Winter Prague Gothic Treffen",
       "date": "27.02.2026",
       "time": "",
@@ -1141,16 +1031,6 @@
       "url": "https://www.jazzdock.cz/cs/koncert/mezcla-cubana-18",
       "image": "https://www.jazzdock.cz/media/cache/middle/uploads/images/interpreter/mezcla-cubana-6ac7649520df3919390178.webp",
       "genre": "jazz"
-    },
-    {
-      "title": "LATERNA MAGIKA PERPETUUM HAVEL",
-      "date": "28.02.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=40744&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
     },
     {
       "title": "Protomartyr",
@@ -1173,16 +1053,6 @@
       "genre": "rock, jazz, blues, soul"
     },
     {
-      "title": "LATERNA MAGIKA PERPETUUM HAVEL",
-      "date": "01.03.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41117&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
-    },
-    {
       "title": "PEACHES (CA)",
       "date": "02.03.2026",
       "time": "",
@@ -1203,16 +1073,6 @@
       "genre": "pop, jazz"
     },
     {
-      "title": "MODESELEKTOR LIVE/DE+PHILIPP JOHANN THIMM/DE",
-      "date": "03.03.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41596&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
-    },
-    {
       "title": "Modeselektor LIVE (DE)",
       "date": "03.03.2026",
       "time": "",
@@ -1231,16 +1091,6 @@
       "url": "https://musicbar.cz/cs/program/helenine-oci-sk-2/",
       "image": "https://static.goout.cloud/musicbarcz/2026/10/1c7af032-ho_spoloc╠ina╠ufoto2026_transparent_9.png",
       "genre": "reggae, ska"
-    },
-    {
-      "title": "EMIKA/UK(AV LIVE SHOW)",
-      "date": "04.03.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41404&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
     },
     {
       "title": "RFP Concerts: Lebanon Hanover",
@@ -1291,16 +1141,6 @@
       "url": "https://www.jazzdock.cz/cs/koncert/marketa-foukalova-q-1",
       "image": "https://www.jazzdock.cz/media/cache/middle/uploads/images/interpreter/mf-folk-foto-akoller-2-69146d2aa04ef434475125.webp",
       "genre": "jazz, folk"
-    },
-    {
-      "title": "TANTEHORSE RUKOJMÍ (INVISIBLE IV.)",
-      "date": "09.03.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41192&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
     },
     {
       "title": "CARCASS, ROTTEN SOUND, BAT (UK), (FI), (US)",
@@ -1383,16 +1223,6 @@
       "genre": "concert, drum&bass, electro, grime"
     },
     {
-      "title": "KIIŌTŌ/UK+MONIKA NAČEVA",
-      "date": "12.03.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41514&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
-    },
-    {
       "title": "Festival SpectaculareKiiōtō (UK) feat. Lou Rhodes (Lamb)+ Monika Načeva",
       "date": "12.03.2026",
       "time": "20:00",
@@ -1401,16 +1231,6 @@
       "url": "https://www.jazzdock.cz/cs/koncert/festival-spectaculare-kiioto-uk-feat-lou-rhodes-lamb-monika-naceva-1",
       "image": "https://www.jazzdock.cz/media/cache/middle/uploads/images/event/festival-spectaculare-2027-1200-800web-6ae44fbf102eb540988231.webp",
       "genre": "jazz"
-    },
-    {
-      "title": "MUCHA+HIHIHAHAHOLKY",
-      "date": "13.03.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41328&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
     },
     {
       "title": "PALACE (UK)",
@@ -1463,16 +1283,6 @@
       "genre": ""
     },
     {
-      "title": "BIGYUKI/JP",
-      "date": "16.03.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41076&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
-    },
-    {
       "title": "Jelen",
       "date": "17.3.2026",
       "time": "19:00",
@@ -1480,16 +1290,6 @@
       "category": "hudba",
       "url": "https://musicbar.cz/cs/program/jelen-5/",
       "image": "https://static.goout.cloud/musicbarcz/2026/11/a76d55cf-jelen-turne-300x300.jpg",
-      "genre": ""
-    },
-    {
-      "title": "BÁRA ZMEKOVÁ & DANIEL HERSKEDAL/NO& ELPIDA",
-      "date": "17.03.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41331&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
       "genre": ""
     },
     {
@@ -1501,16 +1301,6 @@
       "url": "https://www.jazzdock.cz/cs/koncert/gabrielle-cavassa-usa-1",
       "image": "https://www.jazzdock.cz/media/cache/middle/uploads/images/event/upoutavka-gabriella-cavassa-17-3-2027-6ae1e295bffaa833138073.webp",
       "genre": "jazz"
-    },
-    {
-      "title": "TROPICS/US+SARAH & COLLIN/US",
-      "date": "18.03.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41042&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
     },
     {
       "title": "EIVOR, RABBITOLOGY (FO)",
@@ -1533,16 +1323,6 @@
       "genre": "elektronika, rock, jazz"
     },
     {
-      "title": "THE DEAD DAISIES (FEAT. KELLY HANSEN), THE QUIREBOYS, THE GEMS",
-      "date": "19.03.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=40528&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
-    },
-    {
       "title": "A.M.C & MC Phantom (UK)",
       "date": "19.03.2026",
       "time": "",
@@ -1561,16 +1341,6 @@
       "url": "https://www.roxy.cz/events/detail/5187/a-m-c-mc-phantom-digging-deep",
       "image": "https://www.roxy.cz/upload/temp/amc-pxs-20th-h3e5n8ho0mgc-crop-480-480.jpg",
       "genre": "concert, drum&bass, electro, grime"
-    },
-    {
-      "title": "SPITFIRE COMPANY & PAST CANCEL",
-      "date": "21.03.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41371&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
     },
     {
       "title": "Devon Allman’s Blues Summit / US",
@@ -1593,16 +1363,6 @@
       "genre": "industrial"
     },
     {
-      "title": "LUCY DREAMS/AT",
-      "date": "23.03.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41526&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
-    },
-    {
       "title": "Vltava",
       "date": "23.03.2026",
       "time": "20:00",
@@ -1611,16 +1371,6 @@
       "url": "https://www.jazzdock.cz/cs/koncert/vltava-10",
       "image": "https://www.jazzdock.cz/media/cache/middle/uploads/images/event/upoutavka-vltava-23-3-2027-6afad39a91c2d304256681.webp",
       "genre": "jazz"
-    },
-    {
-      "title": "ASTA HIROKI/FR+FTHMLSS/UK+CATCH92/UK",
-      "date": "24.03.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41039&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
     },
     {
       "title": "Vltava",
@@ -1633,13 +1383,13 @@
       "genre": "jazz"
     },
     {
-      "title": "ATARI TERROR (KŘEST ALBA BELIEVER)",
-      "date": "25.03.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
+      "title": "Pekař",
+      "date": "25.3.2026",
+      "time": "19:00",
+      "venue": "Lucerna Music Bar",
       "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41600&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
+      "url": "https://musicbar.cz/cs/program/pekar-2/",
+      "image": "https://static.goout.cloud/musicbarcz/2026/12/32dfd7bd-4a2a3634-300x300.jpg",
       "genre": ""
     },
     {
@@ -1651,16 +1401,6 @@
       "url": "https://www.jazzdock.cz/cs/koncert/stay-in-tune-levicek-goncalves-tengler-1",
       "image": "https://www.jazzdock.cz/media/cache/middle/uploads/images/interpreter/stay-in-tune-6ad360be4683f970153413.webp",
       "genre": "jazz"
-    },
-    {
-      "title": "EMMA RUTH RUNDLE/US+SUPPORT CINDER WELL/US",
-      "date": "27.03.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41237&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
     },
     {
       "title": "Emil Viklický/Pavel Hrubý - Between Us",
@@ -1703,26 +1443,6 @@
       "genre": "world music"
     },
     {
-      "title": "PIANO DAY YEHEZKEL RAZ+POPPY ACKROYD",
-      "date": "31.03.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41770&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
-    },
-    {
-      "title": "ART SCHOOL GIRLFRIEND/UK+BLONE (DE)",
-      "date": "01.04.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41309&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
-    },
-    {
       "title": "JORDAN RAKEI (NZ)",
       "date": "01.04.2026",
       "time": "",
@@ -1743,16 +1463,6 @@
       "genre": ""
     },
     {
-      "title": "EDDIE 9V/US",
-      "date": "03.04.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41382&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
-    },
-    {
       "title": "Mňága a Žďorp – 40 let, + support: Slepé Střevo",
       "date": "4.4.2026",
       "time": "19:00",
@@ -1760,16 +1470,6 @@
       "category": "hudba",
       "url": "https://musicbar.cz/cs/program/mnaga-a-zdorp-40-let/",
       "image": "https://static.goout.cloud/musicbarcz/2026/09/d2798e65-lmb-mnaga-a-zdorp-lucerna-music-bar-2-1-300x300.jpg",
-      "genre": ""
-    },
-    {
-      "title": "LATERNA MAGIKA PERPETUUM HAVEL",
-      "date": "04.04.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=40753&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
       "genre": ""
     },
     {
@@ -1783,16 +1483,6 @@
       "genre": ""
     },
     {
-      "title": "LATERNA MAGIKA PERPETUUM HAVEL",
-      "date": "05.04.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=40754&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
-    },
-    {
       "title": "Mňága a Žďorp – 40 let, + support: Masomlejn",
       "date": "6.4.2026",
       "time": "19:00",
@@ -1803,16 +1493,6 @@
       "genre": ""
     },
     {
-      "title": "TANTEHORSE S(t)IGMA",
-      "date": "06.04.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=40755&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
-    },
-    {
       "title": "Mňága a Žďorp – 40 let, + support: Lufťáci",
       "date": "7.4.2026",
       "time": "19:00",
@@ -1820,26 +1500,6 @@
       "category": "hudba",
       "url": "https://musicbar.cz/cs/program/mnaga-a-zdorp-40-let-4/",
       "image": "https://static.goout.cloud/musicbarcz/2026/09/d2798e65-lmb-mnaga-a-zdorp-lucerna-music-bar-2-1-300x300.jpg",
-      "genre": ""
-    },
-    {
-      "title": "IGOR OROZOVIČ & CO/V ŽENSKÉM OBLEŽENÍ",
-      "date": "07.04.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41326&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
-    },
-    {
-      "title": "FIRE! – MATS GUSTAFSSON, JOHAN BERTHLING, MARIÁ PORTUGAL/BR/SE",
-      "date": "08.04.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41312&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
       "genre": ""
     },
     {
@@ -1873,16 +1533,6 @@
       "genre": "jazz, soul"
     },
     {
-      "title": "FEKETE SERETLEK EXIT",
-      "date": "12.04.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41194&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
-    },
-    {
       "title": "POMME (FR)",
       "date": "12.04.2026",
       "time": "",
@@ -1913,16 +1563,6 @@
       "genre": "punk, folk, ska"
     },
     {
-      "title": "SOPHIE HUNGER/CH",
-      "date": "15.04.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41077&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
-    },
-    {
       "title": "16 Horsepower",
       "date": "17.04.2026",
       "time": "20.00",
@@ -1933,24 +1573,14 @@
       "genre": "country"
     },
     {
-      "title": "MATT DARRIAU´S PARADOX TRIO/US",
-      "date": "18.04.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41078&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
-    },
-    {
-      "title": "SPITFIRE COMPANY & PAST CANCEL",
+      "title": "Jazz Dock Orchestra feat. Ashley Slater (UK)",
       "date": "19.04.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
+      "time": "21:00",
+      "venue": "Jazz Dock",
       "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41793&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
+      "url": "https://www.jazzdock.cz/cs/koncert/jazz-dock-orchestra-96",
+      "image": "https://www.jazzdock.cz/media/cache/middle/uploads/images/event/jazzdock-orchestra-upoutavka-duben-2027-oprava-6b106a3094a99729557523.webp",
+      "genre": "pop, jazz, funk"
     },
     {
       "title": "Mig 21",
@@ -1960,16 +1590,6 @@
       "category": "hudba",
       "url": "https://musicbar.cz/cs/program/mig-21-82/",
       "image": "https://static.goout.cloud/musicbarcz/2026/08/7466121c-1920x1080-mig_podzim26_fb_blank_bez-loga-300x300.jpg",
-      "genre": ""
-    },
-    {
-      "title": "SPITFIRE COMPANY & PAST CANCEL",
-      "date": "20.04.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41460&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
       "genre": ""
     },
     {
@@ -1983,16 +1603,6 @@
       "genre": ""
     },
     {
-      "title": "PUSSY RIOT RIOT DAYS+SUPPORT NEW AGE DOOM",
-      "date": "21.04.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41340&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
-    },
-    {
       "title": "Mig 21",
       "date": "22.4.2026",
       "time": "19:30",
@@ -2000,16 +1610,6 @@
       "category": "hudba",
       "url": "https://musicbar.cz/cs/program/mig-21-84/",
       "image": "https://static.goout.cloud/musicbarcz/2026/08/7466121c-1920x1080-mig_podzim26_fb_blank_bez-loga-300x300.jpg",
-      "genre": ""
-    },
-    {
-      "title": "VIRGIN ORCHESTRA/IS",
-      "date": "22.04.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=40889&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
       "genre": ""
     },
     {
@@ -2021,16 +1621,6 @@
       "url": "https://www.jazzdock.cz/cs/koncert/garth-usa-1",
       "image": "https://www.jazzdock.cz/media/cache/middle/uploads/images/event/upoutavka-garth-22-4-2027-6af04e618da6c947284982.webp",
       "genre": "jazz, písničkářství"
-    },
-    {
-      "title": "BOUNDARIES/US",
-      "date": "23.04.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41176&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
     },
     {
       "title": "Noc zpěvaček – pěvecký workshop",
@@ -2051,16 +1641,6 @@
       "url": "https://www.jazzdock.cz/cs/koncert/noc-zpevacek-2027",
       "image": "https://www.jazzdock.cz/media/cache/middle/uploads/images/interpreter/noc-zpevacek-2027-jazzdock-1200x800-hq-6adb1370dae1d135282595.webp",
       "genre": "world music, r&b, jazz, soul"
-    },
-    {
-      "title": "FOURCE PRESENTS RODRIGO Y GABRIELA/MX- OURHOME TOUR",
-      "date": "24.04.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=40768&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
     },
     {
       "title": "Noc zpěvaček 2027",
@@ -2093,16 +1673,6 @@
       "genre": "rock, jazz"
     },
     {
-      "title": "NOUVELLE VAGUE/FR- A DATE WITH DEPECHE MODE",
-      "date": "28.04.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41263&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
-    },
-    {
       "title": "Greg Howe \"Extraction\" ft. Dennis Chambers (USA)",
       "date": "28.04.2026",
       "time": "21:00",
@@ -2120,16 +1690,6 @@
       "category": "hudba",
       "url": "https://musicbar.cz/cs/program/tereza-balonova-3/",
       "image": "https://static.goout.cloud/musicbarcz/2026/11/55af8b0e-lcs05336-2_done-300x300.jpg",
-      "genre": ""
-    },
-    {
-      "title": "BOMBINO/NG",
-      "date": "29.04.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=40545&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
       "genre": ""
     },
     {
@@ -2171,16 +1731,6 @@
       "url": "https://musicbar.cz/cs/program/fvck_kvlt-krest-alba/",
       "image": "https://static.goout.cloud/musicbarcz/2026/11/70374909-fotograf-hudy-2-300x300.jpg",
       "genre": "punk, rap"
-    },
-    {
-      "title": "THE KLEZMATICS/US",
-      "date": "06.05.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41079&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
     },
     {
       "title": "RFP Concerts: Florence Road",
@@ -2253,16 +1803,6 @@
       "genre": "concert, drum&bass, electro, grime"
     },
     {
-      "title": "SUICIDE SILENCE/US+FLESHGOD APOCALYPSE/IT+TO THE GRAVE/AU+THE GLOOM IN THE CORNER/AU",
-      "date": "14.05.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41498&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
-    },
-    {
       "title": "Oskar Petr „75“, hosté: David Koller, Aneta Langerová, Kamil Střihavka ad.",
       "date": "16.5.2026",
       "time": "20:00",
@@ -2270,16 +1810,6 @@
       "category": "hudba",
       "url": "https://musicbar.cz/cs/program/oskar-petr-75/",
       "image": "https://static.goout.cloud/musicbarcz/2026/08/de93616d-oskar_1920x1060_foto-1-300x300.jpg",
-      "genre": ""
-    },
-    {
-      "title": "SPITFIRE COMPANY DVACETJEDNA",
-      "date": "17.05.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41492&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
       "genre": ""
     },
     {
@@ -2291,16 +1821,6 @@
       "url": "https://www.roxy.cz/events/detail/5143/lambrini-girls",
       "image": "https://www.roxy.cz/upload/temp/no-image-480-480.png",
       "genre": "concert, drum&bass, electro, grime"
-    },
-    {
-      "title": "OH NON/FR",
-      "date": "18.05.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41599&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
     },
     {
       "title": "Ida Nielsen & The Funkbots (DK)",
@@ -2331,36 +1851,6 @@
       "url": "https://www.jazzdock.cz/cs/koncert/ida-nielsen-dk-1-2",
       "image": "https://www.jazzdock.cz/media/cache/middle/uploads/images/event/upoutavka-ida-nielsen-19-5-2027-6afe1507aedd3808342118.webp",
       "genre": "jazz"
-    },
-    {
-      "title": "A. BLOMQVIST/FI",
-      "date": "21.05.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41595&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
-    },
-    {
-      "title": "THE MUSIC DIGEST (43)",
-      "date": "25.05.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41509&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
-    },
-    {
-      "title": "SPITFIRE COMPANY & PAST CANCEL",
-      "date": "26.05.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41795&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
     },
     {
       "title": "Dominic Millerfeat. Dan Bárta",
@@ -2493,46 +1983,6 @@
       "genre": ""
     },
     {
-      "title": "FANFARE CIOCARLIA/RO",
-      "date": "11.10.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41411&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
-    },
-    {
-      "title": "IVA BITTOVÁ & VLADIMÍR VÁCLAVEK BÍLÉ INFERNO – 30 LET OD VZNIKU LEGENDY",
-      "date": "12.10.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41008&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
-    },
-    {
-      "title": "IVA BITTOVÁ & VLADIMÍR VÁCLAVEK BÍLÉ INFERNO – 30 LET OD VZNIKU LEGENDY",
-      "date": "13.10.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41009&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
-    },
-    {
-      "title": "IVA BITTOVÁ & VLADIMÍR VÁCLAVEK BÍLÉ INFERNO – 30 LET OD VZNIKU LEGENDY",
-      "date": "14.10.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41010&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
-    },
-    {
       "title": "My Dear Ada",
       "date": "23.10.2026",
       "time": "",
@@ -2563,66 +2013,6 @@
       "genre": "concert, drum&bass, electro, grime"
     },
     {
-      "title": "FreeZone: Pěkně Cáklej Tým + Opice z Měsíce",
-      "date": "1.12.2026",
-      "time": "20:00",
-      "venue": "Rock Café",
-      "category": "hudba",
-      "url": "https://rockcafe.cz/cs/program/freezone-pekne-caklej-tym-opice-z-mesice/",
-      "image": "https://static.goout.cloud/rockcafecz/2026/11/c4103143-e78cdb36-0928-4fc4-b32f-5a8f5b45a84c-250x167.jpeg",
-      "genre": "rock"
-    },
-    {
-      "title": "SBP4 / RU – ZRUŠENO",
-      "date": "01.12.2026",
-      "time": "19:00",
-      "venue": "Futurum Music Bar",
-      "category": "hudba",
-      "url": "https://futurum.musicbar.cz/program/sbp4-ru/",
-      "image": "https://futurum.musicbar.cz/wp-content/uploads/2026/11/0027672447_10-800x480.jpg",
-      "genre": ""
-    },
-    {
-      "title": "POEZIE VOLE! 19:00 & TECHNO AFTERPARTY",
-      "date": "1.12.2026",
-      "time": "",
-      "venue": "Cross Club",
-      "category": "hudba",
-      "url": "https://www.crossclub.cz/cs/program/8733-poezie-vole-19-00-techno-afterparty/",
-      "image": "https://www.crossclub.cz/data/resized/files/2022/unor/144x144c-9510-poe-vole.jpg",
-      "genre": ""
-    },
-    {
-      "title": "The Wants (USA)",
-      "date": "01.12.2026",
-      "time": "19:30",
-      "venue": "Café v lese",
-      "category": "hudba",
-      "url": "https://cafevlese.cz/events/the-wants-usa/",
-      "image": "https://goout.net/i/140/1400826-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Shaking Hand + Wreckberries",
-      "date": "01.12.2026",
-      "time": "20.00",
-      "venue": "MeetFactory",
-      "category": "hudba",
-      "url": "https://meetfactory.cz/cs/program/detail/shaking-hand",
-      "image": "https://meetfactory.cz/media/images/rescaled/626243812_17974140966004176_1639500535946570523_n-320x426.jpg",
-      "genre": "indie rock, rock, indie"
-    },
-    {
-      "title": "Resident Evil – Symphony of Legacy",
-      "date": "1.12.2026",
-      "time": "20:00",
-      "venue": "Forum Karlín",
-      "category": "hudba",
-      "url": "https://www.forumkarlin.cz/udalost/resident-evil-symphony-of-legacy",
-      "image": "https://www.forumkarlin.cz/wp-content/uploads/2026/02/forum_karlin_resident_evil_custom_crop_2400x800.jpg",
-      "genre": "Klasická hudba"
-    },
-    {
       "title": "Tonya Graves",
       "date": "01.12.2026",
       "time": "20:00",
@@ -2639,7 +2029,7 @@
       "venue": "Reduta Jazz Club",
       "category": "hudba",
       "url": "https://www.redutajazzclub.cz/program-cs",
-      "image": "https://goout.net/i/119/1197907-383.jpg",
+      "image": "",
       "genre": "jazz"
     },
     {
@@ -2653,216 +2043,6 @@
       "genre": "jazz"
     },
     {
-      "title": "Ivan Hlas & Navi Papaya - křest alba Stmívá se k ránu",
-      "date": "01.12.2026",
-      "time": "20:00",
-      "venue": "Malostranská Beseda",
-      "category": "hudba",
-      "url": "https://goout.net/cs/ivan-hlas%2Bnavi-papaya/szyyaoy/",
-      "image": "https://www.malostranska-beseda.cz/img-storage/club/program/grayscale/8_150x125/k1esp248ib.410372-800.jpg",
-      "genre": "blues, reggae"
-    },
-    {
-      "title": "PUSHTEEK presents High on Fire ☆ Cancer Void ☆ Thulsa",
-      "date": "1.12.2026",
-      "time": "19:00",
-      "venue": "Fuchs2",
-      "category": "hudba",
-      "url": "https://www.fuchs2.cz/events/pushteek-presents-high-on-fire-cancer-void-thulsa",
-      "image": "https://static.wixstatic.com/media/742259_ee2250e742ec483cb8667158cfb8469e~mv2.jpg",
-      "genre": "house"
-    },
-    {
-      "title": "Novulent + Softcult",
-      "date": "1.12.2026",
-      "time": "19:30",
-      "venue": "Bike Jesus",
-      "category": "hudba",
-      "url": "https://fb.me/e/3UWsW2afi",
-      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=2908721269478250",
-      "genre": ""
-    },
-    {
-      "title": "Lost in Kyiv + support: Sand Nudes: The almost Ddune set",
-      "date": "1.12.2026",
-      "time": "20:30",
-      "venue": "Subzero",
-      "category": "hudba",
-      "url": "https://goout.net/cs/lost-in-kyiv+support-sand-nudes-the-almost-ddune-set/szdivky/",
-      "image": "https://goout.net/i/139/1397778-383.jpg",
-      "genre": "alternativa"
-    },
-    {
-      "title": "SBP4",
-      "date": "1.12.2026",
-      "time": "19:30",
-      "venue": "Klubovna Povaleč",
-      "category": "hudba",
-      "url": "https://www.dejvicka-klubovna.cz/event/sbp4/",
-      "image": "https://www.dejvicka-klubovna.cz/wp-content/uploads/2026/12/sbp4.jpeg",
-      "genre": "indie / electronica"
-    },
-    {
-      "title": "Libý Květoň",
-      "date": "1.12.2026",
-      "time": "20:00",
-      "venue": "Na Slamníku",
-      "category": "hudba",
-      "url": "https://na-slamniku.cz/koncerty/",
-      "image": "",
-      "genre": "blues"
-    },
-    {
-      "title": "Koncert vážné hudby",
-      "date": "1.12.2026",
-      "time": "13:00",
-      "venue": "Lobkowiczký palác na Pražském hradě",
-      "category": "hudba",
-      "url": "https://goout.net/cs/koncert-vazne-hudby/szcnphy/",
-      "image": "https://goout.net/i/129/1294076-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Classic Spectacular – Beethoven, Vivaldi, Smetana",
-      "date": "1.12.2026",
-      "time": "16:00",
-      "venue": "Kostel Nejsvětějšího Salvátora",
-      "category": "hudba",
-      "url": "https://goout.net/cs/classic-spectacular-beethoven-vivaldi-smetana/szqkjny/",
-      "image": "https://goout.net/i/133/1333350-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Mladí ladí dětem: Timbalooloo pro rodiče s dětmi",
-      "date": "1.12.2026",
-      "time": "16:30",
-      "venue": "Žižkostel",
-      "category": "hudba",
-      "url": "https://goout.net/cs/mladi-ladi-detem-timbalooloo-pro-rodice-s-detmi/szxuwmy/",
-      "image": "https://goout.net/i/132/1323929-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Festive Christmas Concert",
-      "date": "1.12.2026",
-      "time": "16:30",
-      "venue": "Kostel sv. Jiljí",
-      "category": "hudba",
-      "url": "https://goout.net/cs/festive-christmas-concert/szdwehy/",
-      "image": "https://goout.net/i/138/1386425-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Classic Spectacular s varhany – Vivaldi, Mozart, Bach",
-      "date": "1.12.2026",
-      "time": "17:00",
-      "venue": "Zrcadlová kaple Klementina",
-      "category": "hudba",
-      "url": "https://goout.net/cs/classic-spectacular-s-varhany-vivaldi-mozart-bach/szvtdey/",
-      "image": "https://goout.net/i/133/1332555-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Bolero, Carmina Burana",
-      "date": "1.12.2026",
-      "time": "17:30",
-      "venue": "Španělská synagoga",
-      "category": "hudba",
-      "url": "https://goout.net/cs/bolero-carmina-burana/szofbfy/",
-      "image": "https://goout.net/i/105/1057014-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Vánoční benefiční koncert Kufřík plný světla",
-      "date": "1.12.2026",
-      "time": "18:00",
-      "venue": "Pražská křižovatka",
-      "category": "hudba",
-      "url": "https://goout.net/cs/vanocni-beneficni-koncert-kufrik-plny-svetla/szpwhny/",
-      "image": "https://goout.net/i/140/1407120-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Shakespearovská Velkomše Loutková",
-      "date": "1.12.2026",
-      "time": "19:00",
-      "venue": "Atrium Žižkov",
-      "category": "hudba",
-      "url": "https://goout.net/cs/shakespearovska-velkomse-loutkova/szobmpy/",
-      "image": "https://goout.net/i/141/1411752-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Vánoční koncert v kostele",
-      "date": "1.12.2026",
-      "time": "19:00",
-      "venue": "Kostel sv. Mikuláše",
-      "category": "hudba",
-      "url": "https://goout.net/cs/vanocni-koncert-v-kostele/szuttny/",
-      "image": "https://goout.net/i/140/1408698-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Horn Fest Praha: Vivat Mozart",
-      "date": "1.12.2026",
-      "time": "19:30",
-      "venue": "Kostel sv. Vavřince",
-      "category": "hudba",
-      "url": "https://goout.net/cs/horn-fest-praha-vivat-mozart/sztwnpy/",
-      "image": "https://goout.net/i/141/1412098-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Hudební dialogy bez hranic: For Several Friends",
-      "date": "1.12.2026",
-      "time": "19:30",
-      "venue": "Vzlet",
-      "category": "hudba",
-      "url": "https://goout.net/cs/hudebni-dialogy-bez-hranic-for-several-friends/szxgcdy/",
-      "image": "https://goout.net/i/115/1155843-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Mozart a Ravel na Chodovské tvrzi",
-      "date": "1.12.2026",
-      "time": "19:30",
-      "venue": "Chodovská tvrz",
-      "category": "hudba",
-      "url": "https://goout.net/cs/mozart-a-ravel-na-chodovske-tvrzi/szkhuoy/",
-      "image": "https://goout.net/i/121/1216429-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Vodní plocha hraje Navarovou – křest alba",
-      "date": "1.12.2026",
-      "time": "20:00",
-      "venue": "U Staré paní Jazz & Cocktail Club",
-      "category": "hudba",
-      "url": "https://goout.net/cs/vodni-plocha-hraje-navarovou-krest-alba/szoruoy/",
-      "image": "https://goout.net/i/141/1410802-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Sto zvířat",
-      "date": "1.12.2026",
-      "time": "20:00",
-      "venue": "Lucerna Music Bar",
-      "category": "hudba",
-      "url": "https://goout.net/cs/sto-zvirat/szbfoly/",
-      "image": "https://goout.net/i/126/1266891-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "František Skála & Provodovjané – předvánoční koncert s tancovačkou",
-      "date": "1.12.2026",
-      "time": "20:00",
-      "venue": "Kulturní dům Barikádníků",
-      "category": "hudba",
-      "url": "https://goout.net/cs/frantisek-skala-and-provodovjane-predvanocni-koncert-s-tancovackou/szjmoky/",
-      "image": "https://goout.net/i/098/983831-383.jpg",
-      "genre": ""
-    },
-    {
       "title": "Akia B.A. + Klacci z lesa",
       "date": "2.12.2026",
       "time": "20:00",
@@ -2870,46 +2050,6 @@
       "category": "hudba",
       "url": "https://rockcafe.cz/cs/program/akia-b-a-klacci-z-lesa/",
       "image": "https://static.goout.cloud/rockcafecz/2026/11/8d8c1f3b-888999564_1480179847547456_2983532001477855980_n-250x167.jpg",
-      "genre": ""
-    },
-    {
-      "title": "PSYTRANCE BIOCROSS",
-      "date": "2.12.2026",
-      "time": "",
-      "venue": "Cross Club",
-      "category": "hudba",
-      "url": "https://www.crossclub.cz/cs/program/8734-psytrance-biocross/",
-      "image": "https://www.crossclub.cz/data/resized/files/2022/zari/144x144c-5c2a-bio-cross.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Chloe Slater (UK)",
-      "date": "02.12.2026",
-      "time": "19:30",
-      "venue": "Café v lese",
-      "category": "hudba",
-      "url": "https://cafevlese.cz/events/chloe-slater-uk/",
-      "image": "https://goout.net/i/139/1396637-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "ČaroTaj",
-      "date": "2.12.2026",
-      "time": "",
-      "venue": "Kaštan",
-      "category": "hudba",
-      "url": "https://kastan.cz/akce/carotaj/",
-      "image": "https://kastan.cz/wp-content/uploads/2026/11/Carotaj_3.jpg",
-      "genre": "Koncert"
-    },
-    {
-      "title": "My Dear Ada: Workshop + Guided Tour",
-      "date": "02.12.2026",
-      "time": "16.30",
-      "venue": "MeetFactory",
-      "category": "galerie meetfactory",
-      "url": "https://meetfactory.cz/cs/program/detail/my-dear-ada-workshop-guided-tour",
-      "image": "https://meetfactory.cz/media/images/rescaled/My-Dear-Ada_Meetfactory_ph_Jan_Kolsky_05_3b75QQB-320x426.jpg",
       "genre": ""
     },
     {
@@ -2939,7 +2079,7 @@
       "venue": "Reduta Jazz Club",
       "category": "hudba",
       "url": "https://www.redutajazzclub.cz/program-cs",
-      "image": "https://goout.net/i/083/835202-383.jpg",
+      "image": "",
       "genre": "jazz"
     },
     {
@@ -2951,226 +2091,6 @@
       "url": "https://www.redutajazzclub.cz/program-cs",
       "image": "",
       "genre": "jazz"
-    },
-    {
-      "title": "ZRÁDCI: POSLEDNÍ STŮL",
-      "date": "2.12.2026",
-      "time": "19:30",
-      "venue": "O2 Arena",
-      "category": "hudba",
-      "url": "https://www.o2arena.cz/events/zradci-posledni-stul/",
-      "image": "https://cdn.static-assets.cz/20261116-195541/1080x1080-4d6ceafb3db9.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Fejká /live",
-      "date": "2.12.2026",
-      "time": "20:00",
-      "venue": "Bike Jesus",
-      "category": "hudba",
-      "url": "https://fb.me/e/2e63IeA5Zp",
-      "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1852409356168379",
-      "genre": ""
-    },
-    {
-      "title": "Křest Klipu Mám Chuť Na Hrášek - Setoplete + Lowkey Band",
-      "date": "2.12.2026",
-      "time": "20:00",
-      "venue": "Subzero",
-      "category": "hudba",
-      "url": "https://www.facebook.com/events/1940930789954306/",
-      "image": "",
-      "genre": "indie rock, rock, indie, pop"
-    },
-    {
-      "title": "Hudební světy Tomáše Macha",
-      "date": "2.12.2026",
-      "time": "19:00",
-      "venue": "Chodovská tvrz",
-      "category": "hudba",
-      "url": "https://kulturnijiznimesto.cz/programy/hudebni-svety-tomase-macha-3/",
-      "image": "https://kulturnijiznimesto.cz/wp-content/uploads/2026/10/Snimek-obrazovky-2026-10-07-155644.png",
-      "genre": ""
-    },
-    {
-      "title": "Sen Triplet – křest desky Kaluže | hosté: Milan Urza, Jakub König, Shelma Hayek",
-      "date": "2.12.2026",
-      "time": "19:30",
-      "venue": "Klubovna Povaleč",
-      "category": "hudba",
-      "url": "https://www.dejvicka-klubovna.cz/event/sen-triplet-krest-desky-kaluze-hoste-milan-urza-jakub-konig-shelma-hayek/",
-      "image": "https://www.dejvicka-klubovna.cz/wp-content/uploads/2026/11/261202-sen-triplet-scaled.jpg",
-      "genre": "progressive-grunge"
-    },
-    {
-      "title": "Původní Bureš",
-      "date": "2.12.2026",
-      "time": "20:00",
-      "venue": "Na Slamníku",
-      "category": "hudba",
-      "url": "https://na-slamniku.cz/koncerty/",
-      "image": "",
-      "genre": "blues"
-    },
-    {
-      "title": "Koncert vážné hudby",
-      "date": "2.12.2026",
-      "time": "13:00",
-      "venue": "Lobkowiczký palác na Pražském hradě",
-      "category": "hudba",
-      "url": "https://goout.net/cs/koncert-vazne-hudby/szdnphy/",
-      "image": "https://goout.net/i/129/1294076-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Christmas Concert in Old Prague",
-      "date": "2.12.2026",
-      "time": "16:30",
-      "venue": "Kostel sv. Jiljí",
-      "category": "hudba",
-      "url": "https://goout.net/cs/christmas-concert-in-old-prague/szcxehy/",
-      "image": "https://goout.net/i/136/1366722-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Classic Spectacular s varhany – Vivaldi, Mozart, Bach",
-      "date": "2.12.2026",
-      "time": "17:00",
-      "venue": "Zrcadlová kaple Klementina",
-      "category": "hudba",
-      "url": "https://goout.net/cs/classic-spectacular-s-varhany-vivaldi-mozart-bach/szwtdey/",
-      "image": "https://goout.net/i/133/1332555-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "To nejlepší z české a světové hudby",
-      "date": "2.12.2026",
-      "time": "17:30",
-      "venue": "Španělská synagoga",
-      "category": "hudba",
-      "url": "https://goout.net/cs/to-nejlepsi-z-ceske-a-svetove-hudby/szngtfy/",
-      "image": "https://goout.net/i/105/1057014-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Classic Spectacular – Beethoven, Vivaldi, Smetana",
-      "date": "2.12.2026",
-      "time": "18:30",
-      "venue": "Kostel Nejsvětějšího Salvátora",
-      "category": "hudba",
-      "url": "https://goout.net/cs/classic-spectacular-beethoven-vivaldi-smetana/szqijny/",
-      "image": "https://goout.net/i/133/1333350-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Adventní kalendář",
-      "date": "2.12.2026",
-      "time": "18:30",
-      "venue": "Barokní refektář Emauzského kláštera",
-      "category": "hudba",
-      "url": "https://goout.net/cs/adventni-kalendar/sziwcky/",
-      "image": "https://goout.net/i/139/1395676-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Slavné varhanní koncerty",
-      "date": "2.12.2026",
-      "time": "19:00",
-      "venue": "Kostel sv. Františka z Assisi",
-      "category": "hudba",
-      "url": "https://goout.net/cs/slavne-varhanni-koncerty/szjuvny/",
-      "image": "https://goout.net/i/108/1089457-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Slavné koncerty pro varhany a orchestr",
-      "date": "2.12.2026",
-      "time": "19:00",
-      "venue": "Kostel sv. Mikuláše",
-      "category": "hudba",
-      "url": "https://goout.net/cs/slavne-koncerty-pro-varhany-a-orchestr/szlrtny/",
-      "image": "https://goout.net/i/140/1400317-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Classic Spectacular s piánem – Vivaldi, Chopin, Bizet",
-      "date": "2.12.2026",
-      "time": "19:00",
-      "venue": "Zrcadlová kaple Klementina",
-      "category": "hudba",
-      "url": "https://goout.net/cs/classic-spectacular-s-pianem-vivaldi-chopin-bizet/szdseey/",
-      "image": "https://goout.net/i/133/1332555-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "WWW Neurobeat: 20 let od debutu",
-      "date": "2.12.2026",
-      "time": "19:30",
-      "venue": "Roxy",
-      "category": "hudba",
-      "url": "https://goout.net/cs/www-neurobeat-20-let-od-debutu/szvoumy/",
-      "image": "https://goout.net/i/131/1319419-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Z chrámových výšin",
-      "date": "2.12.2026",
-      "time": "19:30",
-      "venue": "Loreta",
-      "category": "hudba",
-      "url": "https://goout.net/cs/z-chramovych-vysin/szvtbey/",
-      "image": "https://goout.net/i/042/424237-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Iglú",
-      "date": "2.12.2026",
-      "time": "20:00",
-      "venue": "Café Club Míšeňská",
-      "category": "hudba",
-      "url": "https://goout.net/cs/iglu/szajfpy/",
-      "image": "https://goout.net/i/141/1411492-383.jpg",
-      "genre": "rock, jazz, blues, funk"
-    },
-    {
-      "title": "Šílenství vol. 4",
-      "date": "2.12.2026",
-      "time": "20:00",
-      "venue": "Malostranská beseda",
-      "category": "hudba",
-      "url": "https://goout.net/cs/silenstvi-vol-4/szfbuoy/",
-      "image": "https://goout.net/i/136/1360018-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Jazz Dialogue: Jan Kyncl & Mikuláš Pokorný",
-      "date": "2.12.2026",
-      "time": "20:00",
-      "venue": "U Staré paní Jazz & Cocktail Club",
-      "category": "hudba",
-      "url": "https://goout.net/cs/jazz-dialogue-jan-kyncl-and-mikulas-pokorny/szdswky/",
-      "image": "https://goout.net/i/132/1326104-383.jpg",
-      "genre": "jazz"
-    },
-    {
-      "title": "A7S",
-      "date": "2.12.2026",
-      "time": "20:00",
-      "venue": "Cargo Gallery",
-      "category": "hudba",
-      "url": "https://goout.net/cs/a7s/szkhymy/",
-      "image": "https://goout.net/i/140/1406236-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Bad Karma Boy (křest alba) + Island Mint",
-      "date": "2.12.2026",
-      "time": "20:00",
-      "venue": "Kasárna Karlín",
-      "category": "hudba",
-      "url": "https://goout.net/cs/bad-karma-boy-krest-alba+island-mint/szmhhny/",
-      "image": "https://goout.net/i/141/1411843-383.jpg",
-      "genre": ""
     },
     {
       "title": "Sergeant Jammer (křest alba)",
@@ -3199,7 +2119,7 @@
       "venue": "Klub 007 Strahov",
       "category": "hudba",
       "url": "https://klub007strahov.cz/events/astro-zombies-fr-kungpao-cowboys-cz/",
-      "image": "",
+      "image": "https://goout.net/i/140/1408496-383.jpg",
       "genre": "psychobilly"
     },
     {
@@ -3213,23 +2133,13 @@
       "genre": ""
     },
     {
-      "title": "HRDZA/SK– VÁNOČNÍ TURNÉ",
-      "date": "03.12.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=40117&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "https://palacakropolis.cz/images/photos/0026/4457/Hrdza_08B1912-Edit-2_3000x3000_web_hp.jpg",
-      "genre": ""
-    },
-    {
       "title": "Seb Lowe (UK) + Kate Couriel",
       "date": "03.12.2026",
       "time": "19:30",
       "venue": "Café v lese",
       "category": "hudba",
       "url": "https://cafevlese.cz/events/seb-lowe-uk/",
-      "image": "",
+      "image": "https://goout.net/i/137/1372975-383.jpg",
       "genre": ""
     },
     {
@@ -3279,7 +2189,7 @@
       "venue": "Reduta Jazz Club",
       "category": "hudba",
       "url": "https://www.redutajazzclub.cz/program-cs",
-      "image": "",
+      "image": "https://goout.net/i/120/1205156-383.jpg",
       "genre": "jazz"
     },
     {
@@ -3345,7 +2255,7 @@
     {
       "title": "F2 LIVE: Dušan Vlk / Asthmaboy Again",
       "date": "3.12.2026",
-      "time": "",
+      "time": "19:00",
       "venue": "Fuchs2",
       "category": "hudba",
       "url": "https://www.fuchs2.cz/events/f2-live-dusan-vlk-asthmaboy-again",
@@ -3355,7 +2265,7 @@
     {
       "title": "SEBE + Pokoj25",
       "date": "3.12.2026",
-      "time": "",
+      "time": "20:00",
       "venue": "Bike Jesus",
       "category": "hudba",
       "url": "https://goout.net/de/tickets/sebe-w-pokoj25/sasob/",
@@ -3433,6 +2343,166 @@
       "genre": "blues"
     },
     {
+      "title": "Filharmoniště: České Vánoce (s dětmi od 0 do 3 let)",
+      "date": "3.12.2026",
+      "time": "09:30",
+      "venue": "Atrium Žižkov",
+      "category": "hudba",
+      "url": "https://goout.net/cs/filharmoniste-ceske-vanoce-s-detmi-od-0-do-3-let/szfrdpy/",
+      "image": "https://goout.net/i/141/1411166-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Koncert vážné hudby",
+      "date": "3.12.2026",
+      "time": "13:00",
+      "venue": "Lobkowiczký palác na Pražském hradě",
+      "category": "hudba",
+      "url": "https://goout.net/cs/koncert-vazne-hudby/szenphy/",
+      "image": "https://goout.net/i/129/1294076-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Festive Christmas Concert",
+      "date": "3.12.2026",
+      "time": "16:30",
+      "venue": "Kostel sv. Jiljí",
+      "category": "hudba",
+      "url": "https://goout.net/cs/festive-christmas-concert/szewehy/",
+      "image": "https://goout.net/i/138/1386425-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Classic Spectacular s varhany – Vivaldi, Mozart, Bach",
+      "date": "3.12.2026",
+      "time": "17:00",
+      "venue": "Zrcadlová kaple Klementina",
+      "category": "hudba",
+      "url": "https://goout.net/cs/classic-spectacular-s-varhany-vivaldi-mozart-bach/szxtdey/",
+      "image": "https://goout.net/i/133/1332555-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Classic Spectacular – Beethoven, Vivaldi, Smetana",
+      "date": "3.12.2026",
+      "time": "17:30",
+      "venue": "Kostel Nejsvětějšího Salvátora",
+      "category": "hudba",
+      "url": "https://goout.net/cs/classic-spectacular-beethoven-vivaldi-smetana/szpijny/",
+      "image": "https://goout.net/i/133/1333350-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Hallelujah",
+      "date": "3.12.2026",
+      "time": "17:30",
+      "venue": "Španělská synagoga",
+      "category": "hudba",
+      "url": "https://goout.net/cs/hallelujah/szhgbfy/",
+      "image": "https://goout.net/i/105/1057014-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Zimní královna",
+      "date": "3.12.2026",
+      "time": "19:00",
+      "venue": "KD Star",
+      "category": "hudba",
+      "url": "https://goout.net/cs/zimni-kralovna/sztbhqy/",
+      "image": "https://goout.net/i/141/1413482-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Vánoce s Doodles",
+      "date": "3.12.2026",
+      "time": "19:00",
+      "venue": "ČCE Smíchov",
+      "category": "hudba",
+      "url": "https://goout.net/cs/vanoce-s-doodles/szxwnpy/",
+      "image": "https://goout.net/i/137/1374472-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Kouzlo Vánoc v Lichtenštejnském paláci",
+      "date": "3.12.2026",
+      "time": "19:00",
+      "venue": "Lichtenštejnský palác",
+      "category": "hudba",
+      "url": "https://goout.net/cs/kouzlo-vanoc-v-lichtenstejnskem-palaci/szwlwoy/",
+      "image": "https://goout.net/i/141/1410920-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Vánoční písně a koledy při svíčkách",
+      "date": "3.12.2026",
+      "time": "19:00",
+      "venue": "Kostel sv. Mikuláše",
+      "category": "hudba",
+      "url": "https://goout.net/cs/vanocni-pisne-a-koledy-pri-svickach/szhauny/",
+      "image": "https://goout.net/i/140/1408791-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Casanovův sen",
+      "date": "3.12.2026",
+      "time": "19:00",
+      "venue": "Libeňský zámek",
+      "category": "hudba",
+      "url": "https://goout.net/cs/casanovuv-sen/szauhny/",
+      "image": "https://goout.net/i/140/1407069-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Classic Spectacular s piánem – Vivaldi, Chopin, Bizet",
+      "date": "3.12.2026",
+      "time": "19:00",
+      "venue": "Zrcadlová kaple Klementina",
+      "category": "hudba",
+      "url": "https://goout.net/cs/classic-spectacular-s-pianem-vivaldi-chopin-bizet/szeseey/",
+      "image": "https://goout.net/i/133/1332555-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Slavné varhanní koncerty",
+      "date": "3.12.2026",
+      "time": "19:00",
+      "venue": "Kostel sv. Františka z Assisi",
+      "category": "hudba",
+      "url": "https://goout.net/cs/slavne-varhanni-koncerty/szghcey/",
+      "image": "https://goout.net/i/108/1089457-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Stormin´",
+      "date": "3.12.2026",
+      "time": "19:30",
+      "venue": "Divadlo Dobeška",
+      "category": "hudba",
+      "url": "https://goout.net/cs/stormin/szjhroy/",
+      "image": "https://goout.net/i/140/1409959-383.jpg",
+      "genre": "rock, blues"
+    },
+    {
+      "title": "HRDZA: Vánoční Turné",
+      "date": "3.12.2026",
+      "time": "19:30",
+      "venue": "Palác Akropolis",
+      "category": "hudba",
+      "url": "https://goout.net/cs/hrdza-vanocni-turne/szwckky/",
+      "image": "https://goout.net/i/139/1396052-383.jpg",
+      "genre": "world music"
+    },
+    {
+      "title": "HRDZA/SK– VÁNOČNÍ TURNÉ",
+      "date": "03.12.2026",
+      "time": "",
+      "venue": "Palác Akropolis",
+      "category": "hudba",
+      "url": "https://palacakropolis.cz/work/33298?event_id=40117&genre=1&gsicon=1&no=62&page_id=38637",
+      "image": "https://palacakropolis.cz/images/photos/0026/4457/Hrdza_08B1912-Edit-2_3000x3000_web_hp.jpg",
+      "genre": ""
+    },
+    {
       "title": "Roztrhlej Dedáč + Bez Pecek + Stále Nič",
       "date": "4.12.2026",
       "time": "20:00",
@@ -3480,16 +2550,6 @@
       "category": "hudba",
       "url": "https://www.crossclub.cz/cs/program/8728-drum-and-bus-station-w-fourward-smooth-chris-su-7-mc-fedora/",
       "image": "https://www.crossclub.cz/data/resized/files/2026/prosinec/144x144c-02e3-sub.jpg",
-      "genre": ""
-    },
-    {
-      "title": "FRANTIŠEK SKÁLA & TŘASKAVÁ SMĚS KŘEST NOVÉHO ALBA ZKLAMAL",
-      "date": "04.12.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41254&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "https://palacakropolis.cz/images/photos/0026/5417/TS_IMG_1138-2_web_hp.JPG",
       "genre": ""
     },
     {
@@ -3703,6 +2763,186 @@
       "genre": "blues"
     },
     {
+      "title": "PIO plays Coltrane's Ascension",
+      "date": "4.12.2026",
+      "time": "20:00",
+      "venue": "Kampus Hybernská",
+      "category": "hudba",
+      "url": "https://goout.net/cs/pio-plays-coltranes-ascension/szuxrpy/",
+      "image": "https://goout.net/i/141/1412494-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Koncert vážné hudby",
+      "date": "4.12.2026",
+      "time": "13:00",
+      "venue": "Lobkowiczký palác na Pražském hradě",
+      "category": "hudba",
+      "url": "https://goout.net/cs/koncert-vazne-hudby/szfnphy/",
+      "image": "https://goout.net/i/129/1294076-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Kryštof Mařatka & Karine Lethiec: Hudba mezi obrazy",
+      "date": "4.12.2026",
+      "time": "15:00",
+      "venue": "Veletržní palác",
+      "category": "hudba",
+      "url": "https://goout.net/cs/krystof-maratka-and-karine-lethiec-hudba-mezi-obrazy/szexxny/",
+      "image": "https://goout.net/i/140/1409384-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Christmas Concert in Old Prague",
+      "date": "4.12.2026",
+      "time": "16:30",
+      "venue": "Kostel sv. Jiljí",
+      "category": "hudba",
+      "url": "https://goout.net/cs/christmas-concert-in-old-prague/szdxehy/",
+      "image": "https://goout.net/i/136/1366722-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Classic Spectacular s varhany – Vivaldi, Mozart, Bach",
+      "date": "4.12.2026",
+      "time": "17:00",
+      "venue": "Zrcadlová kaple Klementina",
+      "category": "hudba",
+      "url": "https://goout.net/cs/classic-spectacular-s-varhany-vivaldi-mozart-bach/szytdey/",
+      "image": "https://goout.net/i/133/1332555-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Kouzlo Klasické Hudby V Srdci Prahy",
+      "date": "4.12.2026",
+      "time": "18:30",
+      "venue": "Muzeum Bedřicha Smetany",
+      "category": "hudba",
+      "url": "https://goout.net/cs/kouzlo-klasicke-hudby-v-srdci-prahy/szaliqy/",
+      "image": "https://goout.net/i/141/1413682-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Classic Spectacular – Beethoven, Vivaldi, Smetana",
+      "date": "4.12.2026",
+      "time": "18:30",
+      "venue": "Kostel Nejsvětějšího Salvátora",
+      "category": "hudba",
+      "url": "https://goout.net/cs/classic-spectacular-beethoven-vivaldi-smetana/szoijny/",
+      "image": "https://goout.net/i/133/1333350-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Rockové vánoce v rytmu gospelu",
+      "date": "4.12.2026",
+      "time": "19:00",
+      "venue": "KD Star",
+      "category": "hudba",
+      "url": "https://goout.net/cs/rockove-vanoce-v-rytmu-gospelu/szrahqy/",
+      "image": "https://goout.net/i/141/1413482-383.jpg",
+      "genre": "rock"
+    },
+    {
+      "title": "MUSICA GALANTE",
+      "date": "4.12.2026",
+      "time": "19:00",
+      "venue": "Uměleckoprůmyslové museum v Praze (historická budova)",
+      "category": "hudba",
+      "url": "https://goout.net/cs/musica-galante/szalvoy/",
+      "image": "https://goout.net/i/141/1410836-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Vánoční koncert v kostele",
+      "date": "4.12.2026",
+      "time": "19:00",
+      "venue": "Kostel sv. Mikuláše",
+      "category": "hudba",
+      "url": "https://goout.net/cs/vanocni-koncert-v-kostele/szvttny/",
+      "image": "https://goout.net/i/140/1408698-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Ondřej Havelka a jeho Melody Makers: Swing! Swing! Swing!",
+      "date": "4.12.2026",
+      "time": "19:00",
+      "venue": "Divadlo Bez zábradlí",
+      "category": "hudba",
+      "url": "https://goout.net/cs/ondrej-havelka-a-jeho-melody-makers-swing-swing-swing/szhcgky/",
+      "image": "https://goout.net/i/089/890104-383.jpg",
+      "genre": "swing"
+    },
+    {
+      "title": "Classic Spectacular s piánem – Vivaldi, Chopin, Bizet",
+      "date": "4.12.2026",
+      "time": "19:00",
+      "venue": "Zrcadlová kaple Klementina",
+      "category": "hudba",
+      "url": "https://goout.net/cs/classic-spectacular-s-pianem-vivaldi-chopin-bizet/szfseey/",
+      "image": "https://goout.net/i/133/1332555-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Slavné varhanní koncerty",
+      "date": "4.12.2026",
+      "time": "19:00",
+      "venue": "Kostel sv. Františka z Assisi",
+      "category": "hudba",
+      "url": "https://goout.net/cs/slavne-varhanni-koncerty/szhhcey/",
+      "image": "https://goout.net/i/108/1089457-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Sousedské jamování",
+      "date": "4.12.2026",
+      "time": "19:30",
+      "venue": "Atrium Žižkov",
+      "category": "hudba",
+      "url": "https://goout.net/cs/sousedske-jamovani/szubmpy/",
+      "image": "https://goout.net/i/139/1397899-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Slum + Joyless as Fvck + F4IR ENOU6H",
+      "date": "4.12.2026",
+      "time": "19:30",
+      "venue": "Chapeau Rouge",
+      "category": "hudba",
+      "url": "https://goout.net/cs/slum+joyless-as-fvck+f4ir-enou6h/szqhepy/",
+      "image": "https://goout.net/i/139/1396758-383.jpg",
+      "genre": "metal, rock"
+    },
+    {
+      "title": "Jiří Schmitzer",
+      "date": "4.12.2026",
+      "time": "19:30",
+      "venue": "Divadlo Dobeška",
+      "category": "hudba",
+      "url": "https://goout.net/cs/jiri-schmitzer/szshroy/",
+      "image": "https://goout.net/i/126/1261454-383.jpg",
+      "genre": "písničkářství"
+    },
+    {
+      "title": "AKS – Akademičtí komorní sólisté",
+      "date": "4.12.2026",
+      "time": "19:30",
+      "venue": "Lichtenštejnský palác",
+      "category": "hudba",
+      "url": "https://goout.net/cs/aks-akademicti-komorni-soliste/szowuly/",
+      "image": "https://goout.net/i/042/422281-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "FRANTIŠEK SKÁLA & TŘASKAVÁ SMĚS KŘEST NOVÉHO ALBA ZKLAMAL",
+      "date": "04.12.2026",
+      "time": "",
+      "venue": "Palác Akropolis",
+      "category": "hudba",
+      "url": "https://palacakropolis.cz/work/33298?event_id=41254&genre=1&gsicon=1&no=62&page_id=38637",
+      "image": "https://palacakropolis.cz/images/photos/0026/5417/TS_IMG_1138-2_web_hp.JPG",
+      "genre": ""
+    },
+    {
       "title": "PatočkaFest: Pokoj25, Art Kills Me, Perlit, 2Mgs, Finners",
       "date": "5.12.2026",
       "time": "17:30",
@@ -3725,7 +2965,7 @@
     {
       "title": "FULCI / IT + MASTER BOOT RECORD / IT + AROTTENBIT / IT",
       "date": "05.12.2026",
-      "time": "19:00",
+      "time": "18:30",
       "venue": "Futurum Music Bar",
       "category": "hudba",
       "url": "https://futurum.musicbar.cz/program/master-boot-record-it-fulci-it-arottenbit-it/",
@@ -3750,16 +2990,6 @@
       "category": "hudba",
       "url": "https://www.crossclub.cz/cs/program/8736-liquid-night-lab-night-house/",
       "image": "https://www.crossclub.cz/data/resized/files/2019/cervenec/144x144c-2df1-cross.jpg",
-      "genre": ""
-    },
-    {
-      "title": "PALLADIAN/ES+CARMICHAEL/UK",
-      "date": "05.12.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41258&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "https://palacakropolis.cz/images/photos/0026/4625/PALLADIAN_Profile_Berlin_Horizontal_03_web_hp.jpg",
       "genre": ""
     },
     {
@@ -3983,6 +3213,16 @@
       "genre": ""
     },
     {
+      "title": "PALLADIAN/ES+CARMICHAEL/UK",
+      "date": "05.12.2026",
+      "time": "",
+      "venue": "Palác Akropolis",
+      "category": "hudba",
+      "url": "https://palacakropolis.cz/work/33298?event_id=41258&genre=1&gsicon=1&no=62&page_id=38637",
+      "image": "https://palacakropolis.cz/images/photos/0026/4625/PALLADIAN_Profile_Berlin_Horizontal_03_web_hp.jpg",
+      "genre": ""
+    },
+    {
       "title": "KAYA a Gaia Anzari",
       "date": "6.12.2026",
       "time": "18:30",
@@ -4020,16 +3260,6 @@
       "category": "hudba",
       "url": "https://www.crossclub.cz/cs/program/8737-sundej-se-sunday/",
       "image": "https://www.crossclub.cz/data/resized/files/2021/rijen/144x144c-8a17-sunday.jpg",
-      "genre": ""
-    },
-    {
-      "title": "OLIN \"45 LET V TOM\"",
-      "date": "06.12.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=40321&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "https://palacakropolis.cz/images/photos/0026/3866/OLIN_45_web_hp.jpeg",
       "genre": ""
     },
     {
@@ -4153,6 +3383,16 @@
       "genre": "blues"
     },
     {
+      "title": "OLIN \"45 LET V TOM\"",
+      "date": "06.12.2026",
+      "time": "",
+      "venue": "Palác Akropolis",
+      "category": "hudba",
+      "url": "https://palacakropolis.cz/work/33298?event_id=40321&genre=1&gsicon=1&no=62&page_id=38637",
+      "image": "https://palacakropolis.cz/images/photos/0026/3866/OLIN_45_web_hp.jpeg",
+      "genre": ""
+    },
+    {
       "title": "FreeZone: Matějfest: Klamat + hosté",
       "date": "7.12.2026",
       "time": "18:00",
@@ -4190,16 +3430,6 @@
       "category": "hudba",
       "url": "https://www.crossclub.cz/cs/program/8742-los-tekkenos/",
       "image": "https://www.crossclub.cz/data/resized/files/2015/zari/144x144c-5bf2-los-tekkenos.jpg",
-      "genre": ""
-    },
-    {
-      "title": "SPITFIRE COMPANY & PAST CANCEL",
-      "date": "07.12.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=40488&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
       "genre": ""
     },
     {
@@ -4263,6 +3493,16 @@
       "genre": ""
     },
     {
+      "title": "SPITFIRE COMPANY & PAST CANCEL",
+      "date": "07.12.2026",
+      "time": "",
+      "venue": "Palác Akropolis",
+      "category": "hudba",
+      "url": "https://palacakropolis.cz/work/33298?event_id=40488&genre=1&gsicon=1&no=62&page_id=38637",
+      "image": "",
+      "genre": ""
+    },
+    {
       "title": "The Agony (křest desky)",
       "date": "8.12.2026",
       "time": "19:30",
@@ -4310,16 +3550,6 @@
       "category": "hudba",
       "url": "https://www.crossclub.cz/cs/program/8743-unity-rage-techno/",
       "image": "https://www.crossclub.cz/data/resized/files/2016/srpen/144x144c-485b-techno-cave.jpg",
-      "genre": ""
-    },
-    {
-      "title": "AHMEDOVÁ, GEISLEROVÁ, DITTRICHOVÁ A BEZ POVÍDÁNÍ",
-      "date": "08.12.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=40489&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "https://palacakropolis.cz/images/photos/0026/7267/Ridina__1__web_hp.png",
       "genre": ""
     },
     {
@@ -4423,6 +3653,16 @@
       "genre": "blues"
     },
     {
+      "title": "AHMEDOVÁ, GEISLEROVÁ, DITTRICHOVÁ A BEZ POVÍDÁNÍ",
+      "date": "08.12.2026",
+      "time": "",
+      "venue": "Palác Akropolis",
+      "category": "hudba",
+      "url": "https://palacakropolis.cz/work/33298?event_id=40489&genre=1&gsicon=1&no=62&page_id=38637",
+      "image": "https://palacakropolis.cz/images/photos/0026/7267/Ridina__1__web_hp.png",
+      "genre": ""
+    },
+    {
       "title": "Pulz, YouLie, Dopamine Youth",
       "date": "9.12.2026",
       "time": "19:30",
@@ -4460,16 +3700,6 @@
       "category": "hudba",
       "url": "https://www.crossclub.cz/cs/program/8744-young-rock-night-techno-after/",
       "image": "https://www.crossclub.cz/data/resized/files/2026/prosinec/144x144c-ba3d-kon.jpg",
-      "genre": ""
-    },
-    {
-      "title": "MÁRIO BIHÁRI DÍKY ZUZCE NAVAROVÉ",
-      "date": "09.12.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=40211&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "https://palacakropolis.cz/images/photos/0026/4335/img_685057dbaffce0.30927875_web_hp.jpg",
       "genre": ""
     },
     {
@@ -4623,6 +3853,16 @@
       "genre": "jazz"
     },
     {
+      "title": "Koncert Petry Hapkov",
+      "date": "9.12.2026",
+      "time": "19:00",
+      "venue": "Salmovská literární kavárna",
+      "category": "hudba",
+      "url": "https://www.salmovska.cz",
+      "image": "",
+      "genre": "jazz"
+    },
+    {
       "title": "Natural, Crossband",
       "date": "9.12.2026",
       "time": "20:00",
@@ -4631,6 +3871,16 @@
       "url": "https://na-slamniku.cz/koncerty/",
       "image": "",
       "genre": "blues"
+    },
+    {
+      "title": "MÁRIO BIHÁRI DÍKY ZUZCE NAVAROVÉ",
+      "date": "09.12.2026",
+      "time": "",
+      "venue": "Palác Akropolis",
+      "category": "hudba",
+      "url": "https://palacakropolis.cz/work/33298?event_id=40211&genre=1&gsicon=1&no=62&page_id=38637",
+      "image": "https://palacakropolis.cz/images/photos/0026/4335/img_685057dbaffce0.30927875_web_hp.jpg",
+      "genre": ""
     },
     {
       "title": "Spektrum, Facool, Broucy na zádech",
@@ -4643,7 +3893,7 @@
       "genre": ""
     },
     {
-      "title": "Poletíme? – V PLNÉ SÍLE",
+      "title": "Poletíme? – V PLNÉ SÍLE – VYPRODÁNO",
       "date": "10.12.2026",
       "time": "19:00",
       "venue": "Lucerna Music Bar",
@@ -4670,16 +3920,6 @@
       "category": "hudba",
       "url": "https://www.crossclub.cz/cs/program/8745-dnb-night/",
       "image": "https://www.crossclub.cz/data/resized/files/2022/zari/144x144c-6726-dnb.jpg",
-      "genre": ""
-    },
-    {
-      "title": "TANTEHORSE S(t)IGMA",
-      "date": "10.12.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41516&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
       "genre": ""
     },
     {
@@ -4773,6 +4013,16 @@
       "genre": ""
     },
     {
+      "title": "SALO / UAV & SWINE DAILY: 300percs ☆ Brokeway ☆ Purplenightlights",
+      "date": "10.12.2026",
+      "time": "",
+      "venue": "Fuchs2",
+      "category": "hudba",
+      "url": "https://www.fuchs2.cz/events/salo-uav-swine-daily-300percs-brokeway-purplenightlights",
+      "image": "https://static.wixstatic.com/media/742259_c2d44fc72428415ea0747b2ae32868ee~mv2.jpg",
+      "genre": ""
+    },
+    {
       "title": "Amelie Siba + Orchard + Keiko Sei /live",
       "date": "10.12.2026",
       "time": "",
@@ -4809,7 +4059,7 @@
       "venue": "Klubovna Povaleč",
       "category": "hudba",
       "url": "https://www.dejvicka-klubovna.cz/event/delacita/",
-      "image": "https://www.dejvicka-klubovna.cz/wp-content/uploads/2026/09/KLUBOVNA-1024x683.jpg",
+      "image": "https://www.dejvicka-klubovna.cz/wp-content/uploads/2026/10/event_20261210_delacita.jpg",
       "genre": "dobrovolnický sbor"
     },
     {
@@ -4851,6 +4101,16 @@
       "url": "https://www.greendoors.cz/akce/antillectual-punk-nl/",
       "image": "",
       "genre": "punk"
+    },
+    {
+      "title": "TANTEHORSE S(t)IGMA",
+      "date": "10.12.2026",
+      "time": "",
+      "venue": "Palác Akropolis",
+      "category": "hudba",
+      "url": "https://palacakropolis.cz/work/33298?event_id=41516&genre=1&gsicon=1&no=62&page_id=38637",
+      "image": "",
+      "genre": ""
     },
     {
       "title": "36. GVPfest: Pastavbacku, Ay$kr, Devotch666, Yamaha Obama …",
@@ -4910,16 +4170,6 @@
       "category": "hudba",
       "url": "https://www.crossclub.cz/cs/program/8729-u-n-i-t-y-r-a-g-e-c-l-u-b-n-i-g-h-t/",
       "image": "https://www.crossclub.cz/data/resized/files/2026/listopad/144x144c-ea9c-uni.jpg",
-      "genre": ""
-    },
-    {
-      "title": "COCOTTE MINUTE+POST-IT+ANTEATER",
-      "date": "11.12.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=40215&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "https://palacakropolis.cz/images/photos/0026/4949/1IMG_0667_small_web_hp.jpg",
       "genre": ""
     },
     {
@@ -5123,6 +4373,16 @@
       "genre": "breaks, house, le donk, ukg, french bugo"
     },
     {
+      "title": "COCOTTE MINUTE+POST-IT+ANTEATER",
+      "date": "11.12.2026",
+      "time": "",
+      "venue": "Palác Akropolis",
+      "category": "hudba",
+      "url": "https://palacakropolis.cz/work/33298?event_id=40215&genre=1&gsicon=1&no=62&page_id=38637",
+      "image": "https://palacakropolis.cz/images/photos/0026/4949/1IMG_0667_small_web_hp.jpg",
+      "genre": ""
+    },
+    {
       "title": "25 let Guerilla Records",
       "date": "12.12.2026",
       "time": "17:00",
@@ -5180,16 +4440,6 @@
       "category": "hudba",
       "url": "https://www.crossclub.cz/cs/program/8747-anarchisticky-vecirek-knihy/",
       "image": "https://www.crossclub.cz/data/resized/files/2026/prosinec/144x144c-471f-ana.jpg",
-      "genre": ""
-    },
-    {
-      "title": "LETNÍ KAPELA",
-      "date": "12.12.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=40638&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "https://palacakropolis.cz/images/photos/0026/6222/LK26_zima_FB_Praha_web_hp.png",
       "genre": ""
     },
     {
@@ -5271,6 +4521,16 @@
       "url": "https://www.redutajazzclub.cz/program-cs",
       "image": "",
       "genre": "jazz"
+    },
+    {
+      "title": "Barování se Sandrou Novákovou a Filipem Rajmontem",
+      "date": "12.12.2026",
+      "time": "20:00",
+      "venue": "Malostranská Beseda",
+      "category": "hudba",
+      "url": "https://goout.net/cs/barovani-se-sandrou-novakovou-a-filipem-rajmontem/szjpiqy/",
+      "image": "https://goout.net/i/136/1362123-800.jpg",
+      "genre": ""
     },
     {
       "title": "NO NAME 30",
@@ -5391,6 +4651,16 @@
       "url": "https://na-slamniku.cz/koncerty/",
       "image": "",
       "genre": "blues"
+    },
+    {
+      "title": "LETNÍ KAPELA",
+      "date": "12.12.2026",
+      "time": "",
+      "venue": "Palác Akropolis",
+      "category": "hudba",
+      "url": "https://palacakropolis.cz/work/33298?event_id=40638&genre=1&gsicon=1&no=62&page_id=38637",
+      "image": "https://palacakropolis.cz/images/photos/0026/6222/LK26_zima_FB_Praha_web_hp.png",
+      "genre": ""
     },
     {
       "title": "MUSIC BAR – vstup zdarma!",
@@ -5763,16 +5033,6 @@
       "genre": ""
     },
     {
-      "title": "TANTEHORSE LIGHT IN THE DARKNESS (ČECHOVÁ+VIZVÁRY)",
-      "date": "15.12.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=40492&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
-      "genre": ""
-    },
-    {
       "title": "EROTIC SLAM V LESE",
       "date": "15.12.2026",
       "time": "19:30",
@@ -5913,6 +5173,16 @@
       "genre": "blues"
     },
     {
+      "title": "TANTEHORSE LIGHT IN THE DARKNESS (ČECHOVÁ+VIZVÁRY)",
+      "date": "15.12.2026",
+      "time": "",
+      "venue": "Palác Akropolis",
+      "category": "hudba",
+      "url": "https://palacakropolis.cz/work/33298?event_id=40492&genre=1&gsicon=1&no=62&page_id=38637",
+      "image": "",
+      "genre": ""
+    },
+    {
       "title": "Rybičky 48, special guest: Koblížci – VYPRODÁNO",
       "date": "16.12.2026",
       "time": "18:30",
@@ -5930,16 +5200,6 @@
       "category": "hudba",
       "url": "https://www.crossclub.cz/cs/program/8750-krizovatka/",
       "image": "https://www.crossclub.cz/data/resized/files/2016/cerven/144x144c-961d-cross-logo.jpg",
-      "genre": ""
-    },
-    {
-      "title": "MIREK KEMEL S KAPELOU",
-      "date": "16.12.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=40213&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "https://palacakropolis.cz/images/photos/0023/9419/MKemelFotoKapela5_2021aZuzkaB_nisch_web_hp.jpg",
       "genre": ""
     },
     {
@@ -6093,6 +5353,16 @@
       "genre": "blues"
     },
     {
+      "title": "MIREK KEMEL S KAPELOU",
+      "date": "16.12.2026",
+      "time": "",
+      "venue": "Palác Akropolis",
+      "category": "hudba",
+      "url": "https://palacakropolis.cz/work/33298?event_id=40213&genre=1&gsicon=1&no=62&page_id=38637",
+      "image": "https://palacakropolis.cz/images/photos/0023/9419/MKemelFotoKapela5_2021aZuzkaB_nisch_web_hp.jpg",
+      "genre": ""
+    },
+    {
       "title": "Abeceda strachu: Twajlajt (živí nebo mrtví?)",
       "date": "17.12.2026",
       "time": "18:00",
@@ -6130,16 +5400,6 @@
       "category": "hudba",
       "url": "https://www.crossclub.cz/cs/program/8751-rage-dnb-night/",
       "image": "https://www.crossclub.cz/data/resized/files/2022/zari/144x144c-6726-dnb.jpg",
-      "genre": ""
-    },
-    {
-      "title": "HM.. KONCERT PRO DĚTI",
-      "date": "17.12.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=40701&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "https://palacakropolis.cz/images/photos/0026/6798/Akropolis_detsky_1_web_hp.JPEG",
       "genre": ""
     },
     {
@@ -6293,6 +5553,16 @@
       "genre": "blues"
     },
     {
+      "title": "HM.. KONCERT PRO DĚTI",
+      "date": "17.12.2026",
+      "time": "",
+      "venue": "Palác Akropolis",
+      "category": "hudba",
+      "url": "https://palacakropolis.cz/work/33298?event_id=40701&genre=1&gsicon=1&no=62&page_id=38637",
+      "image": "https://palacakropolis.cz/images/photos/0026/6798/Akropolis_detsky_1_web_hp.JPEG",
+      "genre": ""
+    },
+    {
       "title": "Berem všechno",
       "date": "18.12.2026",
       "time": "21:00",
@@ -6340,16 +5610,6 @@
       "category": "hudba",
       "url": "https://www.crossclub.cz/cs/program/8752-techno-night-house-ukg-basement/",
       "image": "https://www.crossclub.cz/data/resized/files/artists/144x144c-23b8-ayzl.jpg",
-      "genre": ""
-    },
-    {
-      "title": "HENTAI CORPORATION - SHIRIMMING TOUR (KŘEST DESKY)",
-      "date": "18.12.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=40412&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "https://palacakropolis.cz/images/photos/0026/5285/HENTAI2026_SHIRIMMING_tour-FB-udalost10_web_hp.jpg",
       "genre": ""
     },
     {
@@ -6523,6 +5783,16 @@
       "genre": "blues"
     },
     {
+      "title": "HENTAI CORPORATION - SHIRIMMING TOUR (KŘEST DESKY)",
+      "date": "18.12.2026",
+      "time": "",
+      "venue": "Palác Akropolis",
+      "category": "hudba",
+      "url": "https://palacakropolis.cz/work/33298?event_id=40412&genre=1&gsicon=1&no=62&page_id=38637",
+      "image": "https://palacakropolis.cz/images/photos/0026/5285/HENTAI2026_SHIRIMMING_tour-FB-udalost10_web_hp.jpg",
+      "genre": ""
+    },
+    {
       "title": "Švindl + Blank Out + Bez Šance",
       "date": "19.12.2026",
       "time": "19:00",
@@ -6580,16 +5850,6 @@
       "category": "hudba",
       "url": "https://www.crossclub.cz/cs/program/8753-dnb-tv-winter-session-uk-garage-techno-house-stage/",
       "image": "https://www.crossclub.cz/data/resized/files/2022/rijen/144x144c-86c3-cross-club.jpg",
-      "genre": ""
-    },
-    {
-      "title": "PASTAVBACKU+SPECIAL GUESTS",
-      "date": "19.12.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=41021&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "https://palacakropolis.cz/images/photos/0026/6558/pastavbacku1__web_hp.jpg",
       "genre": ""
     },
     {
@@ -6693,6 +5953,16 @@
       "genre": ""
     },
     {
+      "title": "NIGHT RIDER: DJ Godfather ☆ Barbora ☆ Footclan ☆ Ryu",
+      "date": "19.12.2026",
+      "time": "",
+      "venue": "Fuchs2",
+      "category": "hudba",
+      "url": "https://www.fuchs2.cz/events/night-rider-dj-godfather-barbora-footclan-ryu",
+      "image": "https://static.wixstatic.com/media/742259_6faddf059aa645748ba543416f48ebd2~mv2.jpg",
+      "genre": "house, breakbeat, electro"
+    },
+    {
       "title": "Bike jesus Xmass: Karaoke party, Merch release, Olga Zhaldak",
       "date": "19.12.2026",
       "time": "",
@@ -6733,6 +6003,16 @@
       "genre": "blues"
     },
     {
+      "title": "PASTAVBACKU+SPECIAL GUESTS",
+      "date": "19.12.2026",
+      "time": "",
+      "venue": "Palác Akropolis",
+      "category": "hudba",
+      "url": "https://palacakropolis.cz/work/33298?event_id=41021&genre=1&gsicon=1&no=62&page_id=38637",
+      "image": "https://palacakropolis.cz/images/photos/0026/6558/pastavbacku1__web_hp.jpg",
+      "genre": ""
+    },
+    {
       "title": "MUSIC BAR – vstup zdarma!",
       "date": "20.12.2026",
       "time": "17:00",
@@ -6760,16 +6040,6 @@
       "category": "hudba",
       "url": "https://www.crossclub.cz/cs/program/8739-sundej-se-sunday/",
       "image": "https://www.crossclub.cz/data/resized/files/2021/rijen/144x144c-8a17-sunday.jpg",
-      "genre": ""
-    },
-    {
-      "title": "LATERNA MAGIKA PERPETUUM HAVEL",
-      "date": "20.12.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=40702&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
       "genre": ""
     },
     {
@@ -6893,6 +6163,16 @@
       "genre": "blues"
     },
     {
+      "title": "LATERNA MAGIKA PERPETUUM HAVEL",
+      "date": "20.12.2026",
+      "time": "",
+      "venue": "Palác Akropolis",
+      "category": "hudba",
+      "url": "https://palacakropolis.cz/work/33298?event_id=40702&genre=1&gsicon=1&no=62&page_id=38637",
+      "image": "",
+      "genre": ""
+    },
+    {
       "title": "MUSIC BAR – vstup zdarma!",
       "date": "21.12.2026",
       "time": "13:00",
@@ -6910,16 +6190,6 @@
       "category": "hudba",
       "url": "https://musicbar.cz/cs/program/rohony-hoste-2/",
       "image": "https://static.goout.cloud/musicbarcz/2026/10/7322af22-r_13-300x300.png",
-      "genre": ""
-    },
-    {
-      "title": "LATERNA MAGIKA PERPETUUM HAVEL",
-      "date": "21.12.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=40703&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
       "genre": ""
     },
     {
@@ -7033,6 +6303,16 @@
       "genre": "blues"
     },
     {
+      "title": "LATERNA MAGIKA PERPETUUM HAVEL",
+      "date": "21.12.2026",
+      "time": "",
+      "venue": "Palác Akropolis",
+      "category": "hudba",
+      "url": "https://palacakropolis.cz/work/33298?event_id=40703&genre=1&gsicon=1&no=62&page_id=38637",
+      "image": "",
+      "genre": ""
+    },
+    {
       "title": "FreeZone: Na Hraně, Banda, Bone to Pick",
       "date": "22.12.2026",
       "time": "18:00",
@@ -7060,16 +6340,6 @@
       "category": "hudba",
       "url": "https://www.crossclub.cz/cs/program/8754-dnb-night/",
       "image": "https://www.crossclub.cz/data/resized/files/galerie/interier/144x144c-ec09-cross-10-.jpeg",
-      "genre": ""
-    },
-    {
-      "title": "UŽ JSME DOMA – KŘEST REEDICE ALBA NEMILOVANÝ SVĚT",
-      "date": "22.12.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=40700&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "https://palacakropolis.cz/images/photos/0026/4985/UJD_web_hp.jpeg",
       "genre": ""
     },
     {
@@ -7141,6 +6411,16 @@
       "url": "https://na-slamniku.cz/koncerty/",
       "image": "",
       "genre": "blues"
+    },
+    {
+      "title": "UŽ JSME DOMA – KŘEST REEDICE ALBA NEMILOVANÝ SVĚT",
+      "date": "22.12.2026",
+      "time": "",
+      "venue": "Palác Akropolis",
+      "category": "hudba",
+      "url": "https://palacakropolis.cz/work/33298?event_id=40700&genre=1&gsicon=1&no=62&page_id=38637",
+      "image": "https://palacakropolis.cz/images/photos/0026/4985/UJD_web_hp.jpeg",
+      "genre": ""
     },
     {
       "title": "MUSIC BAR – vstup zdarma!",
@@ -8163,6 +7443,16 @@
       "genre": "thrash, rock, punk"
     },
     {
+      "title": "The Saxophone Legacy: Tribute to Coltrane, Getz, Rollins & Young",
+      "date": "06.01.2027",
+      "time": "19:00",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
+    },
+    {
       "title": "Big Band Trumpets – Kings of Swing Tribute to Duke Ellington, Quincy Jones, Dizzy Gillespie, Glen Miller…",
       "date": "07.01.2027",
       "time": "19:00",
@@ -8593,6 +7883,16 @@
       "genre": ""
     },
     {
+      "title": "Elias & The Shepherds, Gambrz Reprs, Tamala",
+      "date": "19.1.2027",
+      "time": "20:00",
+      "venue": "Rock Café",
+      "category": "hudba",
+      "url": "https://rockcafe.cz/cs/program/elias-the-shepherds-gambrz-reprs-tamala/",
+      "image": "https://static.goout.cloud/rockcafecz/2026/12/59b572f9-plakat_obr-250x167.jpg",
+      "genre": "rock, folk, rap"
+    },
+    {
       "title": "Timeless Legends: Celebrating the Legacy of Michael Jackson, AC Jobim, Herbie Hancock, and Duke Ellington",
       "date": "19.01.2027",
       "time": "19:00",
@@ -8651,6 +7951,16 @@
       "url": "https://goout.net/cs/hosi-krest-alba-kyticky-zviratka%2Bhost-jana-rychterova/szutrpy/",
       "image": "https://goout.net/i/141/1412394-800.jpg",
       "genre": "rock, punk, folk, country"
+    },
+    {
+      "title": "Piano Legends Unite: A Tribute to Chick Corea, Herbie Hancock, and Oscar Peterson",
+      "date": "21.01.2027",
+      "time": "19:00",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
     },
     {
       "title": "MANOWAR",
@@ -9143,6 +8453,16 @@
       "genre": "jazz"
     },
     {
+      "title": "qazaq indie - dudeontheguitar + SAMRATTAMA + Zere",
+      "date": "01.02.2027",
+      "time": "19:30",
+      "venue": "Archa+",
+      "category": "hudba",
+      "url": "https://archa-plus.cz/cz/program/detail/983/2027-02-01-qazaq-indie-dudeontheguitar-samrattama-zere",
+      "image": "https://archa-plus.cz/cz/image-manipulation/resize?filename=%2Fimages%2Fqazaq2.png&width=500&height=500",
+      "genre": "alternativa, indie"
+    },
+    {
       "title": "Terapie sdílením: HeartCore",
       "date": "1.2.2027",
       "time": "18:30",
@@ -9163,6 +8483,16 @@
       "genre": ""
     },
     {
+      "title": "The Saxophone Legacy: Tribute to Coltrane, Getz, Rollins & Young",
+      "date": "02.02.2027",
+      "time": "19:00",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
+    },
+    {
       "title": "Noah Gundersen (USA)",
       "date": "03.02.2027",
       "time": "19:30",
@@ -9171,6 +8501,16 @@
       "url": "https://cafevlese.cz/events/noah-gundersen-usa/",
       "image": "",
       "genre": ""
+    },
+    {
+      "title": "Queens Sing the Blue Notes: A Tribute to Bessie Smith, Dinah Washington, Etta James, Janis Joplin",
+      "date": "03.02.2027",
+      "time": "19:00",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
     },
     {
       "title": "RHAPSODY OF FIRE / IT + SERIOUS BLACK / DE + SILVER DUST / CH + AEON GODS / GR + MELODIUS DEITE / TH",
@@ -10523,6 +9863,16 @@
       "genre": "jazz"
     },
     {
+      "title": "PŘESUNUTO DO MEETFACTORY / RFP CONCERTS present South Arcade",
+      "date": "10.3.2027",
+      "time": "",
+      "venue": "Fuchs2",
+      "category": "hudba",
+      "url": "https://www.fuchs2.cz/events/presunuto-do-meetfactory-rfp-concerts-present-south-arcade",
+      "image": "https://static.wixstatic.com/media/742259_cd01496ca4c54cb488a724d9b59fe7dc~mv2.png",
+      "genre": "elektronika, metal, rock, punk"
+    },
+    {
       "title": "Dead Butterflies",
       "date": "10.3.2027",
       "time": "20:00",
@@ -10531,6 +9881,16 @@
       "url": "https://goout.net/cs/dead-butterflies/szpbony/",
       "image": "https://goout.net/i/140/1407829-383.jpg",
       "genre": "screamo"
+    },
+    {
+      "title": "True Spirit Tour 2027: No Turning Back (NL), Dagger Threat …",
+      "date": "11.3.2027",
+      "time": "18:30",
+      "venue": "Rock Café",
+      "category": "hudba",
+      "url": "https://rockcafe.cz/cs/program/true-spirit-tour-2027-no-turning-back-nl-dagger-threat-de-peace-of-mind-de-curselifter-nl/",
+      "image": "https://static.goout.cloud/rockcafecz/2026/12/447460c9-935146445_2927548374287698_2505752679372927583_n-250x167.jpeg",
+      "genre": "hardcore"
     },
     {
       "title": "Palaye Royale 2027",
@@ -10823,6 +10183,16 @@
       "genre": ""
     },
     {
+      "title": "Sto zvířat",
+      "date": "18.3.2027",
+      "time": "20:00",
+      "venue": "Rock Café",
+      "category": "hudba",
+      "url": "https://rockcafe.cz/cs/program/sto-zvirat-8/",
+      "image": "https://static.goout.cloud/rockcafecz/2026/12/e130632c-932172302_4092075661099410_7219880029819129311_n-250x167.jpeg",
+      "genre": "reggae"
+    },
+    {
       "title": "Big Band Trumpets – Kings of Swing Tribute to Duke Ellington, Quincy Jones, Dizzy Gillespie, Glen Miller…",
       "date": "18.03.2027",
       "time": "19:00",
@@ -11041,6 +10411,16 @@
       "url": "https://www.modravopice.cz/akce/punk-za-dvacku-3/",
       "image": "https://www.modravopice.eu/art/plakat-default.jpg",
       "genre": "punk"
+    },
+    {
+      "title": "Malthusian + Coscradh",
+      "date": "23.3.2027",
+      "time": "20:00",
+      "venue": "Subzero",
+      "category": "hudba",
+      "url": "https://www.facebook.com/events/1816775749375800",
+      "image": "",
+      "genre": "death metal, metal"
     },
     {
       "title": "Slovenský motivační minifestival",
@@ -13653,6 +13033,16 @@
       "genre": ""
     },
     {
+      "title": "Dymytry se symfonickým orchestrem",
+      "date": "11.12.2027",
+      "time": "",
+      "venue": "Prague Congress Centre",
+      "category": "hudba",
+      "url": "https://goout.net/cs/dymytry-se-symfonickym-orchestrem/szlqhny/",
+      "image": "https://www.praguecc.cz/users_data/images/fotky_akce/26115_cs.png",
+      "genre": ""
+    },
+    {
       "title": "HABERA & TEAM",
       "date": "11.12.2027",
       "time": "19:30",
@@ -13661,6 +13051,16 @@
       "url": "https://www.o2arena.cz/events/habera-team/",
       "image": "https://cdn.static-assets.cz/20261116-195541/1080x1080-1-654f137cf2e5.jpg",
       "genre": ""
+    },
+    {
+      "title": "Rock for People presents: Cloudy June (DE)",
+      "date": "12.12.2027",
+      "time": "19:00",
+      "venue": "Rock Café",
+      "category": "hudba",
+      "url": "https://rockcafe.cz/cs/program/rock-for-people-presents-cloudy-june-de/",
+      "image": "https://static.goout.cloud/rockcafecz/2026/12/b1f100e4-cj-1080x1080-1-250x167.png",
+      "genre": "rock"
     },
     {
       "title": "TILL LINDEMANN – World Tour 2027",
@@ -13750,6 +13150,16 @@
       "category": "hudba",
       "url": "https://www.o2universum.cz/events/thomas-anders-from-modern-talking-2028/",
       "image": "https://www.o2arena.cz/wp-content/uploads/2026/11/thomas-anders-1080x1080-1.jpg",
+      "genre": "pop"
+    },
+    {
+      "title": "CARMEN 20 LET",
+      "date": "10.5.2028",
+      "time": "20:00",
+      "venue": "O2 Arena",
+      "category": "hudba",
+      "url": "https://www.o2arena.cz/events/carmen-20-let/",
+      "image": "https://www.o2arena.cz/wp-content/uploads/2026/12/carmen-bannery-o2-1080x1080-1.jpg",
       "genre": "pop"
     },
     {
