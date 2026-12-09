@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08T15:39:01.807850+00:00",
-  "count": 1380,
+  "updated": "2026-12-09T18:04:15.718197+00:00",
+  "count": 1405,
   "events": [
     {
       "title": "The Opening Party 2027",
@@ -181,6 +181,16 @@
       "url": "https://www.jazzdock.cz/cs/koncert/groove-dock-jazz-to-dance-univ-38",
       "image": "https://www.jazzdock.cz/media/cache/middle/uploads/images/interpreter/dj.webp",
       "genre": "jazz, electro"
+    },
+    {
+      "title": "Ambient Session – Mikoláš Růžička & Pierre",
+      "date": "10.1.2026",
+      "time": "",
+      "venue": "Atrium Žižkov",
+      "category": "hudba",
+      "url": "https://atriumzizkov.cz/predstaveni/hudba/ambient-session-mikolas-ruzicka-pierre/ambient-session-mikolas-ruzicka-pierre-2/",
+      "image": "https://atriumzizkov.cz/wp-content/uploads/2026/05/IMG_7577-e1778747613478.jpg",
+      "genre": ""
     },
     {
       "title": "Revival Swing Band & Lenka MalinováNedělní Dixie",
@@ -413,7 +423,7 @@
       "genre": "jazz"
     },
     {
-      "title": "Byt číslo 4 – křest alba",
+      "title": "Byt číslo 4 – křest alba, support: 301",
       "date": "20.1.2026",
       "time": "19:00",
       "venue": "Lucerna Music Bar",
@@ -713,6 +723,16 @@
       "genre": "concert, drum&bass, electro, grime"
     },
     {
+      "title": "Hudební Odyssea: Jakub Jedlinský a mladí",
+      "date": "29.1.2026",
+      "time": "",
+      "venue": "Atrium Žižkov",
+      "category": "hudba",
+      "url": "https://atriumzizkov.cz/predstaveni/hudba/hudebni-odyssea-jakub-jedlinsky-a-mladi/29-01-27-v-18-00/",
+      "image": "https://atriumzizkov.cz/wp-content/uploads/2026/12/PJ26-05-17_salon-zus_HR_029©-Prazske-jaro_Petra-Hajska-e1796834042919.jpg",
+      "genre": ""
+    },
+    {
       "title": "František Uhlíř Team ft. Andy Schofield",
       "date": "29.01.2026",
       "time": "19:00",
@@ -791,6 +811,16 @@
       "url": "https://palacakropolis.cz/work/33298?event_id=41186&genre=1&gsicon=1&no=62&page_id=38637",
       "image": "",
       "genre": ""
+    },
+    {
+      "title": "SCHMALGAUZEN (UA)",
+      "date": "31.01.2026",
+      "time": "",
+      "venue": "Roxy",
+      "category": "hudba",
+      "url": "https://www.roxy.cz/events/detail/5255/schmalgauzen",
+      "image": "https://www.roxy.cz/upload/temp/schmalgauzen-band-photo-800x800-bru6r3qyenop-crop-480-480.jpg",
+      "genre": "concert, drum&bass, electro, grime"
     },
     {
       "title": "Dixieland MessengersNedělní Dixie",
@@ -1153,6 +1183,16 @@
       "genre": "jazz"
     },
     {
+      "title": "Rene Trossman & Little Big Band",
+      "date": "19.02.2026",
+      "time": "22:00",
+      "venue": "Jazz Dock",
+      "category": "hudba",
+      "url": "https://www.jazzdock.cz/cs/koncert/rene-trossman-little-big-band-5",
+      "image": "https://www.jazzdock.cz/media/cache/middle/uploads/images/interpreter/rene-661788dd6ad84879839434.webp",
+      "genre": "jazz, blues"
+    },
+    {
       "title": "LẨU–VYPRÁVĚNÍ U JÍDLA",
       "date": "20.02.2026",
       "time": "",
@@ -1341,6 +1381,16 @@
       "url": "https://meetfactory.cz/cs/program/detail/protomartyr",
       "image": "https://meetfactory.cz/media/images/rescaled/Protomartyr_Hyatt_Hill_1_Credit_Trevor_Naud_72dpi-320x426.jpg",
       "genre": "post-punk, noise rock, rock, punk"
+    },
+    {
+      "title": "Big Band Pražského salonního orchestruNedělní Dixie",
+      "date": "28.02.2026",
+      "time": "16:00",
+      "venue": "Jazz Dock",
+      "category": "hudba",
+      "url": "https://www.jazzdock.cz/cs/koncert/big-band-prazskeho-salonniho-orchestru-nedelni-dixie-25",
+      "image": "https://www.jazzdock.cz/media/cache/middle/uploads/images/interpreter/dixie_mozaika%20bez%20napisu.webp",
+      "genre": "jazz"
     },
     {
       "title": "Tommy Castro & The Painkillers (USA)Koncertní série Blues Alive 2027",
@@ -1729,7 +1779,7 @@
       "venue": "Jazz Dock",
       "category": "hudba",
       "url": "https://www.jazzdock.cz/cs/koncert/muff-30",
-      "image": "https://www.jazzdock.cz/media/cache/middle/uploads/images/interpreter/13-MUFF%20%28M-KLUB%29-4-3.webp",
+      "image": "https://www.jazzdock.cz/media/cache/middle/uploads/images/event/upoutavka-muff-18-3-2027-6b192ca8d46e8839199890.webp",
       "genre": "elektronika, rock, jazz"
     },
     {
@@ -2003,7 +2053,7 @@
       "genre": ""
     },
     {
-      "title": "Mňága a Žďorp – 40 let, + support: Slepé Střevo",
+      "title": "Mňága a Žďorp – 40 let, support: Slepé Střevo",
       "date": "4.4.2026",
       "time": "19:00",
       "venue": "Lucerna Music Bar",
@@ -2023,7 +2073,7 @@
       "genre": ""
     },
     {
-      "title": "Mňága a Žďorp – 40 let, + support: Věra Faldýnová",
+      "title": "Mňága a Žďorp – 40 let, support: Věra Faldýnová",
       "date": "5.4.2026",
       "time": "19:00",
       "venue": "Lucerna Music Bar",
@@ -2043,7 +2093,7 @@
       "genre": ""
     },
     {
-      "title": "Mňága a Žďorp – 40 let, + support: Masomlejn",
+      "title": "Mňága a Žďorp – 40 let, support: Masomlejn",
       "date": "6.4.2026",
       "time": "19:00",
       "venue": "Lucerna Music Bar",
@@ -2063,17 +2113,7 @@
       "genre": ""
     },
     {
-      "title": "Buty",
-      "date": "06.04.2026",
-      "time": "21:00",
-      "venue": "Jazz Dock",
-      "category": "hudba",
-      "url": "https://www.jazzdock.cz/cs/koncert/buty-14",
-      "image": "https://www.jazzdock.cz/media/cache/middle/uploads/images/event/upoutavka-buty-6-4-2027-6b16916fbf7eb940990656.webp",
-      "genre": "jazz"
-    },
-    {
-      "title": "Mňága a Žďorp – 40 let, + support: Lufťáci",
+      "title": "Mňága a Žďorp – 40 let, support: Lufťáci",
       "date": "7.4.2026",
       "time": "19:00",
       "venue": "Lucerna Music Bar",
@@ -2091,16 +2131,6 @@
       "url": "https://palacakropolis.cz/work/33298?event_id=41326&genre=1&gsicon=1&no=62&page_id=38637",
       "image": "",
       "genre": ""
-    },
-    {
-      "title": "Buty",
-      "date": "07.04.2026",
-      "time": "21:00",
-      "venue": "Jazz Dock",
-      "category": "hudba",
-      "url": "https://www.jazzdock.cz/cs/koncert/buty-15",
-      "image": "https://www.jazzdock.cz/media/cache/middle/uploads/images/event/upoutavka-buty-7-4-2027-6b1691d032fad134818359.webp",
-      "genre": "jazz"
     },
     {
       "title": "FIRE! – MATS GUSTAFSSON, JOHAN BERTHLING, MARIÁ PORTUGAL/BR/SE",
@@ -2141,6 +2171,16 @@
       "url": "https://musicbar.cz/cs/program/the-cinematic-orchestra-uk-2/",
       "image": "https://static.goout.cloud/musicbarcz/2026/10/4d2a16ef-the-cinematic-orchestra_press-shot_2019_approved_lead-300x300.jpg",
       "genre": "jazz, soul"
+    },
+    {
+      "title": "Vojtěch Dyk & D.Y.K.",
+      "date": "12.4.2026",
+      "time": "18:30",
+      "venue": "Lucerna Music Bar",
+      "category": "hudba",
+      "url": "https://musicbar.cz/cs/program/vojtech-dyk-d-y-k/",
+      "image": "https://static.goout.cloud/musicbarcz/2026/12/4e2d351c-dykohrani5-300x300.jpg",
+      "genre": ""
     },
     {
       "title": "FEKETE SERETLEK EXIT",
@@ -2383,7 +2423,7 @@
       "genre": "world music, r&b, jazz, soul"
     },
     {
-      "title": "Buty – 40 let",
+      "title": "Buty – 40 let – VYPRODÁNO",
       "date": "25.4.2026",
       "time": "19:30",
       "venue": "Lucerna Music Bar",
@@ -2393,7 +2433,7 @@
       "genre": ""
     },
     {
-      "title": "Buty – 40 let",
+      "title": "Buty – 40 let – VYPRODÁNO",
       "date": "26.4.2026",
       "time": "19:30",
       "venue": "Lucerna Music Bar",
@@ -2591,6 +2631,16 @@
       "url": "https://musicbar.cz/cs/program/lentourloop-fr/",
       "image": "https://static.goout.cloud/musicbarcz/2026/11/6aa1a25b-4aeb-4e20-9ed5-bfa3e8928072-300x300.jpg",
       "genre": "hip-hop, reggae"
+    },
+    {
+      "title": "Blind Yeo",
+      "date": "13.05.2026",
+      "time": "20.00",
+      "venue": "MeetFactory",
+      "category": "hudba",
+      "url": "https://meetfactory.cz/cs/program/detail/blind-yeo",
+      "image": "https://meetfactory.cz/media/images/rescaled/yeo-320x426.jpg",
+      "genre": "blues"
     },
     {
       "title": "CHARLOTTE CARDIN (CA)",
@@ -2813,6 +2863,16 @@
       "genre": "concert, drum&bass, electro, grime"
     },
     {
+      "title": "Marc Scibilia (US)",
+      "date": "23.06.2026",
+      "time": "",
+      "venue": "Roxy",
+      "category": "hudba",
+      "url": "https://www.roxy.cz/events/detail/5253/marc-scibilia",
+      "image": "https://www.roxy.cz/upload/temp/sq-pu0bvtocyouf-crop-480-480.jpg",
+      "genre": "concert, drum&bass, electro, grime"
+    },
+    {
       "title": "WILCO (US)",
       "date": "27.06.2026",
       "time": "",
@@ -2850,6 +2910,16 @@
       "category": "hudba",
       "url": "https://musicbar.cz/cs/program/nada-valova-2/",
       "image": "https://static.goout.cloud/musicbarcz/2026/11/dfb7828d-nadavyber-51-300x300.jpg",
+      "genre": ""
+    },
+    {
+      "title": "IVA BITTOVÁ & VLADIMÍR VÁCLAVEK BÍLÉ INFERNO – 30 LET OD VZNIKU LEGENDY+SPECIAL GUEST",
+      "date": "29.09.2026",
+      "time": "",
+      "venue": "Palác Akropolis",
+      "category": "hudba",
+      "url": "https://palacakropolis.cz/work/33298?event_id=41418&genre=1&gsicon=1&no=62&page_id=38637",
+      "image": "",
       "genre": ""
     },
     {
@@ -2903,6 +2973,16 @@
       "genre": ""
     },
     {
+      "title": "Buty",
+      "date": "12.10.2026",
+      "time": "20:00",
+      "venue": "Jazz Dock",
+      "category": "hudba",
+      "url": "https://www.jazzdock.cz/cs/koncert/buty-14",
+      "image": "https://www.jazzdock.cz/media/cache/middle/uploads/images/interpreter/buty.webp",
+      "genre": "jazz"
+    },
+    {
       "title": "IVA BITTOVÁ & VLADIMÍR VÁCLAVEK BÍLÉ INFERNO – 30 LET OD VZNIKU LEGENDY",
       "date": "13.10.2026",
       "time": "",
@@ -2911,6 +2991,16 @@
       "url": "https://palacakropolis.cz/work/33298?event_id=41009&genre=1&gsicon=1&no=62&page_id=38637",
       "image": "",
       "genre": ""
+    },
+    {
+      "title": "Buty",
+      "date": "13.10.2026",
+      "time": "20:00",
+      "venue": "Jazz Dock",
+      "category": "hudba",
+      "url": "https://www.jazzdock.cz/cs/koncert/buty-15",
+      "image": "https://www.jazzdock.cz/media/cache/middle/uploads/images/interpreter/buty.webp",
+      "genre": "jazz"
     },
     {
       "title": "IVA BITTOVÁ & VLADIMÍR VÁCLAVEK BÍLÉ INFERNO – 30 LET OD VZNIKU LEGENDY",
@@ -3001,16 +3091,6 @@
       "url": "https://www.redutajazzclub.cz/program-cs",
       "image": "",
       "genre": "jazz"
-    },
-    {
-      "title": "Ilustrovaná výstava Táňy Sekerkové „SBÍRKY“",
-      "date": "1.12.2026",
-      "time": "0:00",
-      "venue": "Café Na půl cesty",
-      "category": "hudba",
-      "url": "https://www.greendoors.cz/akce/ilustrovana-vystava-tany-sekerkove-sbirky/",
-      "image": "",
-      "genre": ""
     },
     {
       "title": "Tonya Graves",
@@ -3253,76 +3333,6 @@
       "genre": "jazz"
     },
     {
-      "title": "The Agony (křest desky)",
-      "date": "8.12.2026",
-      "time": "19:30",
-      "venue": "Rock Café",
-      "category": "hudba",
-      "url": "https://rockcafe.cz/cs/program/the-agony-krest-desky/",
-      "image": "https://static.goout.cloud/rockcafecz/2026/11/47b8ad85-theagony_2026_audreyliska_1-250x167.jpeg",
-      "genre": "rock"
-    },
-    {
-      "title": "Monkey Business – křest alba",
-      "date": "8.12.2026",
-      "time": "19:30",
-      "venue": "Lucerna Music Bar",
-      "category": "hudba",
-      "url": "https://musicbar.cz/cs/program/monkey-business-35/",
-      "image": "https://static.goout.cloud/musicbarcz/2025/08/3b87072d-lmb-web-spravny-2-300x300.png",
-      "genre": ""
-    },
-    {
-      "title": "Anna Jozefína a Pruhovaný holub",
-      "date": "8.12.2026",
-      "time": "19:00",
-      "venue": "Čítárna Unijazz",
-      "category": "hudba",
-      "url": "https://citarna.unijazz.cz/events/anna-jozefina-a-pruhovany-holub/",
-      "image": "https://citarna.unijazz.cz/wp-content/uploads/2026/11/Malostranska-Beseda-19-02-26-Only-originals_Hana-Gorlichova_web-6-Anna-Rehakova-1.jpeg",
-      "genre": "pop"
-    },
-    {
-      "title": "UNITY RAGE TECHNO",
-      "date": "8.12.2026",
-      "time": "",
-      "venue": "Cross Club",
-      "category": "hudba",
-      "url": "https://www.crossclub.cz/cs/program/8743-unity-rage-techno/",
-      "image": "https://www.crossclub.cz/data/resized/files/2016/srpen/144x144c-485b-techno-cave.jpg",
-      "genre": ""
-    },
-    {
-      "title": "AHMEDOVÁ, GEISLEROVÁ, DITTRICHOVÁ A BEZ POVÍDÁNÍ",
-      "date": "08.12.2026",
-      "time": "",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=40489&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "https://palacakropolis.cz/images/photos/0026/7267/Ridina__1__web_hp.png",
-      "genre": ""
-    },
-    {
-      "title": "Bragolin (NL) & Carrellee (US)",
-      "date": "08.12.2026",
-      "time": "19:30",
-      "venue": "Café v lese",
-      "category": "hudba",
-      "url": "https://cafevlese.cz/events/bragolin-nl-carrellee-us/",
-      "image": "https://goout.net/i/140/1400157-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Předvánoční setkání písničkářek",
-      "date": "8.12.2026",
-      "time": "",
-      "venue": "Kaštan",
-      "category": "hudba",
-      "url": "https://kastan.cz/akce/predvanocni-setkani-pisnickarek/",
-      "image": "https://kastan.cz/wp-content/uploads/2026/11/08122026.jpg",
-      "genre": "Koncert"
-    },
-    {
       "title": "Sisa Feher & Vojtěch ProcházkaJust a Gigolo (SK/CZ)",
       "date": "08.12.2026",
       "time": "20:00",
@@ -3339,7 +3349,7 @@
       "venue": "Reduta Jazz Club",
       "category": "hudba",
       "url": "https://www.redutajazzclub.cz/program-cs",
-      "image": "https://goout.net/i/114/1140499-383.jpg",
+      "image": "",
       "genre": "jazz"
     },
     {
@@ -3353,36 +3363,6 @@
       "genre": "jazz"
     },
     {
-      "title": "Epydemye",
-      "date": "08.12.2026",
-      "time": "20:00",
-      "venue": "Malostranská Beseda",
-      "category": "hudba",
-      "url": "https://goout.net/cs/epydemye/szmptny/",
-      "image": "https://goout.net/i/125/1252279-800.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Horáček Swing Orchestra",
-      "date": "8.12.2026",
-      "time": "19:00",
-      "venue": "Cargo Gallery",
-      "category": "hudba",
-      "url": "https://cargogallery.cz/akce/horacek-swing-orchestra/",
-      "image": "https://cargogallery.cz/wp-content/uploads/2026/11/HSO_small-222-756x454.jpg",
-      "genre": "swing"
-    },
-    {
-      "title": "Very Merry Arts",
-      "date": "8.12.2026",
-      "time": "",
-      "venue": "Bike Jesus",
-      "category": "hudba",
-      "url": "https://connect.boomevents.org/cs/spolek-studentu-arts-managementu-zs-dtzke/very-merry-arts-jircu",
-      "image": "",
-      "genre": "techno"
-    },
-    {
       "title": "JAZZ BLUFFERS",
       "date": "8.12.2026",
       "time": "19:00",
@@ -3391,196 +3371,6 @@
       "url": "https://www.salmovska.cz",
       "image": "",
       "genre": "jazz, dixieland"
-    },
-    {
-      "title": "Folimanka Blues",
-      "date": "8.12.2026",
-      "time": "20:00",
-      "venue": "Na Slamníku",
-      "category": "hudba",
-      "url": "https://na-slamniku.cz/koncerty/",
-      "image": "",
-      "genre": "blues"
-    },
-    {
-      "title": "Koncert vážné hudby",
-      "date": "8.12.2026",
-      "time": "13:00",
-      "venue": "Lobkowiczký palác na Pražském hradě",
-      "category": "hudba",
-      "url": "https://goout.net/cs/koncert-vazne-hudby/szjnphy/",
-      "image": "https://goout.net/i/129/1294076-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Classic Spectacular – Beethoven, Vivaldi, Smetana",
-      "date": "8.12.2026",
-      "time": "16:00",
-      "venue": "Kostel Nejsvětějšího Salvátora",
-      "category": "hudba",
-      "url": "https://goout.net/cs/classic-spectacular-beethoven-vivaldi-smetana/szkijny/",
-      "image": "https://goout.net/i/133/1333350-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Mladí ladí dětem: Timbalooloo pro rodiče s dětmi",
-      "date": "8.12.2026",
-      "time": "16:30",
-      "venue": "Žižkostel",
-      "category": "hudba",
-      "url": "https://goout.net/cs/mladi-ladi-detem-timbalooloo-pro-rodice-s-detmi/szyuwmy/",
-      "image": "https://goout.net/i/132/1323929-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Christmas Concert in Old Prague",
-      "date": "8.12.2026",
-      "time": "16:30",
-      "venue": "Kostel sv. Jiljí",
-      "category": "hudba",
-      "url": "https://goout.net/cs/christmas-concert-in-old-prague/szfxehy/",
-      "image": "https://goout.net/i/136/1366722-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Classic Spectacular s varhany – Vivaldi, Mozart, Bach",
-      "date": "8.12.2026",
-      "time": "17:00",
-      "venue": "Zrcadlová kaple Klementina",
-      "category": "hudba",
-      "url": "https://goout.net/cs/classic-spectacular-s-varhany-vivaldi-mozart-bach/szdudey/",
-      "image": "https://goout.net/i/133/1332555-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Adventní koncert Tichého světa umělecky tlumočený do znakového jazyka",
-      "date": "8.12.2026",
-      "time": "18:00",
-      "venue": "Bazilika sv. Petra a Pavla",
-      "category": "hudba",
-      "url": "https://goout.net/cs/adventni-koncert-ticheho-sveta-umelecky-tlumoceny-do-znakoveho-jazyka/szyoroy/",
-      "image": "https://goout.net/i/141/1410066-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Prague Impro Room / Young Artists Stage feat. Jesse Simpson",
-      "date": "8.12.2026",
-      "time": "18:15",
-      "venue": "Goethe-Institut",
-      "category": "hudba",
-      "url": "https://goout.net/cs/prague-impro-room-young-artists-stage-feat-jesse-simpson/szkxupy/",
-      "image": "https://goout.net/i/121/1214065-383.jpg",
-      "genre": "folk"
-    },
-    {
-      "title": "Jakub Jan Ryba Česká mše vánoční",
-      "date": "8.12.2026",
-      "time": "18:30",
-      "venue": "KD Ládví",
-      "category": "hudba",
-      "url": "https://goout.net/cs/jakub-jan-ryba-ceska-mse-vanocni/szshjoy/",
-      "image": "https://goout.net/i/131/1318003-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Voices of Christmas",
-      "date": "8.12.2026",
-      "time": "19:00",
-      "venue": "KD Star",
-      "category": "hudba",
-      "url": "https://goout.net/cs/voices-of-christmas/szschqy/",
-      "image": "https://goout.net/i/141/1413482-383.jpg",
-      "genre": "world music"
-    },
-    {
-      "title": "Nothing in Between: The Simple, Complicated Life of Hedy Lamarr",
-      "date": "8.12.2026",
-      "time": "19:00",
-      "venue": "Rakouské kulturní fórum",
-      "category": "hudba",
-      "url": "https://goout.net/cs/nothing-in-between-the-simple-complicated-life-of-hedy-lamarr/sziktpy/",
-      "image": "https://goout.net/i/141/1412637-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Richard Pachman + Dita Hořínková + Art Family: Adventní koncert",
-      "date": "8.12.2026",
-      "time": "19:00",
-      "venue": "Kostel sv. Mikuláše",
-      "category": "hudba",
-      "url": "https://goout.net/cs/richard-pachman+dita-horinkova+art-family-adventni-koncert/szvmroy/",
-      "image": "https://goout.net/i/141/1410014-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "G. F. Händel: Mesiáš",
-      "date": "8.12.2026",
-      "time": "19:00",
-      "venue": "Kostel sv. Šimona a Judy",
-      "category": "hudba",
-      "url": "https://goout.net/cs/g-f-handel-mesias/szhvbmy/",
-      "image": "https://goout.net/i/135/1351022-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Classic Spectacular s piánem – Vivaldi, Chopin, Bizet",
-      "date": "8.12.2026",
-      "time": "19:00",
-      "venue": "Zrcadlová kaple Klementina",
-      "category": "hudba",
-      "url": "https://goout.net/cs/classic-spectacular-s-pianem-vivaldi-chopin-bizet/szjseey/",
-      "image": "https://goout.net/i/133/1332555-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Quest! Very Soft Opening 1: Ursula Sereghy + bogdan sekalski",
-      "date": "8.12.2026",
-      "time": "19:30",
-      "venue": "QUEST",
-      "category": "hudba",
-      "url": "https://goout.net/cs/quest-very-soft-opening-1-ursula-sereghy+bogdan-sekalski/szqlkqy/",
-      "image": "https://goout.net/i/141/1414037-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Láska, vzdor a smrt",
-      "date": "8.12.2026",
-      "time": "19:30",
-      "venue": "Divadlo Kolowrat",
-      "category": "hudba",
-      "url": "https://goout.net/cs/laska-vzdor-a-smrt/szggsoy/",
-      "image": "https://goout.net/i/135/1357670-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Kuchyňská revue & Příběh vojáka",
-      "date": "8.12.2026",
-      "time": "19:30",
-      "venue": "Lichtenštejnský palác",
-      "category": "hudba",
-      "url": "https://goout.net/cs/kuchynska-revue-and-pribeh-vojaka/szqynky/",
-      "image": "https://goout.net/i/139/1396767-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Stará paní tančí swing",
-      "date": "8.12.2026",
-      "time": "20:00",
-      "venue": "U Staré paní Jazz & Cocktail Club",
-      "category": "hudba",
-      "url": "https://goout.net/cs/stara-pani-tanci-swing/szystmy/",
-      "image": "https://goout.net/i/116/1165115-383.jpg",
-      "genre": "jazz, blues, swing"
-    },
-    {
-      "title": "DDUCKIES , NOX23",
-      "date": "08.12.2026",
-      "time": "19:00",
-      "venue": "Klub 007 Strahov",
-      "category": "hudba",
-      "url": "https://klub007strahov.cz/events/dduckies-cz-nox23-cz/",
-      "image": "",
-      "genre": "POP PUNK"
     },
     {
       "title": "Pulz, YouLie, Dopamine Youth",
@@ -3601,6 +3391,16 @@
       "url": "https://futurum.musicbar.cz/program/5nizza-ua-3/",
       "image": "https://futurum.musicbar.cz/wp-content/uploads/2026/10/5nizza-800x480.jpg",
       "genre": ""
+    },
+    {
+      "title": "VENI, VIDI, VICI , MAGPIE MISCHIEF , OVERRATED YOUTH",
+      "date": "09.12.2026",
+      "time": "18:30",
+      "venue": "Klub 007 Strahov",
+      "category": "hudba",
+      "url": "https://klub007strahov.cz/events/veni-vidi-vici-cz-magpie-mischief-cz-overrated-youth-cz/",
+      "image": "",
+      "genre": "POST PUNK / PSYCHEDELIC ROCK / INDIE"
     },
     {
       "title": "YOUNG ROCK NIGHT & TECHNO AFTER",
@@ -3963,14 +3763,34 @@
       "genre": ""
     },
     {
-      "title": "VENI, VIDI, VICI , MAGPIE MISCHIEF , OVERRATED YOUTH",
-      "date": "09.12.2026",
-      "time": "18:30",
-      "venue": "Klub 007 Strahov",
+      "title": "SuperStar SuperFinále",
+      "date": "9.12.2026",
+      "time": "20:00",
+      "venue": "O2 Arena",
       "category": "hudba",
-      "url": "https://klub007strahov.cz/events/veni-vidi-vici-cz-magpie-mischief-cz-overrated-youth-cz/",
-      "image": "",
-      "genre": "POST PUNK / PSYCHEDELIC ROCK / INDIE"
+      "url": "https://goout.net/cs/superstar-superfinale/szoifpy/",
+      "image": "https://goout.net/i/141/1411477-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Massimo Pupillo (Zu) & Thighpaulsandra (COIL) present: UREDDA",
+      "date": "9.12.2026",
+      "time": "20:00",
+      "venue": "Punctum",
+      "category": "hudba",
+      "url": "https://goout.net/cs/massimo-pupillo-zu-and-thighpaulsandra-coil-present-uredda/szfhdmy/",
+      "image": "https://goout.net/i/140/1402907-383.jpg",
+      "genre": "post-punk, house, punk"
+    },
+    {
+      "title": "Olympic: Bombarďák tour 2026",
+      "date": "9.12.2026",
+      "time": "20:00",
+      "venue": "Forum Karlín",
+      "category": "hudba",
+      "url": "https://goout.net/cs/olympic-bombardak-tour-2026/szlvehy/",
+      "image": "https://goout.net/i/137/1376180-383.jpg",
+      "genre": ""
     },
     {
       "title": "Spektrum, Facool, Broucy na zádech",
@@ -4069,7 +3889,7 @@
       "venue": "Reduta Jazz Club",
       "category": "hudba",
       "url": "https://www.redutajazzclub.cz/program-cs",
-      "image": "",
+      "image": "https://goout.net/i/050/509861-383.jpg",
       "genre": "jazz"
     },
     {
@@ -4143,7 +3963,7 @@
       "genre": "death metal, grindcore, metal, noise"
     },
     {
-      "title": "Zosima Quartet",
+      "title": "Zosima Quartet-ZRUŠENO",
       "date": "10.12.2026",
       "time": "19:00",
       "venue": "Chodovská tvrz",
@@ -4193,14 +4013,164 @@
       "genre": "blues"
     },
     {
-      "title": "ANTILLECTUAL (punk, NL)",
+      "title": "Koncert vážné hudby",
+      "date": "10.12.2026",
+      "time": "13:00",
+      "venue": "Lobkowiczký palác na Pražském hradě",
+      "category": "hudba",
+      "url": "https://goout.net/cs/koncert-vazne-hudby/szlnphy/",
+      "image": "https://goout.net/i/129/1294076-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Christmas Concert in Old Prague",
+      "date": "10.12.2026",
+      "time": "16:30",
+      "venue": "Kostel sv. Jiljí",
+      "category": "hudba",
+      "url": "https://goout.net/cs/christmas-concert-in-old-prague/szgxehy/",
+      "image": "https://goout.net/i/136/1366722-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Classic Spectacular s varhany – Vivaldi, Mozart, Bach",
+      "date": "10.12.2026",
+      "time": "17:00",
+      "venue": "Zrcadlová kaple Klementina",
+      "category": "hudba",
+      "url": "https://goout.net/cs/classic-spectacular-s-varhany-vivaldi-mozart-bach/szfudey/",
+      "image": "https://goout.net/i/133/1332555-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Classic Spectacular – Beethoven, Vivaldi, Smetana",
+      "date": "10.12.2026",
+      "time": "17:30",
+      "venue": "Kostel Nejsvětějšího Salvátora",
+      "category": "hudba",
+      "url": "https://goout.net/cs/classic-spectacular-beethoven-vivaldi-smetana/szjijny/",
+      "image": "https://goout.net/i/133/1333350-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Hallelujah",
+      "date": "10.12.2026",
+      "time": "17:30",
+      "venue": "Španělská synagoga",
+      "category": "hudba",
+      "url": "https://goout.net/cs/hallelujah/szjgbfy/",
+      "image": "https://goout.net/i/105/1057014-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Vánoční ladění",
+      "date": "10.12.2026",
+      "time": "19:00",
+      "venue": "KD Star",
+      "category": "hudba",
+      "url": "https://goout.net/cs/vanocni-ladeni/szpdhqy/",
+      "image": "https://goout.net/i/141/1413482-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Na koladu jsme přišli k vám!",
+      "date": "10.12.2026",
+      "time": "19:00",
+      "venue": "Betlémská kaple",
+      "category": "hudba",
+      "url": "https://goout.net/cs/na-koladu-jsme-prisli-k-vam/szvempy/",
+      "image": "https://goout.net/i/131/1319325-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Adventní koncert Českého kytarového orchestru",
+      "date": "10.12.2026",
+      "time": "19:00",
+      "venue": "Novoměstská radnice",
+      "category": "hudba",
+      "url": "https://goout.net/cs/adventni-koncert-ceskeho-kytaroveho-orchestru/szapdpy/",
+      "image": "https://goout.net/i/141/1411118-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Kultura Š+H: Jakub Jan Ryba – Česká mše vánoční",
+      "date": "10.12.2026",
+      "time": "19:00",
+      "venue": "Základní škola a mateřská škola Šeberov",
+      "category": "hudba",
+      "url": "https://goout.net/cs/kultura-s+h-jakub-jan-ryba-ceska-mse-vanocni/szagtny/",
+      "image": "https://goout.net/i/140/1408395-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Šest na pětce: České filharmonické kvarteto",
+      "date": "10.12.2026",
+      "time": "19:00",
+      "venue": "Komunitní prostor Smíchov",
+      "category": "hudba",
+      "url": "https://goout.net/cs/sest-na-petce-ceske-filharmonicke-kvarteto/szilqiy/",
+      "image": "https://goout.net/i/139/1392676-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Classic Spectacular s piánem – Vivaldi, Chopin, Bizet",
+      "date": "10.12.2026",
+      "time": "19:00",
+      "venue": "Zrcadlová kaple Klementina",
+      "category": "hudba",
+      "url": "https://goout.net/cs/classic-spectacular-s-pianem-vivaldi-chopin-bizet/szlseey/",
+      "image": "https://goout.net/i/133/1332555-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Slavné varhanní koncerty",
+      "date": "10.12.2026",
+      "time": "19:00",
+      "venue": "Kostel sv. Františka z Assisi",
+      "category": "hudba",
+      "url": "https://goout.net/cs/slavne-varhanni-koncerty/szjhcey/",
+      "image": "https://goout.net/i/108/1089457-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Quest! Very Soft Opening 2: Arash Ghasemi + Orinoko & Exhausted Modern",
       "date": "10.12.2026",
       "time": "19:30",
-      "venue": "Café Na půl cesty",
+      "venue": "QUEST",
       "category": "hudba",
-      "url": "https://www.greendoors.cz/akce/antillectual-punk-nl/",
-      "image": "",
-      "genre": "punk"
+      "url": "https://goout.net/cs/quest-very-soft-opening-2-arash-ghasemi+orinoko-and-exhausted-modern/sztokqy/",
+      "image": "https://goout.net/i/129/1290966-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "teige + Kosmetik institut | Wombat Live Sessions #4",
+      "date": "10.12.2026",
+      "time": "19:30",
+      "venue": "Kampus Hybernská",
+      "category": "hudba",
+      "url": "https://goout.net/cs/teige+kosmetik-institut-wombat-live-sessions-4/szetupy/",
+      "image": "https://goout.net/i/141/1412796-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Art Sounds: rivermoans",
+      "date": "10.12.2026",
+      "time": "19:30",
+      "venue": "Galerie Rudolfinum",
+      "category": "hudba",
+      "url": "https://goout.net/cs/art-sounds-rivermoans/szsmtpy/",
+      "image": "https://goout.net/i/141/1412659-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Dunaj - 40 let na scéně (1986–2026)",
+      "date": "10.12.2026",
+      "time": "19:30",
+      "venue": "Palác Akropolis",
+      "category": "hudba",
+      "url": "https://goout.net/cs/dunaj-40-let-na-scene-1986-2026/szcckky/",
+      "image": "https://goout.net/i/139/1396050-383.jpg",
+      "genre": "rock"
     },
     {
       "title": "36. GVPfest: Pastavbacku, Ay$kr, Devotch666, Yamaha Obama …",
@@ -4231,6 +4201,16 @@
       "url": "https://futurum.musicbar.cz/program/hand-grenade-wotaznik-emreis-nasty-ratz/",
       "image": "https://futurum.musicbar.cz/wp-content/uploads/2026/11/Hand-Grenade-Promo-1-800x480.jpg",
       "genre": ""
+    },
+    {
+      "title": "ALL BLESSED KILLS , SIGHTLESS ERA , SUNBLIND",
+      "date": "11.12.2026",
+      "time": "18:30",
+      "venue": "Klub 007 Strahov",
+      "category": "hudba",
+      "url": "https://klub007strahov.cz/events/all-blessed-kills-cz-sightless-era-cz-sunblind-cz/",
+      "image": "",
+      "genre": "METAL CORE"
     },
     {
       "title": "Velká vánoční show 2026 - DPvJU",
@@ -4413,16 +4393,6 @@
       "genre": "elektronika, techno, rock, noise"
     },
     {
-      "title": "KONCERT",
-      "date": "11.12.2026",
-      "time": "20:00",
-      "venue": "Modrá Vopice",
-      "category": "hudba",
-      "url": "https://www.modravopice.cz/akce/koncert-219/",
-      "image": "https://www.modravopice.eu/art/plakat-default.jpg",
-      "genre": ""
-    },
-    {
       "title": "White Hat + Voluptas + Graf Vampyrsky",
       "date": "11.12.2026",
       "time": "20:00",
@@ -4463,14 +4433,14 @@
       "genre": "breaks, house, le donk, ukg, french bugo"
     },
     {
-      "title": "ALL BLESSED KILLS , SIGHTLESS ERA , SUNBLIND",
+      "title": "KONCERT",
       "date": "11.12.2026",
-      "time": "18:30",
-      "venue": "Klub 007 Strahov",
+      "time": "20:00",
+      "venue": "Modrá Vopice",
       "category": "hudba",
-      "url": "https://klub007strahov.cz/events/all-blessed-kills-cz-sightless-era-cz-sunblind-cz/",
-      "image": "",
-      "genre": "METAL CORE"
+      "url": "https://www.modravopice.cz/akce/koncert-219/",
+      "image": "https://www.modravopice.eu/art/plakat-default.jpg",
+      "genre": ""
     },
     {
       "title": "25 let Guerilla Records",
@@ -4501,6 +4471,16 @@
       "url": "https://futurum.musicbar.cz/program/punk-rock-xmas-vol-19-the-fialky-stara-puska-nezfales-stamgasti/",
       "image": "https://futurum.musicbar.cz/wp-content/uploads/2026/10/THE_FIALKY-promo2026-2-3k2-scaled-1-800x480.jpg",
       "genre": "rock, punk"
+    },
+    {
+      "title": "LYSSA , MOZ , UKWXXX VÁNOČNÍ BESÍDKA SILVER",
+      "date": "12.12.2026",
+      "time": "18:30",
+      "venue": "Klub 007 Strahov",
+      "category": "hudba",
+      "url": "https://klub007strahov.cz/events/lyssa-cz-moz-cz-ukwxxx-cz/",
+      "image": "",
+      "genre": "ROCKET"
     },
     {
       "title": "TECHNO HOUSE MYSTIKA BASEMENT & DNB MAIN STAGE",
@@ -4683,16 +4663,6 @@
       "genre": ""
     },
     {
-      "title": "BARBARSKÝ ČOCH VÁNOČNÍ V PRAZE",
-      "date": "12.12.2026",
-      "time": "18:00",
-      "venue": "Modrá Vopice",
-      "category": "hudba",
-      "url": "https://www.modravopice.cz/akce/koncert-122/",
-      "image": "https://www.modravopice.cz/wp-content/uploads/2026/02/863541166_1194108526519421_4527834418446127837_n.jpg",
-      "genre": "alternativa, punk"
-    },
-    {
       "title": "Batsave ☥12☥12",
       "date": "12.12.2026",
       "time": "20:00",
@@ -4729,8 +4699,18 @@
       "venue": "Klubovna Povaleč",
       "category": "hudba",
       "url": "https://www.dejvicka-klubovna.cz/event/votchi-4/",
+      "image": "https://www.dejvicka-klubovna.cz/wp-content/uploads/2026/12/votschi-ai-xmas.jpg",
+      "genre": "rock"
+    },
+    {
+      "title": "IDEFIX",
+      "date": "12.12.2026",
+      "time": "22:00",
+      "venue": "Klubovna Povaleč",
+      "category": "hudba",
+      "url": "https://www.dejvicka-klubovna.cz/event/idefix-2/",
       "image": "https://www.dejvicka-klubovna.cz/wp-content/uploads/2026/09/KLUBOVNA-1024x683.jpg",
-      "genre": "garage rock / post-punk"
+      "genre": "dj set nad barem"
     },
     {
       "title": "Tango",
@@ -4743,24 +4723,14 @@
       "genre": "blues"
     },
     {
-      "title": "Sethorus // Blizzard // Fóbie",
+      "title": "BARBARSKÝ ČOCH VÁNOČNÍ V PRAZE",
       "date": "12.12.2026",
-      "time": "19:00",
-      "venue": "Café Na půl cesty",
+      "time": "18:00",
+      "venue": "Modrá Vopice",
       "category": "hudba",
-      "url": "https://www.greendoors.cz/akce/sethorus-blizzard-fobie/",
-      "image": "",
-      "genre": ""
-    },
-    {
-      "title": "LYSSA , MOZ , UKWXXX VÁNOČNÍ BESÍDKA SILVER",
-      "date": "12.12.2026",
-      "time": "18:30",
-      "venue": "Klub 007 Strahov",
-      "category": "hudba",
-      "url": "https://klub007strahov.cz/events/lyssa-cz-moz-cz-ukwxxx-cz/",
-      "image": "",
-      "genre": "ROCKET"
+      "url": "https://www.modravopice.cz/akce/koncert-122/",
+      "image": "https://www.modravopice.cz/wp-content/uploads/2026/02/863541166_1194108526519421_4527834418446127837_n.jpg",
+      "genre": "alternativa, punk"
     },
     {
       "title": "MUSIC BAR – vstup zdarma!",
@@ -4923,14 +4893,14 @@
       "genre": ""
     },
     {
-      "title": "Ebbb (UK), (Hearthnoize)",
+      "title": "Ebbb (UK)",
       "date": "13.12.2026",
       "time": "19:30",
       "venue": "Klubovna Povaleč",
       "category": "hudba",
       "url": "https://www.dejvicka-klubovna.cz/event/ebbb-uk-hearthnoize/",
-      "image": "https://www.dejvicka-klubovna.cz/wp-content/uploads/2026/09/KLUBOVNA-1024x683.jpg",
-      "genre": "hip-hop / rap / trap"
+      "image": "https://www.dejvicka-klubovna.cz/wp-content/uploads/2026/12/ebbb.jpeg",
+      "genre": "electronic and avant-pop"
     },
     {
       "title": "ZUZI & PETR",
@@ -4963,7 +4933,7 @@
       "genre": ""
     },
     {
-      "title": "Buty – 40 let – PŘESUNUTO NA 26. 4. 2027",
+      "title": "Buty – 40 let – PŘESUNUTO NA 26. 4. 2027 – VYPRODÁNO",
       "date": "14.12.2026",
       "time": "19:30",
       "venue": "Lucerna Music Bar",
@@ -5063,16 +5033,6 @@
       "genre": ""
     },
     {
-      "title": "SOUKROMÁ PARTY",
-      "date": "14.12.2026",
-      "time": "18:00",
-      "venue": "Modrá Vopice",
-      "category": "hudba",
-      "url": "https://www.modravopice.cz/akce/soukroma-party-10/",
-      "image": "https://www.modravopice.cz/wp-content/uploads/2026/11/cosettesblog-dog-5311981_1920.jpg",
-      "genre": ""
-    },
-    {
       "title": "Pražský salonní orchestr",
       "date": "14.12.2026",
       "time": "15:00",
@@ -5091,6 +5051,16 @@
       "url": "https://www.salmovska.cz",
       "image": "",
       "genre": "swing"
+    },
+    {
+      "title": "SOUKROMÁ PARTY",
+      "date": "14.12.2026",
+      "time": "18:00",
+      "venue": "Modrá Vopice",
+      "category": "hudba",
+      "url": "https://www.modravopice.cz/akce/soukroma-party-10/",
+      "image": "https://www.modravopice.cz/wp-content/uploads/2026/11/cosettesblog-dog-5311981_1920.jpg",
+      "genre": ""
     },
     {
       "title": "Obscure presents: Mental Cruelty (DE), Ov Sulfur (USA), …",
@@ -5259,8 +5229,8 @@
       "venue": "Klubovna Povaleč",
       "category": "hudba",
       "url": "https://www.dejvicka-klubovna.cz/event/trioky-hermes-2/",
-      "image": "https://www.dejvicka-klubovna.cz/wp-content/uploads/2026/09/KLUBOVNA-1024x683.jpg",
-      "genre": "psychedelic rock / garage rock"
+      "image": "https://www.dejvicka-klubovna.cz/wp-content/uploads/2026/12/trioky-erme.jpg",
+      "genre": "psychedelic, progressive, grunge"
     },
     {
       "title": "MARKĚTA BUREŠOVÁ a PETRA BÍLKOVÁ…večer",
@@ -5290,6 +5260,16 @@
       "category": "hudba",
       "url": "https://musicbar.cz/cs/program/rybicky-48-3/",
       "image": "https://static.goout.cloud/musicbarcz/2026/10/ff838ba7-r48_poppunk-4-300x300.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Martina Pártlová",
+      "date": "16.12.2026",
+      "time": "18:30",
+      "venue": "Lucerna Music Bar",
+      "category": "hudba",
+      "url": "https://musicbar.cz/cs/program/martina-partlova/",
+      "image": "https://static.goout.cloud/musicbarcz/2026/12/909b7280-1413971-800-300x300.jpg",
       "genre": ""
     },
     {
@@ -5413,16 +5393,6 @@
       "genre": "pop"
     },
     {
-      "title": "SOUKROMÁ PARTY",
-      "date": "16.12.2026",
-      "time": "18:00",
-      "venue": "Modrá Vopice",
-      "category": "hudba",
-      "url": "https://www.modravopice.cz/akce/soukroma-party-11/",
-      "image": "https://www.modravopice.cz/wp-content/uploads/2026/11/ipicture-teddy-bear-10215815_1920.jpg",
-      "genre": ""
-    },
-    {
       "title": "Benefiční Koncert Pro Vumáče A Statek Hella",
       "date": "16.12.2026",
       "time": "20:00",
@@ -5443,16 +5413,6 @@
       "genre": ""
     },
     {
-      "title": "Jolly Joker & PBU",
-      "date": "16.12.2026",
-      "time": "",
-      "venue": "Klubovna Povaleč",
-      "category": "hudba",
-      "url": "https://www.dejvicka-klubovna.cz/event/jolly-joker-pbu/",
-      "image": "https://www.dejvicka-klubovna.cz/wp-content/uploads/2026/09/KLUBOVNA-1024x683.jpg",
-      "genre": "avant-garde rock / progressive rock"
-    },
-    {
       "title": "PoorFloyd",
       "date": "16.12.2026",
       "time": "20:00",
@@ -5461,6 +5421,16 @@
       "url": "https://na-slamniku.cz/koncerty/",
       "image": "",
       "genre": "blues"
+    },
+    {
+      "title": "SOUKROMÁ PARTY",
+      "date": "16.12.2026",
+      "time": "18:00",
+      "venue": "Modrá Vopice",
+      "category": "hudba",
+      "url": "https://www.modravopice.cz/akce/soukroma-party-11/",
+      "image": "https://www.modravopice.cz/wp-content/uploads/2026/11/ipicture-teddy-bear-10215815_1920.jpg",
+      "genre": ""
     },
     {
       "title": "Abeceda strachu: Twajlajt (živí nebo mrtví?)",
@@ -5491,6 +5461,16 @@
       "url": "https://futurum.musicbar.cz/program/portless/",
       "image": "https://futurum.musicbar.cz/wp-content/uploads/2026/06/494169300_1193682318883371_3976029290090269703_n-800x480.jpg",
       "genre": ""
+    },
+    {
+      "title": "HLYNA , NEUTOPIA",
+      "date": "17.12.2026",
+      "time": "19:00",
+      "venue": "Klub 007 Strahov",
+      "category": "hudba",
+      "url": "https://klub007strahov.cz/events/hlyna-cz-neutopia-cz/",
+      "image": "",
+      "genre": "PUNK GRUNGE"
     },
     {
       "title": "RAGE DNB NIGHT",
@@ -5613,16 +5593,6 @@
       "genre": "punk"
     },
     {
-      "title": "KONCERT",
-      "date": "17.12.2026",
-      "time": "20:00",
-      "venue": "Modrá Vopice",
-      "category": "hudba",
-      "url": "https://www.modravopice.cz/akce/koncert-301/",
-      "image": "https://www.modravopice.eu/art/plakat-default.jpg",
-      "genre": ""
-    },
-    {
       "title": "Maustetytöt",
       "date": "17.12.2026",
       "time": "20:00",
@@ -5640,6 +5610,16 @@
       "category": "hudba",
       "url": "https://www.facebook.com/events/1522340805944944/",
       "image": "",
+      "genre": ""
+    },
+    {
+      "title": "Honey T – Drumy i Nedrumy",
+      "date": "17.12.2026",
+      "time": "22:00",
+      "venue": "Klubovna Povaleč",
+      "category": "hudba",
+      "url": "https://www.dejvicka-klubovna.cz/event/honey-t-drumy-i-nedrumy/",
+      "image": "https://www.dejvicka-klubovna.cz/wp-content/uploads/2026/09/KLUBOVNA-1024x683.jpg",
       "genre": ""
     },
     {
@@ -5663,14 +5643,14 @@
       "genre": "blues"
     },
     {
-      "title": "HLYNA , NEUTOPIA",
+      "title": "KONCERT",
       "date": "17.12.2026",
-      "time": "19:00",
-      "venue": "Klub 007 Strahov",
+      "time": "20:00",
+      "venue": "Modrá Vopice",
       "category": "hudba",
-      "url": "https://klub007strahov.cz/events/hlyna-cz-neutopia-cz/",
-      "image": "",
-      "genre": "PUNK GRUNGE"
+      "url": "https://www.modravopice.cz/akce/koncert-301/",
+      "image": "https://www.modravopice.eu/art/plakat-default.jpg",
+      "genre": ""
     },
     {
       "title": "Berem všechno",
@@ -5695,12 +5675,22 @@
     {
       "title": "Adam Freeland / UK + special guest: Duncan Forbes / UK + support: Josef Sedloň",
       "date": "18.12.2026",
-      "time": "19:00",
+      "time": "19:30",
       "venue": "Futurum Music Bar",
       "category": "hudba",
       "url": "https://futurum.musicbar.cz/program/adam-freeland-uk-special-guest-duncan-forbes-uk-support-josef-sedlon/",
       "image": "https://futurum.musicbar.cz/wp-content/uploads/2026/11/adam-in-corfu-800x480.jpg",
       "genre": "soul"
+    },
+    {
+      "title": "VÁNOČNÍ",
+      "date": "18.12.2026",
+      "time": "19:00",
+      "venue": "Klub 007 Strahov",
+      "category": "hudba",
+      "url": "https://klub007strahov.cz/events/vanocni-skaparada/",
+      "image": "",
+      "genre": "SKAPARÁDA! DJs Buqi, Maykl & ALEŠ, VINCAK & SELECTOR EVIL JUDGE"
     },
     {
       "title": "TEKNO NIGHT & HOUSE UKG BASEMENT",
@@ -5863,16 +5853,6 @@
       "genre": "alternativa, elektronika, hardcore, indie"
     },
     {
-      "title": "RITUAL OF BONECRUSHER",
-      "date": "18.12.2026",
-      "time": "18:00",
-      "venue": "Modrá Vopice",
-      "category": "hudba",
-      "url": "https://www.modravopice.cz/akce/koncert-298/",
-      "image": "https://www.modravopice.cz/wp-content/uploads/2026/09/POSTER-IG.jpg",
-      "genre": ""
-    },
-    {
       "title": "ÅRABROT: Rite of Dionysus European Tour",
       "date": "18.12.2026",
       "time": "20:00",
@@ -5881,6 +5861,26 @@
       "url": "https://www.facebook.com/events/1098319262763812/",
       "image": "",
       "genre": "alternativa, noise"
+    },
+    {
+      "title": "slyš: Adam the World + Klara Wodehn + Samuel",
+      "date": "18.12.2026",
+      "time": "19:30",
+      "venue": "Klubovna Povaleč",
+      "category": "hudba",
+      "url": "https://www.dejvicka-klubovna.cz/event/slys-adam-the-world-klara-wodehn-samuel/",
+      "image": "https://www.dejvicka-klubovna.cz/wp-content/uploads/2026/12/adam-world.jpeg",
+      "genre": "hip-hop / rap / trap"
+    },
+    {
+      "title": "dj nespaloush + dj avšak",
+      "date": "18.12.2026",
+      "time": "23:00",
+      "venue": "Klubovna Povaleč",
+      "category": "hudba",
+      "url": "https://www.dejvicka-klubovna.cz/event/dj-nespaloush-a-dj-avsak-shemda/",
+      "image": "https://www.dejvicka-klubovna.cz/wp-content/uploads/2026/09/KLUBOVNA-1024x683.jpg",
+      "genre": ""
     },
     {
       "title": "TROISS",
@@ -5903,14 +5903,14 @@
       "genre": "blues"
     },
     {
-      "title": "VÁNOČNÍ",
+      "title": "RITUAL OF BONECRUSHER",
       "date": "18.12.2026",
-      "time": "19:00",
-      "venue": "Klub 007 Strahov",
+      "time": "18:00",
+      "venue": "Modrá Vopice",
       "category": "hudba",
-      "url": "https://klub007strahov.cz/events/vanocni-skaparada/",
-      "image": "",
-      "genre": "SKAPARÁDA! DJs Buqi, Maykl & ALEŠ, VINCAK & SELECTOR EVIL JUDGE"
+      "url": "https://www.modravopice.cz/akce/koncert-298/",
+      "image": "https://www.modravopice.cz/wp-content/uploads/2026/09/POSTER-IG.jpg",
+      "genre": ""
     },
     {
       "title": "Švindl + Blank Out + Bez Šance",
@@ -5951,6 +5951,16 @@
       "url": "https://futurum.musicbar.cz/program/spirit-of-smokie/",
       "image": "https://futurum.musicbar.cz/wp-content/uploads/2026/11/1a-800x480.jpg",
       "genre": ""
+    },
+    {
+      "title": "GREEN MONSTER , PSYCHO BEETS",
+      "date": "19.12.2026",
+      "time": "18:30",
+      "venue": "Klub 007 Strahov",
+      "category": "hudba",
+      "url": "https://klub007strahov.cz/events/green-monster-cz-psycho-beets-pl/",
+      "image": "",
+      "genre": "psychobilly"
     },
     {
       "title": "DNB TV WINTER SESSION & UK GARAGE – TECHNO – HOUSE STAGE",
@@ -6093,16 +6103,6 @@
       "genre": "alternativa, elektronika, hardcore, indie"
     },
     {
-      "title": "KONCERT",
-      "date": "19.12.2026",
-      "time": "20:00",
-      "venue": "Modrá Vopice",
-      "category": "hudba",
-      "url": "https://www.modravopice.cz/akce/koncert-229/",
-      "image": "https://www.modravopice.eu/art/plakat-default.jpg",
-      "genre": ""
-    },
-    {
       "title": "Unreal Tournament Vol. 7",
       "date": "19.12.2026",
       "time": "20:00",
@@ -6111,6 +6111,16 @@
       "url": "https://www.facebook.com/events/1352035343566796/",
       "image": "",
       "genre": "hardcore, punk"
+    },
+    {
+      "title": "Magnetic Void",
+      "date": "19.12.2026",
+      "time": "22:30",
+      "venue": "Klubovna Povaleč",
+      "category": "hudba",
+      "url": "https://www.dejvicka-klubovna.cz/event/magnetic-void-2/",
+      "image": "https://www.dejvicka-klubovna.cz/wp-content/uploads/2026/09/KLUBOVNA-1024x683.jpg",
+      "genre": "experimental, synth"
     },
     {
       "title": "Caffee Prdelatté",
@@ -6123,14 +6133,14 @@
       "genre": "blues"
     },
     {
-      "title": "GREEN MONSTER , PSYCHO BEETS",
+      "title": "KONCERT",
       "date": "19.12.2026",
-      "time": "18:30",
-      "venue": "Klub 007 Strahov",
+      "time": "20:00",
+      "venue": "Modrá Vopice",
       "category": "hudba",
-      "url": "https://klub007strahov.cz/events/green-monster-cz-psycho-beets-pl/",
-      "image": "",
-      "genre": "psychobilly"
+      "url": "https://www.modravopice.cz/akce/koncert-229/",
+      "image": "https://www.modravopice.eu/art/plakat-default.jpg",
+      "genre": ""
     },
     {
       "title": "MUSIC BAR – vstup zdarma!",
@@ -6151,6 +6161,16 @@
       "url": "https://musicbar.cz/cs/program/redzed-3/",
       "image": "https://static.goout.cloud/musicbarcz/2026/10/b20e6760-redzed-hero-300x300.jpg",
       "genre": "doom, trap"
+    },
+    {
+      "title": "ALLTGAZE , THE THUMPERS , THE DOTS",
+      "date": "20.12.2026",
+      "time": "18:00",
+      "venue": "Klub 007 Strahov",
+      "category": "hudba",
+      "url": "https://klub007strahov.cz/events/alltgaze-cz-the-thumpers-cz-the-dots-cz/",
+      "image": "",
+      "genre": "ROCK"
     },
     {
       "title": "SUNDEJ SE SUNDAY",
@@ -6303,16 +6323,6 @@
       "genre": "blues"
     },
     {
-      "title": "ALLTGAZE , THE THUMPERS , THE DOTS",
-      "date": "20.12.2026",
-      "time": "18:00",
-      "venue": "Klub 007 Strahov",
-      "category": "hudba",
-      "url": "https://klub007strahov.cz/events/alltgaze-cz-the-thumpers-cz-the-dots-cz/",
-      "image": "",
-      "genre": "ROCK"
-    },
-    {
       "title": "MUSIC BAR – vstup zdarma!",
       "date": "21.12.2026",
       "time": "13:00",
@@ -6433,6 +6443,16 @@
       "genre": ""
     },
     {
+      "title": "Stříbrný Rafael + Dr. Latecock a Anselmo",
+      "date": "21.12.2026",
+      "time": "19:30",
+      "venue": "Klubovna Povaleč",
+      "category": "hudba",
+      "url": "https://www.dejvicka-klubovna.cz/event/stribrny-rafael-dr-latecock-a-anselmo/",
+      "image": "https://www.dejvicka-klubovna.cz/wp-content/uploads/2026/12/261221RAFAELLL-scaled.jpg",
+      "genre": "rap"
+    },
+    {
       "title": "Tradiční vánoční JIŘÍ ŠLUPKA SVĚRÁK & NEJEN BLUES –",
       "date": "21.12.2026",
       "time": "19:00",
@@ -6461,6 +6481,16 @@
       "url": "https://rockcafe.cz/cs/program/freezone-na-hrane-banda-bone-to-pick/",
       "image": "https://static.goout.cloud/rockcafecz/2026/11/2d942e82-img_5948-250x167.jpeg",
       "genre": "rock"
+    },
+    {
+      "title": "U-PRAG",
+      "date": "22.12.2026",
+      "time": "19:00",
+      "venue": "Klub 007 Strahov",
+      "category": "hudba",
+      "url": "https://klub007strahov.cz/events/u-prag-cz/",
+      "image": "",
+      "genre": "ROCKING ELECTRONIC BEATS"
     },
     {
       "title": "DNB NIGHT",
@@ -6543,16 +6573,6 @@
       "genre": "jazz"
     },
     {
-      "title": "U-PRAG",
-      "date": "22.12.2026",
-      "time": "19:00",
-      "venue": "Klub 007 Strahov",
-      "category": "hudba",
-      "url": "https://klub007strahov.cz/events/u-prag-cz/",
-      "image": "",
-      "genre": "ROCKING ELECTRONIC BEATS"
-    },
-    {
       "title": "MUSIC BAR – vstup zdarma!",
       "date": "23.12.2026",
       "time": "13:00",
@@ -6561,6 +6581,16 @@
       "url": "https://rockcafe.cz/cs/program/music-bar-vstup-zdarma-398/",
       "image": "https://static.goout.cloud/rockcafecz/2026/12/73459ff6-admin-ajax-1-250x167.jpg",
       "genre": ""
+    },
+    {
+      "title": "V.T. MARVIN",
+      "date": "23.12.2026",
+      "time": "19:00",
+      "venue": "Klub 007 Strahov",
+      "category": "hudba",
+      "url": "https://klub007strahov.cz/events/v-t-marvin-cz/",
+      "image": "",
+      "genre": "PUNK"
     },
     {
       "title": "PSYTRANCE",
@@ -6621,16 +6651,6 @@
       "url": "https://www.salmovska.cz",
       "image": "",
       "genre": "jazz"
-    },
-    {
-      "title": "V.T. MARVIN",
-      "date": "23.12.2026",
-      "time": "19:00",
-      "venue": "Klub 007 Strahov",
-      "category": "hudba",
-      "url": "https://klub007strahov.cz/events/v-t-marvin-cz/",
-      "image": "",
-      "genre": "PUNK"
     },
     {
       "title": "JEZITEKK",
@@ -7253,6 +7273,16 @@
       "genre": ""
     },
     {
+      "title": "APOCALYPSE DUDES , FUCK THAT",
+      "date": "31.12.2026",
+      "time": "19:00",
+      "venue": "Klub 007 Strahov",
+      "category": "hudba",
+      "url": "https://klub007strahov.cz/events/apocalypse-dudes-de-fuck-that-noise-cz/",
+      "image": "",
+      "genre": "NOISE když silvestr, tak ať je to rock´n´roll!"
+    },
+    {
       "title": "IMPERIALISTIC SILVESTR NYE NIGHT 2026",
       "date": "31.12.2026",
       "time": "",
@@ -7393,16 +7423,6 @@
       "genre": "alternativa, elektronika, hardcore, indie"
     },
     {
-      "title": "Silvester Metal Night vol.13",
-      "date": "31.12.2026",
-      "time": "19:50",
-      "venue": "Modrá Vopice",
-      "category": "hudba",
-      "url": "https://www.modravopice.cz/akce/silvester-metal-night-vol-13/",
-      "image": "https://www.modravopice.eu/art/plakat-default.jpg",
-      "genre": "black metal, death metal, doom, thrash"
-    },
-    {
       "title": "AWW MAN it's New Years: Don Vito + Lotti Bigotti + Ys + Trouble on Frog Mountain + Pastvina",
       "date": "31.12.2026",
       "time": "19:00",
@@ -7423,14 +7443,14 @@
       "genre": "jazz"
     },
     {
-      "title": "APOCALYPSE DUDES , FUCK THAT",
+      "title": "Silvester Metal Night vol.13",
       "date": "31.12.2026",
-      "time": "19:00",
-      "venue": "Klub 007 Strahov",
+      "time": "19:50",
+      "venue": "Modrá Vopice",
       "category": "hudba",
-      "url": "https://klub007strahov.cz/events/apocalypse-dudes-de-fuck-that-noise-cz/",
-      "image": "",
-      "genre": "NOISE když silvestr, tak ať je to rock´n´roll!"
+      "url": "https://www.modravopice.cz/akce/silvester-metal-night-vol-13/",
+      "image": "https://www.modravopice.eu/art/plakat-default.jpg",
+      "genre": "black metal, death metal, doom, thrash"
     },
     {
       "title": "TECHNO NIGHT & DNB",
@@ -7523,6 +7543,16 @@
       "genre": ""
     },
     {
+      "title": "Special New Year Evening: Hot Brazil Rhythms",
+      "date": "03.01.2027",
+      "time": "19:00",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
+    },
+    {
       "title": "Klub zadán",
       "date": "03.01.2027",
       "time": "19:00",
@@ -7603,6 +7633,26 @@
       "genre": "jazz"
     },
     {
+      "title": "Za Štolou: Jay Austin, Pokoj25, Ayskr a Devotch666, DJ …",
+      "date": "8.1.2027",
+      "time": "18:00",
+      "venue": "Rock Café",
+      "category": "hudba",
+      "url": "https://rockcafe.cz/cs/program/za-stolou-jay-austin-pokoj25-ayskr-a-devotch666-dj-seladon-prim/",
+      "image": "https://static.goout.cloud/rockcafecz/2026/12/254ef2f6-img_6003-250x167.jpeg",
+      "genre": "rock"
+    },
+    {
+      "title": "JAWBREAKER , MAÜSER , BETRAYER",
+      "date": "08.01.2027",
+      "time": "19:00",
+      "venue": "Klub 007 Strahov",
+      "category": "hudba",
+      "url": "https://klub007strahov.cz/events/jawbreaker-cz-mauser-pl-betrayer-cz/",
+      "image": "",
+      "genre": "Death Thrash Heavy Metal"
+    },
+    {
       "title": "Backside Big Band Plays the Greats: Ellington, Gillespie, Prima & Gershwin",
       "date": "08.01.2027",
       "time": "19:00",
@@ -7633,14 +7683,14 @@
       "genre": ""
     },
     {
-      "title": "JAWBREAKER , MAÜSER , BETRAYER",
-      "date": "08.01.2027",
-      "time": "19:00",
+      "title": "TRIGGER , SEE YOU IN HELL , KELLNER , ODJINUD ,",
+      "date": "09.01.2027",
+      "time": "16:00",
       "venue": "Klub 007 Strahov",
       "category": "hudba",
-      "url": "https://klub007strahov.cz/events/jawbreaker-cz-mauser-pl-betrayer-cz/",
+      "url": "https://klub007strahov.cz/events/search-and-destroy-2027/",
       "image": "",
-      "genre": "Death Thrash Heavy Metal"
+      "genre": "NOISES , TUNUNKA , RMUT SEARCH AND DESTROY 2027"
     },
     {
       "title": "The Ray Charles Experience by Lee Andrew Davison (USA)",
@@ -7673,16 +7723,6 @@
       "genre": "rock"
     },
     {
-      "title": "KONCERT",
-      "date": "9.1.2027",
-      "time": "20:00",
-      "venue": "Modrá Vopice",
-      "category": "hudba",
-      "url": "https://www.modravopice.cz/akce/koncert-251/",
-      "image": "https://www.modravopice.eu/art/plakat-default.jpg",
-      "genre": ""
-    },
-    {
       "title": "Tuckans & Dudecks",
       "date": "9.1.2027",
       "time": "20:00",
@@ -7693,14 +7733,14 @@
       "genre": "blues"
     },
     {
-      "title": "TRIGGER , SEE YOU IN HELL , KELLNER , ODJINUD ,",
-      "date": "09.01.2027",
-      "time": "16:00",
-      "venue": "Klub 007 Strahov",
+      "title": "KONCERT",
+      "date": "9.1.2027",
+      "time": "20:00",
+      "venue": "Modrá Vopice",
       "category": "hudba",
-      "url": "https://klub007strahov.cz/events/search-and-destroy-2027/",
-      "image": "",
-      "genre": "NOISES , TUNUNKA , RMUT SEARCH AND DESTROY 2027"
+      "url": "https://www.modravopice.cz/akce/koncert-251/",
+      "image": "https://www.modravopice.eu/art/plakat-default.jpg",
+      "genre": ""
     },
     {
       "title": "Remembering Sinatra: A Timeless Tribute",
@@ -7711,6 +7751,16 @@
       "url": "https://www.redutajazzclub.cz/program-cs",
       "image": "",
       "genre": "jazz"
+    },
+    {
+      "title": "Den Faldíkůvzdání",
+      "date": "10.01.2027",
+      "time": "19:00",
+      "venue": "Malostranská Beseda",
+      "category": "hudba",
+      "url": "https://share.akcelerator.events/cs/akce/den-faldikuvzdani",
+      "image": "https://www.malostranska-beseda.cz/img-storage/club/program/grayscale/8_150x125/pc1jes5qkx.Snimek-obrazovky-2026-12-09-121330.png",
+      "genre": ""
     },
     {
       "title": "Blešák na vlnách",
@@ -7760,6 +7810,16 @@
       "category": "hudba",
       "url": "https://goout.net/cs/jana-rychterova/szkkhpy/",
       "image": "https://goout.net/i/141/1411638-800.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Slameři kradou",
+      "date": "12.01.2027",
+      "time": "19:00",
+      "venue": "Café v lese",
+      "category": "hudba",
+      "url": "https://cafevlese.cz/events/slameri-kradou-2/",
+      "image": "",
       "genre": ""
     },
     {
@@ -7813,23 +7873,13 @@
       "genre": ""
     },
     {
-      "title": "Смерть (d-beat/crust, LV) // Zvjozdočka (doom/sludge, LV) // Chandra (doom/sludge)",
-      "date": "13.1.2027",
-      "time": "19:00",
-      "venue": "Café Na půl cesty",
-      "category": "hudba",
-      "url": "https://www.greendoors.cz/akce/%d1%81%d0%bc%d0%b5%d1%80%d1%82%d1%8c-d-beat-crust-lv-zvjozdocka-doom-sludge-lv-chandra-doom-sludge/",
-      "image": "",
-      "genre": "sludge, doom"
-    },
-    {
       "title": "UNi na pódiu: Fru Fru",
       "date": "14.1.2027",
       "time": "20:00",
       "venue": "Čítárna Unijazz",
       "category": "hudba",
       "url": "https://citarna.unijazz.cz/events/uni-na-podiu-fru-fru/",
-      "image": "https://citarna.unijazz.cz/wp-content/uploads/2022/11/DSC_0040-scaled.jpg",
+      "image": "https://citarna.unijazz.cz/wp-content/uploads/2026/12/258f98ac-a670-4623-a0b7-f4404773afcf-Michal-Nejtek.jpg",
       "genre": ""
     },
     {
@@ -7893,6 +7943,16 @@
       "genre": ""
     },
     {
+      "title": "Young Horses (N.Young tribute )",
+      "date": "15.1.2027",
+      "time": "20:00",
+      "venue": "Na Slamníku",
+      "category": "hudba",
+      "url": "https://na-slamniku.cz/koncerty/",
+      "image": "",
+      "genre": "blues"
+    },
+    {
       "title": "KONCERT",
       "date": "15.1.2027",
       "time": "20:00",
@@ -7903,14 +7963,14 @@
       "genre": ""
     },
     {
-      "title": "Young Horses (N.Young tribute )",
-      "date": "15.1.2027",
-      "time": "20:00",
-      "venue": "Na Slamníku",
+      "title": "MANKURT , HAUNEBU ZWEI , SHAMPOON KILLER",
+      "date": "16.01.2027",
+      "time": "18:30",
+      "venue": "Klub 007 Strahov",
       "category": "hudba",
-      "url": "https://na-slamniku.cz/koncerty/",
+      "url": "https://klub007strahov.cz/events/mankurt-cz-haunebu-zwei-cz-shampoon-killer-cz/",
       "image": "",
-      "genre": "blues"
+      "genre": "Death Metal / Punk Core"
     },
     {
       "title": "ZMĚNA TERMÍNU: Sifon & Martin Kubíče + Bene & Ján Šicko",
@@ -7973,16 +8033,6 @@
       "genre": ""
     },
     {
-      "title": "KONCERT",
-      "date": "16.1.2027",
-      "time": "18:00",
-      "venue": "Modrá Vopice",
-      "category": "hudba",
-      "url": "https://www.modravopice.cz/akce/koncert-247/",
-      "image": "https://www.modravopice.cz/wp-content/uploads/2026/03/671550817_1628236619309468_7073522361870071298_n.jpg",
-      "genre": "black metal, metal"
-    },
-    {
       "title": "Going Nowhere Fast Fiesta 2027",
       "date": "16.1.2027",
       "time": "20:00",
@@ -8003,14 +8053,14 @@
       "genre": "blues"
     },
     {
-      "title": "MANKURT , HAUNEBU ZWEI , SHAMPOON KILLER",
-      "date": "16.01.2027",
-      "time": "18:30",
-      "venue": "Klub 007 Strahov",
+      "title": "KONCERT",
+      "date": "16.1.2027",
+      "time": "18:00",
+      "venue": "Modrá Vopice",
       "category": "hudba",
-      "url": "https://klub007strahov.cz/events/mankurt-cz-haunebu-zwei-cz-shampoon-killer-cz/",
-      "image": "",
-      "genre": "Metal / Thrash / GRIND"
+      "url": "https://www.modravopice.cz/akce/koncert-247/",
+      "image": "https://www.modravopice.cz/wp-content/uploads/2026/03/671550817_1628236619309468_7073522361870071298_n.jpg",
+      "genre": "black metal, metal"
     },
     {
       "title": "Big Band Trumpets – Kings of Swing Tribute to Duke Ellington, Quincy Jones, Dizzy Gillespie, Glen Miller…",
@@ -8123,16 +8173,6 @@
       "genre": "jazz"
     },
     {
-      "title": "Petr Linhart & Tomáš S. Polívka: Sudety Mystery Tour",
-      "date": "20.1.2027",
-      "time": "20:00",
-      "venue": "Čítárna Unijazz",
-      "category": "hudba",
-      "url": "https://citarna.unijazz.cz/events/petr-linhart-tomas-s-polivka-sudety-mystery-tour/",
-      "image": "https://citarna.unijazz.cz/wp-content/uploads/2022/11/DSC_0040-scaled.jpg",
-      "genre": "písničkářství"
-    },
-    {
       "title": "Matěj Smutný + The Psycho Lovers",
       "date": "20.01.2027",
       "time": "19:30",
@@ -8193,6 +8233,16 @@
       "genre": "metal"
     },
     {
+      "title": "Quizz Kid Jethro Tull tribute",
+      "date": "21.1.2027",
+      "time": "20:00",
+      "venue": "Na Slamníku",
+      "category": "hudba",
+      "url": "https://na-slamniku.cz/koncerty/",
+      "image": "",
+      "genre": "blues"
+    },
+    {
       "title": "KONCERT",
       "date": "21.1.2027",
       "time": "20:00",
@@ -8203,14 +8253,34 @@
       "genre": ""
     },
     {
-      "title": "Quizz Kid Jethro Tull tribute",
-      "date": "21.1.2027",
-      "time": "20:00",
-      "venue": "Na Slamníku",
+      "title": "F4ir Enou6h + Headless Princess + Quarantines",
+      "date": "22.1.2027",
+      "time": "19:00",
+      "venue": "Rock Café",
       "category": "hudba",
-      "url": "https://na-slamniku.cz/koncerty/",
+      "url": "https://rockcafe.cz/cs/program/f4ir-enou6h-headless-princess-quarantines/",
+      "image": "https://static.goout.cloud/rockcafecz/2026/12/b5bc5549-25339c86-1c7f-415e-91e3-9a4eb8f8128b-250x167.jpeg",
+      "genre": "rock"
+    },
+    {
+      "title": "SLOBODNÁ PSYCHÓZA , BRATISLAVSKÉ DIEVČATÁ KONCERT PRO KRISTÝNU",
+      "date": "22.01.2027",
+      "time": "19:00",
+      "venue": "Klub 007 Strahov",
+      "category": "hudba",
+      "url": "https://klub007strahov.cz/events/slobodna-psychoza-sk-bratislavska-dievcata-sk/",
       "image": "",
-      "genre": "blues"
+      "genre": ""
+    },
+    {
+      "title": "hyjé (křest alba) & hosté",
+      "date": "22.01.2027",
+      "time": "19:30",
+      "venue": "Café v lese",
+      "category": "hudba",
+      "url": "https://cafevlese.cz/events/hyje-krest-alba-hoste/",
+      "image": "",
+      "genre": ""
     },
     {
       "title": "Ella Fitzgerald: The Voice of Jazz, Forever Resonating",
@@ -8253,16 +8323,6 @@
       "genre": ""
     },
     {
-      "title": "SLOBODNÁ PSYCHÓZA , BRATISLAVSKÉ DIEVČATÁ KONCERT PRO KRISTÝNU",
-      "date": "22.01.2027",
-      "time": "19:42",
-      "venue": "Klub 007 Strahov",
-      "category": "hudba",
-      "url": "https://klub007strahov.cz/events/slobodna-psychoza-sk-bratislavska-dievcata-sk/",
-      "image": "",
-      "genre": ""
-    },
-    {
       "title": "Upside Down!cz + Existence Nové Doby",
       "date": "23.1.2027",
       "time": "20:00",
@@ -8271,6 +8331,16 @@
       "url": "https://rockcafe.cz/cs/program/upside-downcz-existence-nove-doby/",
       "image": "https://static.goout.cloud/rockcafecz/2026/11/18838fdf-fb_img_1795162485270-250x167.jpg",
       "genre": "rock"
+    },
+    {
+      "title": "TURBOPREACHERS ,",
+      "date": "23.01.2027",
+      "time": "19:00",
+      "venue": "Klub 007 Strahov",
+      "category": "hudba",
+      "url": "https://klub007strahov.cz/events/turbopreachers-cz-hippie-chippies-cz/",
+      "image": "",
+      "genre": "HIPPIE CHIPPIES TURBO ROCK´N´ROLL / COUNTRY PUNK"
     },
     {
       "title": "The Nina Simone Experience: An Unforgettable Jazz Tribute",
@@ -8313,16 +8383,6 @@
       "genre": ""
     },
     {
-      "title": "KONCERT",
-      "date": "23.1.2027",
-      "time": "20:00",
-      "venue": "Modrá Vopice",
-      "category": "hudba",
-      "url": "https://www.modravopice.cz/akce/koncert-222/",
-      "image": "https://www.modravopice.cz/wp-content/uploads/2026/01/bleeding.png",
-      "genre": ""
-    },
-    {
       "title": "Saturday Night Scream",
       "date": "23.1.2027",
       "time": "20:00",
@@ -8343,14 +8403,14 @@
       "genre": "blues"
     },
     {
-      "title": "TURBOPREACHERS ,",
-      "date": "23.01.2027",
-      "time": "19:00",
-      "venue": "Klub 007 Strahov",
+      "title": "KONCERT",
+      "date": "23.1.2027",
+      "time": "20:00",
+      "venue": "Modrá Vopice",
       "category": "hudba",
-      "url": "https://klub007strahov.cz/events/turbopreachers-cz-hippie-chippies-cz/",
-      "image": "",
-      "genre": "HIPPIE CHIPPIES TURBO ROCK´N´ROLL / COUNTRY PUNK"
+      "url": "https://www.modravopice.cz/akce/koncert-222/",
+      "image": "https://www.modravopice.cz/wp-content/uploads/2026/01/bleeding.png",
+      "genre": ""
     },
     {
       "title": "INGESTED / UK + PSYCROPTIC / AU + NETHERWALKER / US + TRACHEOTOMY / US",
@@ -8423,6 +8483,16 @@
       "genre": ""
     },
     {
+      "title": "DAVE HAUSE & THE MERMAID",
+      "date": "26.01.2027",
+      "time": "19:00",
+      "venue": "Klub 007 Strahov",
+      "category": "hudba",
+      "url": "https://klub007strahov.cz/events/dave-hause-the-mermaid-us/",
+      "image": "",
+      "genre": "PUNK ROCK"
+    },
+    {
       "title": "The Ray Charles Experience by Lee Andrew Davison (USA)",
       "date": "26.01.2027",
       "time": "19:00",
@@ -8453,14 +8523,14 @@
       "genre": ""
     },
     {
-      "title": "DAVE HAUSE & THE MERMAID",
-      "date": "26.01.2027",
-      "time": "19:00",
-      "venue": "Klub 007 Strahov",
+      "title": "Esence + Lucky Loosers",
+      "date": "27.1.2027",
+      "time": "19:30",
+      "venue": "Rock Café",
       "category": "hudba",
-      "url": "https://klub007strahov.cz/events/dave-hause-the-mermaid-us/",
-      "image": "",
-      "genre": "PUNK ROCK"
+      "url": "https://rockcafe.cz/cs/program/esence-lucky-loosers/",
+      "image": "https://static.goout.cloud/rockcafecz/2026/12/3ca447a7-64900-250x167.jpg",
+      "genre": "rock"
     },
     {
       "title": "Tribute to the Birth of Modern Jazz: From 1940s Bebop to 1950s Hard Bop",
@@ -8491,6 +8561,26 @@
       "url": "https://na-slamniku.cz/koncerty/",
       "image": "",
       "genre": "blues"
+    },
+    {
+      "title": "Vasilův rubáš + Iluze kontroly + Rychtank",
+      "date": "28.1.2027",
+      "time": "20:00",
+      "venue": "Rock Café",
+      "category": "hudba",
+      "url": "https://rockcafe.cz/cs/program/vasiluv-rubas-iluze-kontroly-rychtank/",
+      "image": "https://static.goout.cloud/rockcafecz/2026/12/c84f47f5-1413890-800-250x167.jpeg",
+      "genre": "rock"
+    },
+    {
+      "title": "BOY",
+      "date": "28.01.2027",
+      "time": "19:00",
+      "venue": "Klub 007 Strahov",
+      "category": "hudba",
+      "url": "https://klub007strahov.cz/events/boy-cz-no/",
+      "image": "",
+      "genre": "death punk rock"
     },
     {
       "title": "František Skála & Třaskavá směs",
@@ -8533,16 +8623,6 @@
       "genre": ""
     },
     {
-      "title": "KONCERT",
-      "date": "28.1.2027",
-      "time": "20:00",
-      "venue": "Modrá Vopice",
-      "category": "hudba",
-      "url": "https://www.modravopice.cz/akce/koncert-327/",
-      "image": "https://www.modravopice.eu/art/plakat-default.jpg",
-      "genre": ""
-    },
-    {
       "title": "Berhelven + Voodoo Garden + Ánni",
       "date": "28.1.2027",
       "time": "20:00",
@@ -8553,14 +8633,24 @@
       "genre": "death metal, stoner, doom, metal"
     },
     {
-      "title": "BOY",
-      "date": "28.01.2027",
+      "title": "KONCERT",
+      "date": "28.1.2027",
+      "time": "20:00",
+      "venue": "Modrá Vopice",
+      "category": "hudba",
+      "url": "https://www.modravopice.cz/akce/koncert-327/",
+      "image": "https://www.modravopice.eu/art/plakat-default.jpg",
+      "genre": ""
+    },
+    {
+      "title": "BENJAMING´S CLAN , PŘÍSUN POVOLEN",
+      "date": "29.01.2027",
       "time": "19:00",
       "venue": "Klub 007 Strahov",
       "category": "hudba",
-      "url": "https://klub007strahov.cz/events/boy-cz-no/",
+      "url": "https://klub007strahov.cz/events/benjamings-clan-cz-prisun-povolen-cz/",
       "image": "",
-      "genre": "death punk rock"
+      "genre": "Folk Punk Rock´n´Roll"
     },
     {
       "title": "JWQ - živé nahrávání nové desky",
@@ -8593,16 +8683,6 @@
       "genre": "jazz"
     },
     {
-      "title": "KONCERT",
-      "date": "29.1.2027",
-      "time": "20:00",
-      "venue": "Modrá Vopice",
-      "category": "hudba",
-      "url": "https://www.modravopice.cz/akce/koncert-287/",
-      "image": "https://www.modravopice.eu/art/plakat-default.jpg",
-      "genre": ""
-    },
-    {
       "title": "Stargazer",
       "date": "29.1.2027",
       "time": "20:00",
@@ -8613,14 +8693,34 @@
       "genre": "blues"
     },
     {
-      "title": "BENJAMING´S CLAN , PŘÍSUN POVOLEN",
-      "date": "29.01.2027",
-      "time": "19:00",
-      "venue": "Klub 007 Strahov",
+      "title": "KONCERT",
+      "date": "29.1.2027",
+      "time": "20:00",
+      "venue": "Modrá Vopice",
       "category": "hudba",
-      "url": "https://klub007strahov.cz/events/benjamings-clan-cz-prisun-povolen-cz/",
+      "url": "https://www.modravopice.cz/akce/koncert-287/",
+      "image": "https://www.modravopice.eu/art/plakat-default.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Neser Posse – Back to the Future Tour",
+      "date": "30.1.2027",
+      "time": "19:00",
+      "venue": "Rock Café",
+      "category": "hudba",
+      "url": "https://rockcafe.cz/cs/program/neser-posse-back-to-the-future-tour/",
+      "image": "https://static.goout.cloud/rockcafecz/2026/12/91000a6d-navrat-do-budoucnosti-turne-2027-kunsot-250x167.jpeg",
+      "genre": ""
+    },
+    {
+      "title": "RNZ + Fobia Kid (SK)",
+      "date": "30.01.2027",
+      "time": "19:30",
+      "venue": "Café v lese",
+      "category": "hudba",
+      "url": "https://cafevlese.cz/events/rnz-fobia-kid-sk/",
       "image": "",
-      "genre": "Folk Punk Rock´n´Roll"
+      "genre": ""
     },
     {
       "title": "Original ENIGMA Voices Symphonic",
@@ -8693,16 +8793,6 @@
       "genre": "house, folk"
     },
     {
-      "title": "Heathen Alliance, vol. 5",
-      "date": "30.1.2027",
-      "time": "20:00",
-      "venue": "Modrá Vopice",
-      "category": "hudba",
-      "url": "https://www.modravopice.cz/akce/koncert-230/",
-      "image": "https://www.modravopice.eu/art/plakat-default.jpg",
-      "genre": ""
-    },
-    {
       "title": "Metalový minifestival NOISENIGHT 9.",
       "date": "30.1.2027",
       "time": "20:00",
@@ -8710,6 +8800,16 @@
       "category": "hudba",
       "url": "https://www.facebook.com/events/2427327397806398/",
       "image": "",
+      "genre": ""
+    },
+    {
+      "title": "Heathen Alliance, vol. 5",
+      "date": "30.1.2027",
+      "time": "20:00",
+      "venue": "Modrá Vopice",
+      "category": "hudba",
+      "url": "https://www.modravopice.cz/akce/koncert-230/",
+      "image": "https://www.modravopice.eu/art/plakat-default.jpg",
       "genre": ""
     },
     {
@@ -8833,6 +8933,16 @@
       "genre": ""
     },
     {
+      "title": "DĚTI DEŠTĚ , ST. MINCER , STEZK",
+      "date": "04.02.2027",
+      "time": "19:00",
+      "venue": "Klub 007 Strahov",
+      "category": "hudba",
+      "url": "https://klub007strahov.cz/events/deti-deste-cz-st-mincer-cz/",
+      "image": "",
+      "genre": "BENEFIT PRO UKRAJINU"
+    },
+    {
       "title": "Big Band Trumpets – Kings of Swing Tribute to Duke Ellington, Quincy Jones, Dizzy Gillespie, Glen Miller…",
       "date": "04.02.2027",
       "time": "19:00",
@@ -8853,16 +8963,6 @@
       "genre": "rock"
     },
     {
-      "title": "DĚTI DEŠTĚ , ST. MINCER",
-      "date": "04.02.2027",
-      "time": "19:00",
-      "venue": "Klub 007 Strahov",
-      "category": "hudba",
-      "url": "https://klub007strahov.cz/events/deti-deste-cz-st-mincer-cz/",
-      "image": "",
-      "genre": "BENEFIT PRO UKRAJINU"
-    },
-    {
       "title": "Devil’s House: The Body Club Night",
       "date": "05.02.2027",
       "time": "23:00",
@@ -8871,6 +8971,16 @@
       "url": "https://futurum.musicbar.cz/program/devils-house-the-body-club-night/",
       "image": "https://futurum.musicbar.cz/wp-content/uploads/2026/12/FUTURUM_HOAHOAHOARAVE_30.10.2026_@lenscreatures-84-800x480.png",
       "genre": "house"
+    },
+    {
+      "title": "CROSSCZECH , THE FLAT CAPS STREET",
+      "date": "05.02.2027",
+      "time": "19:00",
+      "venue": "Klub 007 Strahov",
+      "category": "hudba",
+      "url": "https://klub007strahov.cz/events/crossczech-cz-the-flat-caps-cz/",
+      "image": "",
+      "genre": "PUNK / OI! / HARD CORE"
     },
     {
       "title": "Meltt (CA)",
@@ -8931,16 +9041,6 @@
       "url": "https://www.modravopice.cz/akce/koncert-319/",
       "image": "https://www.modravopice.eu/art/plakat-default.jpg",
       "genre": ""
-    },
-    {
-      "title": "CROSSCZECH , THE FLAT CAPS STREET",
-      "date": "05.02.2027",
-      "time": "19:00",
-      "venue": "Klub 007 Strahov",
-      "category": "hudba",
-      "url": "https://klub007strahov.cz/events/crossczech-cz-the-flat-caps-cz/",
-      "image": "",
-      "genre": "PUNK / OI! / HARD CORE"
     },
     {
       "title": "RFP Concerts presents: SiM (JAP)",
@@ -9143,6 +9243,16 @@
       "genre": "rock, pop"
     },
     {
+      "title": "MOTHER'S CAKE , YEAST MACHINE Psych",
+      "date": "11.02.2027",
+      "time": "19:00",
+      "venue": "Klub 007 Strahov",
+      "category": "hudba",
+      "url": "https://klub007strahov.cz/events/mothers-cake-at-yeast-machine-de/",
+      "image": "",
+      "genre": "Rock Stoner"
+    },
+    {
       "title": "Jazz Treasures: A Tribute Concert to the American Jazz Masters",
       "date": "11.02.2027",
       "time": "19:00",
@@ -9163,14 +9273,14 @@
       "genre": ""
     },
     {
-      "title": "MOTHER'S CAKE , YEAST MACHINE Psych",
-      "date": "11.02.2027",
-      "time": "19:00",
+      "title": "THIS MUCH REMAINS , GINNUNGAGAP , HELLTER SKELTER ANARCHO",
+      "date": "12.02.2027",
+      "time": "18:30",
       "venue": "Klub 007 Strahov",
       "category": "hudba",
-      "url": "https://klub007strahov.cz/events/mothers-cake-at-yeast-machine-de/",
+      "url": "https://klub007strahov.cz/events/this-much-remains-uk-ginnungagap-cz-helter-skelter-cz/",
       "image": "",
-      "genre": "Rock Stoner"
+      "genre": "PUNK HC CRUST"
     },
     {
       "title": "The Nina Simone Experience: An Unforgettable Jazz Tribute",
@@ -9221,16 +9331,6 @@
       "url": "https://www.modravopice.cz/akce/koncert-270/",
       "image": "https://www.modravopice.eu/art/plakat-default.jpg",
       "genre": ""
-    },
-    {
-      "title": "THIS MUCH REMAINS , GINNUNGAGAP , HELLTER SKELTER ANARCHO",
-      "date": "12.02.2027",
-      "time": "18:30",
-      "venue": "Klub 007 Strahov",
-      "category": "hudba",
-      "url": "https://klub007strahov.cz/events/this-much-remains-uk-ginnungagap-cz-helter-skelter-cz/",
-      "image": "",
-      "genre": "PUNK HC CRUST"
     },
     {
       "title": "Live Nation presents: Blind Channel (FI)",
@@ -9331,6 +9431,16 @@
       "url": "https://futurum.musicbar.cz/program/the-legendary-pink-dots-uk-nl/",
       "image": "https://futurum.musicbar.cz/wp-content/uploads/2026/09/legendary-pink-dots-futurum-800x480.jpg",
       "genre": "post-punk, alternativa, ambient"
+    },
+    {
+      "title": "Tribute to Jazz Legends: Timeless Melodies",
+      "date": "15.02.2027",
+      "time": "19:00",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
     },
     {
       "title": "Terapie sdílením: HeartCore",
@@ -9513,6 +9623,16 @@
       "genre": "punk"
     },
     {
+      "title": "SKI´S",
+      "date": "19.02.2027",
+      "time": "19:00",
+      "venue": "Klub 007 Strahov",
+      "category": "hudba",
+      "url": "https://klub007strahov.cz/events/skis-country-trash-de-janny-richter-cz/",
+      "image": "",
+      "genre": "COUNTRY TRASH , JANNY RICHTER rock´n´roll country  / electro boogie"
+    },
+    {
       "title": "Ella Fitzgerald: The Voice of Jazz, Forever Resonating",
       "date": "19.02.2027",
       "time": "19:00",
@@ -9563,16 +9683,6 @@
       "genre": ""
     },
     {
-      "title": "KONCERT",
-      "date": "19.2.2027",
-      "time": "20:00",
-      "venue": "Modrá Vopice",
-      "category": "hudba",
-      "url": "https://www.modravopice.cz/akce/koncert-284/",
-      "image": "https://www.modravopice.eu/art/plakat-default.jpg",
-      "genre": ""
-    },
-    {
       "title": "Los Fastidios & Cian Downing",
       "date": "19.2.2027",
       "time": "20:00",
@@ -9583,14 +9693,14 @@
       "genre": "punk, ska"
     },
     {
-      "title": "SKI´S",
-      "date": "19.02.2027",
-      "time": "19:00",
-      "venue": "Klub 007 Strahov",
+      "title": "KONCERT",
+      "date": "19.2.2027",
+      "time": "20:00",
+      "venue": "Modrá Vopice",
       "category": "hudba",
-      "url": "https://klub007strahov.cz/events/skis-country-trash-de-janny-richter-cz/",
-      "image": "",
-      "genre": "COUNTRY TRASH , JANNY RICHTER rock´n´roll country  / electro boogie"
+      "url": "https://www.modravopice.cz/akce/koncert-284/",
+      "image": "https://www.modravopice.eu/art/plakat-default.jpg",
+      "genre": ""
     },
     {
       "title": "Dream State (UK)",
@@ -9633,16 +9743,6 @@
       "genre": ""
     },
     {
-      "title": "IMBOLC FEST IV",
-      "date": "20.2.2027",
-      "time": "17:00",
-      "venue": "Modrá Vopice",
-      "category": "hudba",
-      "url": "https://www.modravopice.cz/akce/koncert-272/",
-      "image": "https://www.modravopice.eu/art/plakat-default.jpg",
-      "genre": ""
-    },
-    {
       "title": "heartnoize: Los Bitchos + support: Sinkane",
       "date": "20.2.2027",
       "time": "19:00",
@@ -9663,6 +9763,16 @@
       "genre": "post-punk, shoegaze, punk, jazz"
     },
     {
+      "title": "IMBOLC FEST IV",
+      "date": "20.2.2027",
+      "time": "17:00",
+      "venue": "Modrá Vopice",
+      "category": "hudba",
+      "url": "https://www.modravopice.cz/akce/koncert-272/",
+      "image": "https://www.modravopice.eu/art/plakat-default.jpg",
+      "genre": ""
+    },
+    {
       "title": "RFP Concerts presents: TX2 (USA)",
       "date": "21.2.2027",
       "time": "19:00",
@@ -9671,6 +9781,16 @@
       "url": "https://rockcafe.cz/cs/program/rfp-concerts-presents-tx2-usa/",
       "image": "https://static.goout.cloud/rockcafecz/2026/10/5fe860da-tx2-1080x1080-1-250x167.png",
       "genre": "rock"
+    },
+    {
+      "title": "THE OVERJOYED , SPRINGLESS",
+      "date": "21.02.2027",
+      "time": "19:00",
+      "venue": "Klub 007 Strahov",
+      "category": "hudba",
+      "url": "https://klub007strahov.cz/events/the-overjoyed-gr-springless-cz/",
+      "image": "",
+      "genre": "PUNK ROCK"
     },
     {
       "title": "THE UNOFFICIAL ERAS TOUR (PRAGUE'S VERSION) TAYLOR SWIFT TRIBUTE BY KATY ELLIS AND TAYLORMANIA (UK)",
@@ -9691,16 +9811,6 @@
       "url": "https://www.redutajazzclub.cz/program-cs",
       "image": "",
       "genre": "jazz"
-    },
-    {
-      "title": "THE OVERJOYED , SPRINGLESS",
-      "date": "21.02.2027",
-      "time": "19:00",
-      "venue": "Klub 007 Strahov",
-      "category": "hudba",
-      "url": "https://klub007strahov.cz/events/the-overjoyed-gr-springless-cz/",
-      "image": "",
-      "genre": "PUNK ROCK"
     },
     {
       "title": "Louis Armstrong Forever: Celebrating a Jazz Icon with Old Timers Jazz Band",
@@ -9763,6 +9873,16 @@
       "genre": "rock"
     },
     {
+      "title": "J MAU & THE KISS OFF , FRANKIE KNUTH",
+      "date": "24.02.2027",
+      "time": "19:00",
+      "venue": "Klub 007 Strahov",
+      "category": "hudba",
+      "url": "https://klub007strahov.cz/events/j-mau-the-kiss-off-us-frankie-knuth-cz/",
+      "image": "",
+      "genre": "COUNTRY AMERICANA"
+    },
+    {
       "title": "Legendary Pop Icons in Jazz: Adele / Lady Gaga / Amy Winehouse",
       "date": "24.02.2027",
       "time": "19:00",
@@ -9803,16 +9923,6 @@
       "genre": "alternativa, pop"
     },
     {
-      "title": "J MAU & THE KISS OFF , FRANKIE KNUTH",
-      "date": "24.02.2027",
-      "time": "19:00",
-      "venue": "Klub 007 Strahov",
-      "category": "hudba",
-      "url": "https://klub007strahov.cz/events/j-mau-the-kiss-off-us-frankie-knuth-cz/",
-      "image": "",
-      "genre": "COUNTRY AMERICANA"
-    },
-    {
       "title": "DRACONIAN / SE + SATURNUS / DK + ANN MY GUARD / HU",
       "date": "25.02.2027",
       "time": "18:30",
@@ -9833,7 +9943,7 @@
       "genre": "jazz"
     },
     {
-      "title": "Backside Big Band Plays the Greats: Ellington, Gillespie, Prima & Gershwin",
+      "title": "The Golden Voice: A Celebration of Tony Bennett",
       "date": "26.02.2027",
       "time": "19:00",
       "venue": "Reduta Jazz Club",
@@ -9843,7 +9953,7 @@
       "genre": "jazz"
     },
     {
-      "title": "A Night of Jazz Legends: Backside Big Band Honors Ellington, Gillespie, Prima & Gershwin",
+      "title": "Two Voices & Jazz Band: Romantic Night",
       "date": "26.02.2027",
       "time": "21:15",
       "venue": "Reduta Jazz Club",
@@ -9863,6 +9973,16 @@
       "genre": ""
     },
     {
+      "title": "Nirvana night: In Memory of Kurt Cobain",
+      "date": "26.2.2027",
+      "time": "19:00",
+      "venue": "Cargo Gallery",
+      "category": "hudba",
+      "url": "https://cargogallery.cz/akce/nirvana-night-in-memory-of-kurt-cobain/",
+      "image": "https://cargogallery.cz/wp-content/uploads/2026/12/CARGO_IN-MEMORY-OF-KURT-COBAIN_19.8.2026_@lenscreatures-50-756x454.jpg",
+      "genre": ""
+    },
+    {
       "title": "GRIM PARTY PRAGUE EDITION II",
       "date": "26.2.2027",
       "time": "16:00",
@@ -9871,6 +9991,16 @@
       "url": "https://www.modravopice.cz/akce/koncert-273/",
       "image": "https://www.modravopice.cz/wp-content/uploads/2026/05/781550625_122147464851085459_8144032407707568090_n.jpg",
       "genre": ""
+    },
+    {
+      "title": "PALE",
+      "date": "27.02.2027",
+      "time": "19:00",
+      "venue": "Klub 007 Strahov",
+      "category": "hudba",
+      "url": "https://klub007strahov.cz/events/pale-death-cz-ingrowing-cz/",
+      "image": "",
+      "genre": "DEATH , INGROWING , FATAL PUNISHMENT BLACK DEATH METAL / GRIND CORE"
     },
     {
       "title": "Tata Bojs",
@@ -9921,16 +10051,6 @@
       "url": "https://www.modravopice.cz/akce/koncert-275/",
       "image": "https://www.modravopice.cz/wp-content/uploads/2026/05/813020864_1690410409152168_2587099487150079109_n.jpg",
       "genre": ""
-    },
-    {
-      "title": "PALE",
-      "date": "27.02.2027",
-      "time": "19:00",
-      "venue": "Klub 007 Strahov",
-      "category": "hudba",
-      "url": "https://klub007strahov.cz/events/pale-death-cz-ingrowing-cz/",
-      "image": "",
-      "genre": "DEATH , INGROWING , FATAL PUNISHMENT BLACK DEATH METAL / GRIND CORE"
     },
     {
       "title": "THE BEST JAZZ FROM NEW ORLEANS: JJ JAZZMEN & LUCI RADECKA",
@@ -10083,16 +10203,6 @@
       "genre": ""
     },
     {
-      "title": "KONCERT",
-      "date": "5.3.2027",
-      "time": "20:00",
-      "venue": "Modrá Vopice",
-      "category": "hudba",
-      "url": "https://www.modravopice.cz/akce/koncert-266/",
-      "image": "https://www.modravopice.eu/art/plakat-default.jpg",
-      "genre": ""
-    },
-    {
       "title": "Dark Minimal Project (FR) + Papalescu2",
       "date": "5.3.2027",
       "time": "20:00",
@@ -10101,6 +10211,16 @@
       "url": "https://www.facebook.com/events/1393432726010057",
       "image": "",
       "genre": "alternativa"
+    },
+    {
+      "title": "KONCERT",
+      "date": "5.3.2027",
+      "time": "20:00",
+      "venue": "Modrá Vopice",
+      "category": "hudba",
+      "url": "https://www.modravopice.cz/akce/koncert-266/",
+      "image": "https://www.modravopice.eu/art/plakat-default.jpg",
+      "genre": ""
     },
     {
       "title": "The Ray Charles Experience by Lee Andrew Davison (USA)",
@@ -10143,6 +10263,16 @@
       "genre": ""
     },
     {
+      "title": "Elisa / IT",
+      "date": "6.3.2027",
+      "time": "15:20",
+      "venue": "Cargo Gallery",
+      "category": "hudba",
+      "url": "https://cargogallery.cz/akce/elisa-it/",
+      "image": "https://cargogallery.cz/wp-content/uploads/2026/12/913239827_1856345298737557_1896642501703483266_n-756x454.jpg",
+      "genre": ""
+    },
+    {
       "title": "KONCERT",
       "date": "6.3.2027",
       "time": "20:00",
@@ -10151,6 +10281,16 @@
       "url": "https://www.modravopice.cz/akce/koncert-248/",
       "image": "https://www.modravopice.eu/art/plakat-default.jpg",
       "genre": ""
+    },
+    {
+      "title": "JULES",
+      "date": "07.03.2027",
+      "time": "19:00",
+      "venue": "Klub 007 Strahov",
+      "category": "hudba",
+      "url": "https://klub007strahov.cz/events/jules-de/",
+      "image": "",
+      "genre": "POP ROCK"
     },
     {
       "title": "Big Band Trumpets – Kings of Swing Tribute to Duke Ellington, Quincy Jones, Dizzy Gillespie, Glen Miller…",
@@ -10171,16 +10311,6 @@
       "url": "https://goout.net/cs/prague-northern-soul-weekender-2027/szqqvny/",
       "image": "https://goout.net/i/136/1369402-800.jpg",
       "genre": "soul"
-    },
-    {
-      "title": "JULES",
-      "date": "07.03.2027",
-      "time": "19:00",
-      "venue": "Klub 007 Strahov",
-      "category": "hudba",
-      "url": "https://klub007strahov.cz/events/jules-de/",
-      "image": "",
-      "genre": "POP ROCK"
     },
     {
       "title": "Queens Sing the Blue Notes: A Tribute to Bessie Smith, Dinah Washington, Etta James, Janis Joplin",
@@ -10323,6 +10453,16 @@
       "genre": "thrash"
     },
     {
+      "title": "CARLOS AND HIS COYOTES , SLAPDASH",
+      "date": "12.03.2027",
+      "time": "19:00",
+      "venue": "Klub 007 Strahov",
+      "category": "hudba",
+      "url": "https://klub007strahov.cz/events/carlos-and-his-coyotes-cz-slapdash-cz/",
+      "image": "",
+      "genre": "ROCKABILLY ROCK´N´ROLL"
+    },
+    {
       "title": "Bohemia Big Band: Tribute to Glenn Miller, Duke Ellington, Benny Goodman...",
       "date": "12.03.2027",
       "time": "19:00",
@@ -10351,16 +10491,6 @@
       "url": "https://www.modravopice.cz/akce/koncert-278/",
       "image": "https://www.modravopice.eu/art/plakat-default.jpg",
       "genre": ""
-    },
-    {
-      "title": "CARLOS AND HIS COYOTES , SLAPDASH",
-      "date": "12.03.2027",
-      "time": "19:00",
-      "venue": "Klub 007 Strahov",
-      "category": "hudba",
-      "url": "https://klub007strahov.cz/events/carlos-and-his-coyotes-cz-slapdash-cz/",
-      "image": "",
-      "genre": "ROCK´N´ROLL"
     },
     {
       "title": "Blackout Problems (DE) + support",
@@ -10573,6 +10703,16 @@
       "genre": "reggae"
     },
     {
+      "title": "GRADE 2",
+      "date": "18.03.2027",
+      "time": "19:00",
+      "venue": "Klub 007 Strahov",
+      "category": "hudba",
+      "url": "https://klub007strahov.cz/events/grade-2-uk/",
+      "image": "",
+      "genre": "PUNK ROCK OI"
+    },
+    {
       "title": "Big Band Trumpets – Kings of Swing Tribute to Duke Ellington, Quincy Jones, Dizzy Gillespie, Glen Miller…",
       "date": "18.03.2027",
       "time": "19:00",
@@ -10591,6 +10731,16 @@
       "url": "https://goout.net/cs/fish-narc+support-toner/szgsooy/",
       "image": "https://goout.net/i/140/1409414-383.jpg",
       "genre": "rock, punk, indie, rap"
+    },
+    {
+      "title": "DJ JOSEF SEDLOŇ 90´s HITS RETRO PARTY",
+      "date": "19.03.2027",
+      "time": "19:00",
+      "venue": "Klub 007 Strahov",
+      "category": "hudba",
+      "url": "https://klub007strahov.cz/events/dj-josef-sedlon-cz-2/",
+      "image": "",
+      "genre": "klasika"
     },
     {
       "title": "The Billie Holiday Tribute: A Journey into the Jazz Era",
@@ -10643,14 +10793,14 @@
       "genre": ""
     },
     {
-      "title": "DJ JOSEF SEDLOŇ 90´s HITS RETRO PARTY",
-      "date": "19.03.2027",
-      "time": "19:00",
+      "title": "ANTAGONIZERS ATL , REMDIK , SARAYEVO STREET",
+      "date": "20.03.2027",
+      "time": "18:30",
       "venue": "Klub 007 Strahov",
       "category": "hudba",
-      "url": "https://klub007strahov.cz/events/dj-josef-sedlon-cz-2/",
+      "url": "https://klub007strahov.cz/events/antagonizers-atl-us-remdik-sk-sarayevo-cz/",
       "image": "",
-      "genre": "klasika"
+      "genre": "PUNK / OI! / HARD CORE"
     },
     {
       "title": "KALEO",
@@ -10733,16 +10883,6 @@
       "genre": ""
     },
     {
-      "title": "ANTAGONIZERS ATL , REMDIK , SARAYEVO STREET",
-      "date": "20.03.2027",
-      "time": "18:30",
-      "venue": "Klub 007 Strahov",
-      "category": "hudba",
-      "url": "https://klub007strahov.cz/events/antagonizers-atl-us-remdik-sk-sarayevo-cz/",
-      "image": "",
-      "genre": "PUNK / OI! / HARD CORE"
-    },
-    {
       "title": "Obscure presents: Kalandra (NOR), Finnegan Tui (NZ)",
       "date": "21.3.2027",
       "time": "19:00",
@@ -10751,6 +10891,16 @@
       "url": "https://rockcafe.cz/cs/program/obscure-presents-kalandra-nor-finnegan-tui-nz/",
       "image": "https://static.goout.cloud/rockcafecz/2026/09/4bb946ea-600x600-8-250x167.jpg",
       "genre": "rock, pop, písničkářství"
+    },
+    {
+      "title": "Tribute to Jazz Legends: Timeless Melodies",
+      "date": "21.03.2027",
+      "time": "19:00",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
     },
     {
       "title": "Louis Armstrong Forever: Celebrating a Jazz Icon with Old Timers Jazz Band",
@@ -10793,6 +10943,16 @@
       "genre": "jazz"
     },
     {
+      "title": "Malthusian + Coscradh",
+      "date": "23.3.2027",
+      "time": "20:00",
+      "venue": "Subzero",
+      "category": "hudba",
+      "url": "https://goout.net/cs/malthusian+coscradh/sziemqy/",
+      "image": "https://goout.net/i/082/828546-383.jpg",
+      "genre": "death metal, metal"
+    },
+    {
       "title": "PUNK ZA DVACKU",
       "date": "23.3.2027",
       "time": "20:00",
@@ -10803,14 +10963,14 @@
       "genre": "punk"
     },
     {
-      "title": "Malthusian + Coscradh",
-      "date": "23.3.2027",
-      "time": "20:00",
-      "venue": "Subzero",
+      "title": "Melodic Journey with Louis Armstrong, Gershwin, Jobim presented by the Metropolitan Jazz Band",
+      "date": "24.03.2027",
+      "time": "19:00",
+      "venue": "Reduta Jazz Club",
       "category": "hudba",
-      "url": "https://goout.net/cs/malthusian+coscradh/sziemqy/",
-      "image": "https://goout.net/i/082/828546-383.jpg",
-      "genre": "death metal, metal"
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
     },
     {
       "title": "Slovenský motivační minifestival",
@@ -10923,6 +11083,16 @@
       "genre": "rap, trap"
     },
     {
+      "title": "The Billie Holiday Tribute: A Journey into the Jazz Era",
+      "date": "30.03.2027",
+      "time": "19:00",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
+    },
+    {
       "title": "Eric Clapton – Birthday Concert",
       "date": "30.03.2027",
       "time": "20:00",
@@ -10941,6 +11111,16 @@
       "url": "https://www.redutajazzclub.cz/program-cs",
       "image": "",
       "genre": "jazz"
+    },
+    {
+      "title": "SETYØURSAILS (DE) + support: Throatcut. (DE), Heaven.Exe (DE)",
+      "date": "1.4.2027",
+      "time": "19:00",
+      "venue": "Rock Café",
+      "category": "hudba",
+      "url": "https://rockcafe.cz/cs/program/setyoursails-de-support-throatcut-de-heaven-exe-de/",
+      "image": "https://static.goout.cloud/rockcafecz/2026/12/29dbd2fa-932734313_1984846282498408_3102946139587371199_n.png-250x167.jpeg",
+      "genre": "rock"
     },
     {
       "title": "Big Band Trumpets – Kings of Swing Tribute to Duke Ellington, Quincy Jones, Dizzy Gillespie, Glen Miller…",
@@ -11093,6 +11273,16 @@
       "genre": "soul"
     },
     {
+      "title": "THE MEFFS",
+      "date": "08.04.2027",
+      "time": "19:00",
+      "venue": "Klub 007 Strahov",
+      "category": "hudba",
+      "url": "https://klub007strahov.cz/events/the-meffs-uk/",
+      "image": "",
+      "genre": "PUNK"
+    },
+    {
       "title": "Storm Orchestra (FR)",
       "date": "08.04.2027",
       "time": "19:30",
@@ -11131,16 +11321,6 @@
       "url": "https://goout.net/cs/listky/festival-spectaculare-janus-rasmussen-live/tmqob/",
       "image": "https://goout.net/i/140/1408524-383.jpg",
       "genre": ""
-    },
-    {
-      "title": "THE MEFFS",
-      "date": "08.04.2027",
-      "time": "19:00",
-      "venue": "Klub 007 Strahov",
-      "category": "hudba",
-      "url": "https://klub007strahov.cz/events/the-meffs-uk/",
-      "image": "",
-      "genre": "PUNK"
     },
     {
       "title": "Cowboy Hunters (UK)",
@@ -11193,16 +11373,6 @@
       "genre": "punk"
     },
     {
-      "title": "KONCERT",
-      "date": "9.4.2027",
-      "time": "20:00",
-      "venue": "Modrá Vopice",
-      "category": "hudba",
-      "url": "https://www.modravopice.cz/akce/koncert-299/",
-      "image": "https://www.modravopice.eu/art/plakat-default.jpg",
-      "genre": ""
-    },
-    {
       "title": "The Publers a Česká Disharmonie",
       "date": "9.4.2027",
       "time": "20:00",
@@ -11211,6 +11381,16 @@
       "url": "https://www.facebook.com/events/1597027675788488",
       "image": "",
       "genre": "alternativa, punk"
+    },
+    {
+      "title": "KONCERT",
+      "date": "9.4.2027",
+      "time": "20:00",
+      "venue": "Modrá Vopice",
+      "category": "hudba",
+      "url": "https://www.modravopice.cz/akce/koncert-299/",
+      "image": "https://www.modravopice.eu/art/plakat-default.jpg",
+      "genre": ""
     },
     {
       "title": "MIKOLAS",
@@ -11653,6 +11833,16 @@
       "genre": "rock, pop"
     },
     {
+      "title": "Tribute to Jazz Legends: Timeless Melodies",
+      "date": "22.04.2027",
+      "time": "19:00",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
+    },
+    {
       "title": "Vapors of Morphine / US",
       "date": "22.4.2027",
       "time": "19:00",
@@ -11743,6 +11933,16 @@
       "genre": "jazz"
     },
     {
+      "title": "MIDI LIDI - křest alba, které se bude jmenovat a vyjde",
+      "date": "24.04.2027",
+      "time": "20:00",
+      "venue": "Archa+",
+      "category": "hudba",
+      "url": "https://archa-plus.cz/cz/program/detail/986/2027-04-24-midi-lidi-krest-alba-ktere-se-bude-jmenovat-a-vyjde",
+      "image": "https://archa-plus.cz/cz/image-manipulation/resize?filename=%2Fimages%2Fmidi-wide.png&width=500&height=500",
+      "genre": ""
+    },
+    {
       "title": "KONCERT",
       "date": "24.4.2027",
       "time": "20:00",
@@ -11811,6 +12011,16 @@
       "url": "https://www.redutajazzclub.cz/program-cs",
       "image": "",
       "genre": "jazz"
+    },
+    {
+      "title": "HolyBrune / FR",
+      "date": "28.4.2027",
+      "time": "22:40",
+      "venue": "Cargo Gallery",
+      "category": "hudba",
+      "url": "https://cargogallery.cz/akce/holybrune-fr/",
+      "image": "https://cargogallery.cz/wp-content/uploads/2026/12/HolyBrune_1600x550_web-756x454.jpg",
+      "genre": "r&b, soul, funk"
     },
     {
       "title": "Piano Legends Unite: A Tribute to Chick Corea, Herbie Hancock, and Oscar Peterson",
@@ -11891,6 +12101,16 @@
       "url": "https://www.modravopice.cz/akce/koncert-324/",
       "image": "https://www.modravopice.eu/art/plakat-default.jpg",
       "genre": ""
+    },
+    {
+      "title": "Tribute to Jazz Legends: Timeless Melodies",
+      "date": "02.05.2027",
+      "time": "19:00",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
     },
     {
       "title": "SABATON – The Legendary Tour, Part 2, Europe 2027",
@@ -12043,6 +12263,16 @@
       "genre": ""
     },
     {
+      "title": "Melodic Journey with Louis Armstrong, Gershwin, Jobim presented by the Metropolitan Jazz Band",
+      "date": "09.05.2027",
+      "time": "19:00",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
+    },
+    {
       "title": "James Marriott",
       "date": "09.05.2027",
       "time": "20:00",
@@ -12143,6 +12373,16 @@
       "genre": ""
     },
     {
+      "title": "COLOUR HAZE",
+      "date": "14.05.2027",
+      "time": "19:00",
+      "venue": "Klub 007 Strahov",
+      "category": "hudba",
+      "url": "https://klub007strahov.cz/events/colour-haze-de/",
+      "image": "",
+      "genre": "Stoner Psych Rock"
+    },
+    {
       "title": "CROSS SQUARE w/ KVĚTY",
       "date": "14.5.2027",
       "time": "",
@@ -12201,16 +12441,6 @@
       "url": "https://www.modravopice.cz/akce/koncert-291/",
       "image": "https://www.modravopice.eu/art/plakat-default.jpg",
       "genre": ""
-    },
-    {
-      "title": "COLOUR HAZE",
-      "date": "14.05.2027",
-      "time": "19:00",
-      "venue": "Klub 007 Strahov",
-      "category": "hudba",
-      "url": "https://klub007strahov.cz/events/colour-haze-de/",
-      "image": "",
-      "genre": "Stoner Psych Rock"
     },
     {
       "title": "Snayx (UK)",
@@ -12473,16 +12703,6 @@
       "genre": ""
     },
     {
-      "title": "The Essence of French Chanson: A Tribute to Piaf, Aznavour, Brel, and more...",
-      "date": "24.05.2027",
-      "time": "19:00",
-      "venue": "Reduta Jazz Club",
-      "category": "hudba",
-      "url": "https://www.redutajazzclub.cz/program-cs",
-      "image": "",
-      "genre": "jazz"
-    },
-    {
       "title": "TRHÄ Dungeon",
       "date": "24.05.2027",
       "time": "19:00",
@@ -12491,6 +12711,16 @@
       "url": "https://klub007strahov.cz/events/trha-us/",
       "image": "",
       "genre": "Synth Black Metal"
+    },
+    {
+      "title": "The Essence of French Chanson: A Tribute to Piaf, Aznavour, Brel, and more...",
+      "date": "24.05.2027",
+      "time": "19:00",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
     },
     {
       "title": "ARXX (UK)",
@@ -12563,6 +12793,16 @@
       "genre": ""
     },
     {
+      "title": "ARGUE WITH MOM , PROBLEMS!",
+      "date": "28.05.2027",
+      "time": "19:00",
+      "venue": "Klub 007 Strahov",
+      "category": "hudba",
+      "url": "https://klub007strahov.cz/events/argue-with-mom-de-problems-cz/",
+      "image": "",
+      "genre": "SKATE PUNK"
+    },
+    {
       "title": "Bohemia Big Band: Tribute to Glenn Miller, Duke Ellington, Benny Goodman...",
       "date": "28.05.2027",
       "time": "19:00",
@@ -12591,16 +12831,6 @@
       "url": "https://www.modravopice.cz/akce/koncert-321/",
       "image": "https://www.modravopice.eu/art/plakat-default.jpg",
       "genre": ""
-    },
-    {
-      "title": "ARGUE WITH MOM , PROBLEMS!",
-      "date": "28.05.2027",
-      "time": "19:00",
-      "venue": "Klub 007 Strahov",
-      "category": "hudba",
-      "url": "https://klub007strahov.cz/events/argue-with-mom-de-problems-cz/",
-      "image": "",
-      "genre": "SKATE PUNK"
     },
     {
       "title": "Backside Big Band Plays the Greats: Ellington, Gillespie, Prima & Gershwin",
@@ -12655,6 +12885,16 @@
     {
       "title": "Jazz Treasures: A Tribute Concert to the American Jazz Masters",
       "date": "31.05.2027",
+      "time": "19:00",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
+    },
+    {
+      "title": "Melodic Journey with Louis Armstrong, Gershwin, Jobim presented by the Metropolitan Jazz Band",
+      "date": "01.06.2027",
       "time": "19:00",
       "venue": "Reduta Jazz Club",
       "category": "hudba",
@@ -12843,16 +13083,6 @@
       "genre": "jazz"
     },
     {
-      "title": "KONCERT",
-      "date": "17.6.2027",
-      "time": "20:00",
-      "venue": "Modrá Vopice",
-      "category": "hudba",
-      "url": "https://www.modravopice.cz/akce/koncert-223/",
-      "image": "https://www.modravopice.eu/art/plakat-default.jpg",
-      "genre": ""
-    },
-    {
       "title": "The Autocratics (jp)",
       "date": "17.6.2027",
       "time": "20:00",
@@ -12861,6 +13091,16 @@
       "url": "https://www.facebook.com/events/2053899178569751/",
       "image": "",
       "genre": "ska"
+    },
+    {
+      "title": "KONCERT",
+      "date": "17.6.2027",
+      "time": "20:00",
+      "venue": "Modrá Vopice",
+      "category": "hudba",
+      "url": "https://www.modravopice.cz/akce/koncert-223/",
+      "image": "https://www.modravopice.eu/art/plakat-default.jpg",
+      "genre": ""
     },
     {
       "title": "KONCERT",
@@ -13670,6 +13910,16 @@
       "category": "hudba",
       "url": "https://www.o2arena.cz/events/tereza-maskova-ruzova-o2-arena/",
       "image": "https://www.o2arena.cz/wp-content/uploads/2026/10/tm-o2-arena-1080x1080-1.jpg",
+      "genre": ""
+    },
+    {
+      "title": "ADAM ĎURICA",
+      "date": "29.1.2028",
+      "time": "19:00",
+      "venue": "O2 Arena",
+      "category": "hudba",
+      "url": "https://www.o2arena.cz/events/adam-durica/",
+      "image": "https://www.o2arena.cz/wp-content/uploads/2026/12/ad-o2-1080x1080-1.jpg",
       "genre": ""
     },
     {
