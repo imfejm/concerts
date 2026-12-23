@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T11:49:30.857060+00:00",
-  "count": 1310,
+  "updated": "2026-12-23T11:38:10.329681+00:00",
+  "count": 1365,
   "events": [
     {
       "title": "The Opening Party 2027",
@@ -1043,6 +1043,26 @@
       "genre": "concert, drum&bass, electro, grime"
     },
     {
+      "title": "Jazz SpecialZelenka, Soukup, Dorůžka, Honzák, Urbánek",
+      "date": "06.02.2026",
+      "time": "19:00",
+      "venue": "Jazz Dock",
+      "category": "hudba",
+      "url": "https://www.jazzdock.cz/cs/koncert/jazz-special-zelenka-soukup-doruzka-honzak-urbanek-1",
+      "image": "https://www.jazzdock.cz/media/cache/middle/uploads/images/interpreter/img-0860-2-pola-web-6954f0d475881657776922.webp",
+      "genre": "jazz"
+    },
+    {
+      "title": "Klan Del Caribe",
+      "date": "06.02.2026",
+      "time": "22:00",
+      "venue": "Jazz Dock",
+      "category": "hudba",
+      "url": "https://www.jazzdock.cz/cs/koncert/klan-del-caribe-1-7",
+      "image": "https://www.jazzdock.cz/media/cache/middle/uploads/images/interpreter/klan-del-caribe-press-photo-66a60ea852668193662426.webp",
+      "genre": "jazz"
+    },
+    {
       "title": "Live Nation: Iceage",
       "date": "07.02.2026",
       "time": "20.00",
@@ -1273,14 +1293,14 @@
       "genre": "concert, drum&bass, electro, grime"
     },
     {
-      "title": "Klub zadán",
+      "title": "David Dorůžka/Robert Fischmann/Martin Novák",
       "date": "16.02.2026",
-      "time": "19:00",
+      "time": "20:00",
       "venue": "Jazz Dock",
       "category": "hudba",
-      "url": "https://www.jazzdock.cz/cs/koncert/klub-zadan-350",
-      "image": "https://www.jazzdock.cz/media/cache/middle/uploads/images/interpreter/klub-zadan-6b115c30bb5c9096950013.webp",
-      "genre": "jazz"
+      "url": "https://www.jazzdock.cz/cs/koncert/david-doruzka-robert-fischmann-martin-novak-12",
+      "image": "https://www.jazzdock.cz/media/cache/middle/uploads/images/interpreter/david-doruzkarobert-fischmannmartin-novak-64c7829292728560746028.webp",
+      "genre": "world music, jazz"
     },
     {
       "title": "Debustrol – 40 let",
@@ -1403,6 +1423,16 @@
       "genre": "jazz, blues, soul, funk"
     },
     {
+      "title": "What The Funk",
+      "date": "20.02.2026",
+      "time": "22:00",
+      "venue": "Jazz Dock",
+      "category": "hudba",
+      "url": "https://www.jazzdock.cz/cs/koncert/what-the-funk-1-2",
+      "image": "https://www.jazzdock.cz/media/cache/middle/uploads/images/interpreter/s1050645-6a10263d9e763078135568.webp",
+      "genre": "jazz, funk"
+    },
+    {
       "title": "TANTEHORSE S(t)IGMA",
       "date": "21.02.2026",
       "time": "",
@@ -1513,6 +1543,16 @@
       "genre": ""
     },
     {
+      "title": "Adam Tvrdý Fusion Trio",
+      "date": "24.02.2026",
+      "time": "20:00",
+      "venue": "Jazz Dock",
+      "category": "hudba",
+      "url": "https://www.jazzdock.cz/cs/koncert/adam-tvrdy-trio-12",
+      "image": "https://www.jazzdock.cz/media/cache/middle/uploads/images/interpreter/adam-tvrdy-samolepka-677fcea2d3f34347913022.webp",
+      "genre": "fusion, rock, jazz, blues"
+    },
+    {
       "title": "Falcons Semester Opening Party (CZ)",
       "date": "25.02.2026",
       "time": "",
@@ -1533,6 +1573,16 @@
       "genre": ""
     },
     {
+      "title": "Ondřej Štveráček",
+      "date": "25.02.2026",
+      "time": "20:00",
+      "venue": "Jazz Dock",
+      "category": "hudba",
+      "url": "https://www.jazzdock.cz/cs/koncert/ondrej-stveracek-1-9",
+      "image": "https://www.jazzdock.cz/media/cache/middle/uploads/images/interpreter/stveracek-663096f334b74403564717.webp",
+      "genre": "jazz"
+    },
+    {
       "title": "S.V.A. Trio",
       "date": "26.02.2026",
       "time": "19:00",
@@ -1541,6 +1591,16 @@
       "url": "https://www.jazzdock.cz/cs/koncert/s-v-a-trio-3",
       "image": "https://www.jazzdock.cz/media/cache/middle/uploads/images/interpreter/SVA1.webp",
       "genre": "fusion, jazz"
+    },
+    {
+      "title": "Duende",
+      "date": "26.02.2026",
+      "time": "22:00",
+      "venue": "Jazz Dock",
+      "category": "hudba",
+      "url": "https://www.jazzdock.cz/cs/koncert/duende-15",
+      "image": "https://www.jazzdock.cz/media/cache/middle/uploads/images/interpreter/Duende_jazzdock2.webp",
+      "genre": "jazz"
     },
     {
       "title": "SPITFIRE COMPANY & PAST CANCEL",
@@ -1979,7 +2039,7 @@
       "venue": "Palác Akropolis",
       "category": "hudba",
       "url": "https://palacakropolis.cz/work/33298?event_id=41076&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "",
+      "image": "https://palacakropolis.cz/images/photos/0026/6414/BIGYUKI_BOAT_20241212_6II9838_1_web_hp.jpg",
       "genre": ""
     },
     {
@@ -2621,6 +2681,16 @@
       "url": "https://palacakropolis.cz/work/33298?event_id=41077&genre=1&gsicon=1&no=62&page_id=38637",
       "image": "",
       "genre": ""
+    },
+    {
+      "title": "Dan Bárta & Robert Balzar Trio",
+      "date": "15.04.2026",
+      "time": "21:00",
+      "venue": "Jazz Dock",
+      "category": "hudba",
+      "url": "https://www.jazzdock.cz/cs/koncert/dan-barta-robert-balzar-trio-24",
+      "image": "https://www.jazzdock.cz/media/cache/middle/uploads/images/event/upoutavka-dan-barta-15-4-2027-6b2aa776795e4733947800.webp",
+      "genre": "jazz"
     },
     {
       "title": "PAULIE GARAND+ZEA+UNDER MY PILLOW+ŠTĚPÁN URBAN+SLÁVEK PHAM",
@@ -3543,6 +3613,16 @@
       "genre": "pop"
     },
     {
+      "title": "ZVÍŘE JMÉNEM PODZIM/10 LET",
+      "date": "23.10.2026",
+      "time": "",
+      "venue": "Palác Akropolis",
+      "category": "hudba",
+      "url": "https://palacakropolis.cz/work/33298?event_id=41586&genre=1&gsicon=1&no=62&page_id=38637",
+      "image": "",
+      "genre": "pop"
+    },
+    {
       "title": "My Dear Ada",
       "date": "23.10.2026",
       "time": "",
@@ -4443,16 +4523,6 @@
       "genre": "jazz"
     },
     {
-      "title": "DYK SOU VÁNOCE",
-      "date": "21.12.2026",
-      "time": "19:00",
-      "venue": "O2 Arena",
-      "category": "hudba",
-      "url": "https://www.o2universum.cz/events/dyk-sou-vanoce/",
-      "image": "https://www.o2arena.cz/wp-content/uploads/2026/09/1080x1080-o2.jpg",
-      "genre": ""
-    },
-    {
       "title": "Tradiční vánoční JIŘÍ ŠLUPKA SVĚRÁK & NEJEN BLUES –",
       "date": "21.12.2026",
       "time": "19:00",
@@ -4461,46 +4531,6 @@
       "url": "https://www.salmovska.cz",
       "image": "",
       "genre": "blues, soul, swing"
-    },
-    {
-      "title": "FreeZone: Na Hraně, Banda, Bone to Pick",
-      "date": "22.12.2026",
-      "time": "18:00",
-      "venue": "Rock Café",
-      "category": "hudba",
-      "url": "https://rockcafe.cz/cs/program/freezone-na-hrane-banda-bone-to-pick/",
-      "image": "https://static.goout.cloud/rockcafecz/2026/11/2d942e82-img_5948-250x167.jpeg",
-      "genre": "rock"
-    },
-    {
-      "title": "U-PRAG",
-      "date": "22.12.2026",
-      "time": "19:00",
-      "venue": "Klub 007 Strahov",
-      "category": "hudba",
-      "url": "https://klub007strahov.cz/events/u-prag-cz/",
-      "image": "",
-      "genre": "ROCKING ELECTRONIC BEATS"
-    },
-    {
-      "title": "DNB NIGHT",
-      "date": "22.12.2026",
-      "time": "",
-      "venue": "Cross Club",
-      "category": "hudba",
-      "url": "https://www.crossclub.cz/cs/program/8754-dnb-night/",
-      "image": "https://www.crossclub.cz/data/resized/files/galerie/interier/144x144c-ec09-cross-10-.jpeg",
-      "genre": ""
-    },
-    {
-      "title": "UŽ JSME DOMA – KŘEST REEDICE ALBA NEMILOVANÝ SVĚT",
-      "date": "22.12.2026",
-      "time": "19:30",
-      "venue": "Palác Akropolis",
-      "category": "hudba",
-      "url": "https://palacakropolis.cz/work/33298?event_id=40700&genre=1&gsicon=1&no=62&page_id=38637",
-      "image": "https://palacakropolis.cz/images/photos/0026/4985/UJD_web_hp.jpeg",
-      "genre": ""
     },
     {
       "title": "Lanugo",
@@ -4529,48 +4559,8 @@
       "venue": "Reduta Jazz Club",
       "category": "hudba",
       "url": "https://www.redutajazzclub.cz/program-cs",
-      "image": "https://goout.net/i/132/1320380-383.jpg",
+      "image": "",
       "genre": "jazz"
-    },
-    {
-      "title": "Tereza Balonová",
-      "date": "22.12.2026",
-      "time": "20:00",
-      "venue": "Malostranská Beseda",
-      "category": "hudba",
-      "url": "#",
-      "image": "https://www.malostranska-beseda.cz/img-storage/club/program/grayscale/8_150x125/l20eewwfb3.T-Balonova-Vanocni-koncert-IG.jpg",
-      "genre": "rock, pop, jazz, blues"
-    },
-    {
-      "title": "Vánoční Kampa: Radek Valenta, Roman Hampacher a Flinking",
-      "date": "22.12.2026",
-      "time": "19:00",
-      "venue": "Sala Terrena",
-      "category": "hudba",
-      "url": "https://www.kckampa.cz/",
-      "image": "https://www.kckampa.cz/media/flinking-600x600.jpeg",
-      "genre": ""
-    },
-    {
-      "title": "SOUKROMÁ PARTY",
-      "date": "22.12.2026",
-      "time": "18:00",
-      "venue": "Modrá Vopice",
-      "category": "hudba",
-      "url": "https://www.modravopice.cz/akce/soukroma-party-12/",
-      "image": "https://www.modravopice.cz/wp-content/uploads/2026/11/istockphoto-501387734-1024x1024-1.jpg",
-      "genre": ""
-    },
-    {
-      "title": "DJs večírek nad barem",
-      "date": "22.12.2026",
-      "time": "19:00",
-      "venue": "Klubovna Povaleč",
-      "category": "hudba",
-      "url": "https://www.dejvicka-klubovna.cz/event/djs-vecirek-nad-barem/",
-      "image": "https://www.dejvicka-klubovna.cz/wp-content/uploads/2026/09/KLUBOVNA-1024x683.jpg",
-      "genre": ""
     },
     {
       "title": "ART FAMILY",
@@ -4581,166 +4571,6 @@
       "url": "https://www.salmovska.cz",
       "image": "",
       "genre": "swing"
-    },
-    {
-      "title": "Filharmoniště: Vánoční notování (s dětmi od 0 do 3 let)",
-      "date": "22.12.2026",
-      "time": "09:30",
-      "venue": "Studio Itaka",
-      "category": "hudba",
-      "url": "https://goout.net/cs/filharmoniste-vanocni-notovani-s-detmi-od-0-do-3-let/szqwlqy/",
-      "image": "https://goout.net/i/141/1414193-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Filharmoniště: Na Vánočních vlnách (s dětmi od 0 do 3 let)",
-      "date": "22.12.2026",
-      "time": "09:30",
-      "venue": "Zámek Čakovice",
-      "category": "hudba",
-      "url": "https://goout.net/cs/filharmoniste-na-vanocnich-vlnach-s-detmi-od-0-do-3-let/szquepy/",
-      "image": "https://goout.net/i/141/1411218-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Koncert vážné hudby",
-      "date": "22.12.2026",
-      "time": "13:00",
-      "venue": "Lobkowiczký palác na Pražském hradě",
-      "category": "hudba",
-      "url": "https://goout.net/cs/koncert-vazne-hudby/szxnphy/",
-      "image": "https://goout.net/i/129/1294076-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Vánoční Classic Spectacular – Vivaldi, Bach, Beethoven",
-      "date": "22.12.2026",
-      "time": "15:00",
-      "venue": "Zrcadlová kaple Klementina",
-      "category": "hudba",
-      "url": "https://goout.net/cs/vanocni-classic-spectacular-vivaldi-bach-beethoven/szmtvhy/",
-      "image": "https://goout.net/i/133/1332555-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Classic Spectacular – Beethoven, Vivaldi, Smetana",
-      "date": "22.12.2026",
-      "time": "16:00",
-      "venue": "Kostel Nejsvětějšího Salvátora",
-      "category": "hudba",
-      "url": "https://goout.net/cs/classic-spectacular-beethoven-vivaldi-smetana/szxhjny/",
-      "image": "https://goout.net/i/133/1333350-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Vánoční varhanní koncert se žesti",
-      "date": "22.12.2026",
-      "time": "16:30",
-      "venue": "Kostel sv. Mikuláše",
-      "category": "hudba",
-      "url": "https://goout.net/cs/vanocni-varhanni-koncert-se-zesti/sziutny/",
-      "image": "https://goout.net/i/140/1408705-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Christmas Concert in Old Prague",
-      "date": "22.12.2026",
-      "time": "16:30",
-      "venue": "Kostel sv. Jiljí",
-      "category": "hudba",
-      "url": "https://goout.net/cs/christmas-concert-in-old-prague/szmxehy/",
-      "image": "https://goout.net/i/136/1366722-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Classic Spectacular s varhany – Vivaldi, Mozart, Bach",
-      "date": "22.12.2026",
-      "time": "17:00",
-      "venue": "Zrcadlová kaple Klementina",
-      "category": "hudba",
-      "url": "https://goout.net/cs/classic-spectacular-s-varhany-vivaldi-mozart-bach/szrudey/",
-      "image": "https://goout.net/i/133/1332555-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Bolero, Carmina Burana",
-      "date": "22.12.2026",
-      "time": "17:30",
-      "venue": "Španělská synagoga",
-      "category": "hudba",
-      "url": "https://goout.net/cs/bolero-carmina-burana/sztfbfy/",
-      "image": "https://goout.net/i/105/1057014-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Vánoční koncert v kostele",
-      "date": "22.12.2026",
-      "time": "19:00",
-      "venue": "Kostel sv. Mikuláše",
-      "category": "hudba",
-      "url": "https://goout.net/cs/vanocni-koncert-v-kostele/szbutny/",
-      "image": "https://goout.net/i/140/1408698-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Dyk sou vánoce",
-      "date": "22.12.2026",
-      "time": "19:00",
-      "venue": "O2 Arena",
-      "category": "hudba",
-      "url": "https://goout.net/cs/dyk-sou-vanoce/szqjsmy/",
-      "image": "https://goout.net/i/133/1339287-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Průšovy Kovárenské Vánoce",
-      "date": "22.12.2026",
-      "time": "19:00",
-      "venue": "OX Club Prague",
-      "category": "hudba",
-      "url": "https://goout.net/cs/prusovy-kovarenske-vanoce/szgfrmy/",
-      "image": "https://goout.net/i/140/1404648-383.jpg",
-      "genre": "rock, punk"
-    },
-    {
-      "title": "Pocta Zuzaně Navarová – Vánoční koncert",
-      "date": "22.12.2026",
-      "time": "19:00",
-      "venue": "Kulturní dům Barikádníků",
-      "category": "hudba",
-      "url": "https://goout.net/cs/pocta-zuzane-navarova-vanocni-koncert/sznetgy/",
-      "image": "https://goout.net/i/140/1409400-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Classic Spectacular s piánem – Vivaldi, Chopin, Bizet",
-      "date": "22.12.2026",
-      "time": "19:00",
-      "venue": "Zrcadlová kaple Klementina",
-      "category": "hudba",
-      "url": "https://goout.net/cs/classic-spectacular-s-pianem-vivaldi-chopin-bizet/szxseey/",
-      "image": "https://goout.net/i/133/1332555-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Slavné varhanní koncerty",
-      "date": "22.12.2026",
-      "time": "19:00",
-      "venue": "Kostel sv. Františka z Assisi",
-      "category": "hudba",
-      "url": "https://goout.net/cs/slavne-varhanni-koncerty/szqhcey/",
-      "image": "https://goout.net/i/108/1089457-383.jpg",
-      "genre": ""
-    },
-    {
-      "title": "Petra Vlková & Sonic Playground",
-      "date": "22.12.2026",
-      "time": "20:00",
-      "venue": "U Staré paní Jazz & Cocktail Club",
-      "category": "hudba",
-      "url": "https://goout.net/cs/petra-vlkova-and-sonic-playground/szlutmy/",
-      "image": "https://goout.net/i/135/1359001-383.jpg",
-      "genre": "jazz"
     },
     {
       "title": "MUSIC BAR – vstup zdarma!",
@@ -5109,7 +4939,7 @@
       "venue": "Reduta Jazz Club",
       "category": "hudba",
       "url": "https://www.redutajazzclub.cz/program-cs",
-      "image": "",
+      "image": "https://goout.net/i/050/509861-383.jpg",
       "genre": "jazz"
     },
     {
@@ -5119,7 +4949,7 @@
       "venue": "Reduta Jazz Club",
       "category": "hudba",
       "url": "https://www.redutajazzclub.cz/program-cs",
-      "image": "",
+      "image": "https://goout.net/i/139/1395019-383.jpg",
       "genre": "jazz"
     },
     {
@@ -5150,6 +4980,116 @@
       "category": "hudba",
       "url": "https://goout.net/cs/koncert-vazne-hudby/szbophy/",
       "image": "https://goout.net/i/129/1294076-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Vánoční Classic Spectacular – Vivaldi, Bach, Beethoven",
+      "date": "25.12.2026",
+      "time": "15:00",
+      "venue": "Zrcadlová kaple Klementina",
+      "category": "hudba",
+      "url": "https://goout.net/cs/vanocni-classic-spectacular-vivaldi-bach-beethoven/szptvhy/",
+      "image": "https://goout.net/i/133/1332555-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Christmas Concert",
+      "date": "25.12.2026",
+      "time": "15:00",
+      "venue": "Kostel sv. Jiljí",
+      "category": "hudba",
+      "url": "https://goout.net/cs/christmas-concert/szcbtky/",
+      "image": "https://goout.net/i/139/1397199-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Vánoční koncert: J. J. Ryba – Česká mše vánoční",
+      "date": "25.12.2026",
+      "time": "16:00",
+      "venue": "Rudolfinum",
+      "category": "hudba",
+      "url": "https://goout.net/cs/vanocni-koncert-j-j-ryba-ceska-mse-vanocni/szouuoy/",
+      "image": "https://goout.net/i/086/868051-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Jakub Jan Ryba: Česká mše vánoční",
+      "date": "25.12.2026",
+      "time": "16:00",
+      "venue": "Kostel svatého Václava",
+      "category": "hudba",
+      "url": "https://goout.net/cs/jakub-jan-ryba-ceska-mse-vanocni/szlnhiy/",
+      "image": "https://goout.net/i/139/1390789-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Festive Christmas Concert",
+      "date": "25.12.2026",
+      "time": "16:30",
+      "venue": "Kostel sv. Jiljí",
+      "category": "hudba",
+      "url": "https://goout.net/cs/festive-christmas-concert/szpwehy/",
+      "image": "https://goout.net/i/138/1386425-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Vánoční koncert s Consortium Pragense Orchestra",
+      "date": "25.12.2026",
+      "time": "17:00",
+      "venue": "Kostel U Salvátora",
+      "category": "hudba",
+      "url": "https://goout.net/cs/vanocni-koncert-s-consortium-pragense-orchestra/szvwuky/",
+      "image": "https://goout.net/i/128/1289209-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Classic Spectacular s varhany – Vivaldi, Mozart, Bach",
+      "date": "25.12.2026",
+      "time": "17:00",
+      "venue": "Zrcadlová kaple Klementina",
+      "category": "hudba",
+      "url": "https://goout.net/cs/classic-spectacular-s-varhany-vivaldi-mozart-bach/szuudey/",
+      "image": "https://goout.net/i/133/1332555-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Classic Spectacular – Beethoven, Vivaldi, Smetana",
+      "date": "25.12.2026",
+      "time": "18:30",
+      "venue": "Kostel Nejsvětějšího Salvátora",
+      "category": "hudba",
+      "url": "https://goout.net/cs/classic-spectacular-beethoven-vivaldi-smetana/szuhjny/",
+      "image": "https://goout.net/i/133/1333350-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Kouzlo Klasické Hudby V Srdci Prahy",
+      "date": "25.12.2026",
+      "time": "18:30",
+      "venue": "Muzeum Bedřicha Smetany",
+      "category": "hudba",
+      "url": "https://goout.net/cs/kouzlo-klasicke-hudby-v-srdci-prahy/sziliqy/",
+      "image": "https://goout.net/i/141/1413682-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Vánoční klasika a koledy z celého světa",
+      "date": "25.12.2026",
+      "time": "19:00",
+      "venue": "Kostel sv. Mikuláše",
+      "category": "hudba",
+      "url": "https://goout.net/cs/vanocni-klasika-a-koledy-z-celeho-sveta/szottny/",
+      "image": "https://goout.net/i/140/1408676-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Classic Spectacular s piánem – Vivaldi, Chopin, Bizet",
+      "date": "25.12.2026",
+      "time": "19:00",
+      "venue": "Zrcadlová kaple Klementina",
+      "category": "hudba",
+      "url": "https://goout.net/cs/classic-spectacular-s-pianem-vivaldi-chopin-bizet/szbteey/",
+      "image": "https://goout.net/i/133/1332555-383.jpg",
       "genre": ""
     },
     {
@@ -5230,6 +5170,86 @@
       "category": "hudba",
       "url": "",
       "image": "https://www.malostranska-beseda.cz/img-storage/club/program/grayscale/8_150x125/1wh6bihwf6.598355313-1458768439589915-2825177142787103785-n.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Koncert vážné hudby",
+      "date": "26.12.2026",
+      "time": "13:00",
+      "venue": "Lobkowiczký palác na Pražském hradě",
+      "category": "hudba",
+      "url": "https://goout.net/cs/koncert-vazne-hudby/szcophy/",
+      "image": "https://goout.net/i/129/1294076-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Christmas Concert",
+      "date": "26.12.2026",
+      "time": "15:00",
+      "venue": "Kostel sv. Jiljí",
+      "category": "hudba",
+      "url": "https://goout.net/cs/christmas-concert/szbbtky/",
+      "image": "https://goout.net/i/139/1397199-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Vánoční Classic Spectacular – Vivaldi, Bach, Beethoven",
+      "date": "26.12.2026",
+      "time": "15:00",
+      "venue": "Zrcadlová kaple Klementina",
+      "category": "hudba",
+      "url": "https://goout.net/cs/vanocni-classic-spectacular-vivaldi-bach-beethoven/szqtvhy/",
+      "image": "https://goout.net/i/133/1332555-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Christmas Concert in Old Prague",
+      "date": "26.12.2026",
+      "time": "16:30",
+      "venue": "Kostel sv. Jiljí",
+      "category": "hudba",
+      "url": "https://goout.net/cs/christmas-concert-in-old-prague/sznxehy/",
+      "image": "https://goout.net/i/136/1366722-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Classic Spectacular s varhany – Vivaldi, Mozart, Bach",
+      "date": "26.12.2026",
+      "time": "17:00",
+      "venue": "Zrcadlová kaple Klementina",
+      "category": "hudba",
+      "url": "https://goout.net/cs/classic-spectacular-s-varhany-vivaldi-mozart-bach/szvudey/",
+      "image": "https://goout.net/i/133/1332555-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Hallelujah",
+      "date": "26.12.2026",
+      "time": "17:30",
+      "venue": "Španělská synagoga",
+      "category": "hudba",
+      "url": "https://goout.net/cs/hallelujah/szggtfy/",
+      "image": "https://goout.net/i/105/1057014-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Classic Spectacular – Beethoven, Vivaldi, Smetana",
+      "date": "26.12.2026",
+      "time": "18:30",
+      "venue": "Kostel Nejsvětějšího Salvátora",
+      "category": "hudba",
+      "url": "https://goout.net/cs/classic-spectacular-beethoven-vivaldi-smetana/szthjny/",
+      "image": "https://goout.net/i/133/1333350-383.jpg",
+      "genre": ""
+    },
+    {
+      "title": "Kouzlo Klasické Hudby V Srdci Prahy",
+      "date": "26.12.2026",
+      "time": "18:30",
+      "venue": "Muzeum Bedřicha Smetany",
+      "category": "hudba",
+      "url": "https://goout.net/cs/kouzlo-klasicke-hudby-v-srdci-prahy/szhliqy/",
+      "image": "https://goout.net/i/141/1413682-383.jpg",
       "genre": ""
     },
     {
@@ -5933,6 +5953,16 @@
       "genre": "rock, pop, jazz, blues"
     },
     {
+      "title": "RESIDENTS & FRIENDS: Kewu ☆ Domizako ☆ TRANSmisia",
+      "date": "2.1.2027",
+      "time": "",
+      "venue": "Fuchs2",
+      "category": "hudba",
+      "url": "https://www.fuchs2.cz/events/residents-friends-kewu-domizako-transmisia",
+      "image": "https://static.wixstatic.com/media/742259_0ab7d091b8f740778040bfd74b0323be~mv2.jpg",
+      "genre": "house"
+    },
+    {
       "title": "SEELEN. SHOWCASE: JANEIN ☆ Stigmatique ☆ Medha",
       "date": "2.1.2027",
       "time": "",
@@ -6203,14 +6233,14 @@
       "genre": "blues"
     },
     {
-      "title": "TRIGGER , SEE YOU IN HELL , KELLNER , ODJINUD ,",
+      "title": "TRIGGER , SEE YOU IN HELL , ODJINUD ,",
       "date": "09.01.2027",
       "time": "16:00",
       "venue": "Klub 007 Strahov",
       "category": "hudba",
       "url": "https://klub007strahov.cz/events/search-and-destroy-2027/",
       "image": "",
-      "genre": "NOISES , TUNUNKA , RMUT SEARCH AND DESTROY 2027"
+      "genre": "NOISES , D.P.S. , RMUT SEARCH AND DESTROY 2027"
     },
     {
       "title": "Lelee (SI)",
@@ -7053,6 +7083,16 @@
       "genre": "jazz"
     },
     {
+      "title": "DaKoBa - Dan Kohout band",
+      "date": "22.01.2027",
+      "time": "20:00",
+      "venue": "Malostranská Beseda",
+      "category": "hudba",
+      "url": "https://goout.net/cs/dakoba-dan-kohout-band/szwwuqy/",
+      "image": "https://goout.net/i/137/1374040-800.jpg",
+      "genre": ""
+    },
+    {
       "title": "Nothing But Thieves – The Stray Dogs World Tour",
       "date": "22.1.2027",
       "time": "19:00",
@@ -7273,6 +7313,16 @@
       "genre": "jazz"
     },
     {
+      "title": "Svět JE BÁJEČNÉ MÍSTO - večer jazzu a poezie",
+      "date": "25.01.2027",
+      "time": "19:00",
+      "venue": "Malostranská Beseda",
+      "category": "hudba",
+      "url": "https://goout.net/cs/svet-je-bajecne-misto-vecer-jazzu-a-poezie/sztpuqy/",
+      "image": "https://goout.net/i/141/1415732-800.jpg",
+      "genre": ""
+    },
+    {
       "title": "Muzikanti z Kampy",
       "date": "25.1.2027",
       "time": "19:00",
@@ -7321,6 +7371,16 @@
       "url": "https://www.redutajazzclub.cz/program-cs",
       "image": "",
       "genre": "jazz"
+    },
+    {
+      "title": "Daniel Fikejz & Combo FH",
+      "date": "26.01.2027",
+      "time": "20:00",
+      "venue": "Malostranská Beseda",
+      "category": "hudba",
+      "url": "https://goout.net/cs/daniel-fikejz-and-combo-fh/szdwuqy/",
+      "image": "https://goout.net/i/141/1415810-800.jpg",
+      "genre": ""
     },
     {
       "title": "Imminence (SWE)",
@@ -7381,6 +7441,16 @@
       "url": "https://archa-plus.cz/cz/program/detail/948/2027-01-27-set-and-play-w-ursula-sereghy",
       "image": "https://archa-plus.cz/cz/image-manipulation/resize?filename=%2Fimages%2Fjakub-koumar-creds.jpeg&width=500&height=500",
       "genre": ""
+    },
+    {
+      "title": "Potlach: Pacifik + host",
+      "date": "27.01.2027",
+      "time": "20:00",
+      "venue": "Malostranská Beseda",
+      "category": "hudba",
+      "url": "https://goout.net/cs/potlach-pacifik%2Bhost/szjwuqy/",
+      "image": "https://goout.net/i/138/1383944-800.jpg",
+      "genre": "folk, country"
     },
     {
       "title": "SALO LIVE: Saint Just",
@@ -7581,6 +7651,16 @@
       "url": "https://archa-plus.cz/cz/program/detail/987/2027-01-29-tamara-krest-desky-okamzik-vzniku-srdce",
       "image": "https://archa-plus.cz/cz/image-manipulation/resize?filename=%2Fimages%2F04-tamara-format-2.jpeg&width=500&height=500",
       "genre": "punk, pop"
+    },
+    {
+      "title": "Steven's & King b's",
+      "date": "29.01.2027",
+      "time": "20:30",
+      "venue": "Malostranská Beseda",
+      "category": "hudba",
+      "url": "https://goout.net/cs/stevens-and-king-bs/szkwuqy/",
+      "image": "https://goout.net/i/141/1415813-800.jpg",
+      "genre": "rock, blues, funk"
     },
     {
       "title": "KONCERT",
@@ -7973,6 +8053,16 @@
       "genre": "jazz"
     },
     {
+      "title": "Šouflšou + Ladislav Bonita",
+      "date": "05.02.2027",
+      "time": "20:00",
+      "venue": "Malostranská Beseda",
+      "category": "hudba",
+      "url": "https://goout.net/cs/souflsou%2Bladislav-bonita/szmwuqy/",
+      "image": "https://goout.net/i/131/1313352-800.jpg",
+      "genre": "jazz"
+    },
+    {
       "title": "Hollywood Undead: EU/UK 2027",
       "date": "5.2.2027",
       "time": "19:00",
@@ -8293,6 +8383,16 @@
       "genre": "jazz"
     },
     {
+      "title": "PunKelt night VII.: Hakka Muggies + 4 lišky + TyZmrde!",
+      "date": "12.02.2027",
+      "time": "20:00",
+      "venue": "Malostranská Beseda",
+      "category": "hudba",
+      "url": "https://goout.net/cs/punkelt-night-vii-hakka-muggies%2B4-lisky%2Btyzmrde/szowuqy/",
+      "image": "https://www.malostranska-beseda.cz/img-storage/club/program/grayscale/8_150x125/ae489a4ebx.40210-800.jpeg",
+      "genre": ""
+    },
+    {
       "title": "Floyds CZ/SK – Pink Floyd Symphony Show",
       "date": "12.2.2027",
       "time": "",
@@ -8451,6 +8551,16 @@
       "url": "https://www.redutajazzclub.cz/program-cs",
       "image": "",
       "genre": "jazz"
+    },
+    {
+      "title": "Lili Marlene",
+      "date": "15.02.2027",
+      "time": "20:00",
+      "venue": "Malostranská Beseda",
+      "category": "hudba",
+      "url": "https://goout.net/cs/lili-marlene/szcxuqy/",
+      "image": "https://www.malostranska-beseda.cz/img-storage/club/program/grayscale/8_150x125/oa482us6nq.FB-IMG-1710712189730-1.jpeg",
+      "genre": "rock"
     },
     {
       "title": "Terapie sdílením: HeartCore",
@@ -8631,6 +8741,16 @@
       "url": "https://archa-plus.cz/cz/program/detail/895/2027-02-18-cameron-whitcomb",
       "image": "https://archa-plus.cz/cz/image-manipulation/resize?filename=%2Fimages%2FCameronWhitcomb.jpeg&width=500&height=500",
       "genre": "country, písničkářství"
+    },
+    {
+      "title": "Schodiště (ex-Nahoru po schodišti dolů band)",
+      "date": "18.02.2027",
+      "time": "20:30",
+      "venue": "Malostranská Beseda",
+      "category": "hudba",
+      "url": "https://goout.net/cs/schodiste-ex-nahoru-po-schodisti-dolu-band/szpwuqy/",
+      "image": "https://goout.net/i/113/1132555-800.jpg",
+      "genre": "rock"
     },
     {
       "title": "Radůza",
@@ -9053,6 +9173,16 @@
       "genre": "jazz"
     },
     {
+      "title": "Živé Kvety",
+      "date": "26.02.2027",
+      "time": "20:30",
+      "venue": "Malostranská Beseda",
+      "category": "hudba",
+      "url": "https://goout.net/cs/zive-kvety/szqwuqy/",
+      "image": "https://www.malostranska-beseda.cz/img-storage/club/program/grayscale/8_150x125/3z339ghb0n.872649-800.jpeg",
+      "genre": "rock, pop, jazz, folk"
+    },
+    {
       "title": "Queen Relived Philharmonic",
       "date": "26.2.2027",
       "time": "20:00",
@@ -9123,6 +9253,16 @@
       "genre": "jazz"
     },
     {
+      "title": "Barování se Sandrou Novákovou a Filipem Rajmontem",
+      "date": "27.02.2027",
+      "time": "20:00",
+      "venue": "Malostranská Beseda",
+      "category": "hudba",
+      "url": "https://goout.net/cs/barovani-se-sandrou-novakovou-a-filipem-rajmontem/szvwuqy/",
+      "image": "https://goout.net/i/136/1362123-800.jpg",
+      "genre": ""
+    },
+    {
       "title": "Michael Lives Forever",
       "date": "27.2.2027",
       "time": "13:00",
@@ -9171,6 +9311,16 @@
       "url": "https://www.redutajazzclub.cz/program-cs",
       "image": "",
       "genre": "jazz"
+    },
+    {
+      "title": "Brigita & Štěpán s kapelou",
+      "date": "28.02.2027",
+      "time": "19:30",
+      "venue": "Malostranská Beseda",
+      "category": "hudba",
+      "url": "https://goout.net/cs/brigita-and-stepan-s-kapelou/szxnuqy/",
+      "image": "https://www.malostranska-beseda.cz/img-storage/club/program/grayscale/8_150x125/fa85v89xqw.367130-800.jpeg",
+      "genre": "pop"
     },
     {
       "title": "ZENsation – Chinese National Circus",
@@ -9653,6 +9803,16 @@
       "genre": ""
     },
     {
+      "title": "MURUROA ATTÄCK , NĚMÁ BARIKÁDA , SPOTS",
+      "date": "13.03.2027",
+      "time": "19:00",
+      "venue": "Klub 007 Strahov",
+      "category": "hudba",
+      "url": "https://klub007strahov.cz/events/mururoa-attack-de-nema-barikada-cz-spots-cz/",
+      "image": "",
+      "genre": "punk crust"
+    },
+    {
       "title": "The Nina Simone Experience: An Unforgettable Jazz Tribute",
       "date": "13.03.2027",
       "time": "19:00",
@@ -10033,6 +10193,16 @@
       "genre": "jazz"
     },
     {
+      "title": "DUB CLUB LIVE! Johnny Osbourne ☆ Lone Ranger ☆ Soul Stereo",
+      "date": "21.3.2027",
+      "time": "",
+      "venue": "Fuchs2",
+      "category": "hudba",
+      "url": "https://www.fuchs2.cz/events/dub-club-live-johnny-osbourne-lone-ranger-soul-stereo",
+      "image": "https://static.wixstatic.com/media/742259_71da96774bbe48f49403fc51fce00986~mv2.jpg",
+      "genre": "soul, reggae"
+    },
+    {
       "title": "Louis Armstrong Forever: Celebrating a Jazz Icon with Old Timers Jazz Band",
       "date": "22.03.2027",
       "time": "19:00",
@@ -10273,6 +10443,46 @@
       "genre": "rock"
     },
     {
+      "title": "Big Band Trumpets – Kings of Swing Tribute to Duke Ellington, Quincy Jones, Dizzy Gillespie, Glen Miller…",
+      "date": "01.04.2027",
+      "time": "19:00",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
+    },
+    {
+      "title": "Precedens",
+      "date": "01.04.2027",
+      "time": "20:00",
+      "venue": "Malostranská Beseda",
+      "category": "hudba",
+      "url": "https://goout.net/cs/precedens/szdxuqy/",
+      "image": "https://www.malostranska-beseda.cz/img-storage/club/program/grayscale/8_150x125/3ehfby8wci.Tom-Rozkovec-Precedens-2026.jpeg",
+      "genre": "rock, pop"
+    },
+    {
+      "title": "Ella Fitzgerald: The Voice of Jazz, Forever Resonating",
+      "date": "02.04.2027",
+      "time": "19:00",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
+    },
+    {
+      "title": "Swinging Melodies: A Journey through Unforgettable Jazz Performances",
+      "date": "02.04.2027",
+      "time": "21:15",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
+    },
+    {
       "title": "KONCERT",
       "date": "2.4.2027",
       "time": "20:00",
@@ -10281,6 +10491,26 @@
       "url": "https://www.modravopice.cz/akce/koncert-279/",
       "image": "https://www.modravopice.eu/art/plakat-default.jpg",
       "genre": ""
+    },
+    {
+      "title": "The Golden Voice: A Celebration of Tony Bennett",
+      "date": "03.04.2027",
+      "time": "19:00",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
+    },
+    {
+      "title": "Two Voices & Jazz Band: Romantic Night",
+      "date": "03.04.2027",
+      "time": "21:15",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
     },
     {
       "title": "THOMAS BERGERSEN LIVE – Europe Tour 2027",
@@ -10303,6 +10533,16 @@
       "genre": ""
     },
     {
+      "title": "Piano Legends Unite: A Tribute to Chick Corea, Herbie Hancock, and Oscar Peterson",
+      "date": "04.04.2027",
+      "time": "19:00",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
+    },
+    {
       "title": "Underøath + Saosin + I Promised The World",
       "date": "04.04.2027",
       "time": "20:00",
@@ -10313,6 +10553,26 @@
       "genre": ""
     },
     {
+      "title": "Melodic Journey with Louis Armstrong, Gershwin, Jobim presented by the Metropolitan Jazz Band",
+      "date": "05.04.2027",
+      "time": "19:00",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
+    },
+    {
+      "title": "The Nina Simone Experience: An Unforgettable Jazz Tribute",
+      "date": "06.04.2027",
+      "time": "19:00",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
+    },
+    {
       "title": "Anthrax + Kerry King + Sacred Reich",
       "date": "7.4.2027",
       "time": "",
@@ -10321,6 +10581,16 @@
       "url": "https://www.forumkarlin.cz/udalost/anthrax-kerry-king-sacred-reich",
       "image": "https://www.forumkarlin.cz/wp-content/uploads/2026/11/2400X800-EMPTY-1.jpg",
       "genre": ""
+    },
+    {
+      "title": "Legendary Pop Icons in Jazz: Adele / Lady Gaga / Amy Winehouse",
+      "date": "07.04.2027",
+      "time": "19:00",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
     },
     {
       "title": "breathe. (AUS)",
@@ -10363,6 +10633,16 @@
       "genre": "Koncert"
     },
     {
+      "title": "The Saxophone Legacy: Tribute to Coltrane, Getz, Rollins & Young",
+      "date": "08.04.2027",
+      "time": "19:00",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
+    },
+    {
       "title": "Festival Spectaculare: Janus Rasmussen live",
       "date": "8.4.2027",
       "time": "",
@@ -10381,6 +10661,26 @@
       "url": "https://cafevlese.cz/events/cowboy-hunters-uk/",
       "image": "",
       "genre": ""
+    },
+    {
+      "title": "Backside Big Band Plays the Greats: Ellington, Gillespie, Prima & Gershwin",
+      "date": "09.04.2027",
+      "time": "19:00",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
+    },
+    {
+      "title": "A Night of Jazz Legends: Backside Big Band Honors Ellington, Gillespie, Prima & Gershwin",
+      "date": "09.04.2027",
+      "time": "21:15",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
     },
     {
       "title": "MAKRO Czech Gastro Fest 2027",
@@ -10433,6 +10733,26 @@
       "genre": "Hiphop / Pop"
     },
     {
+      "title": "The Billie Holiday Tribute: A Journey into the Jazz Era",
+      "date": "10.04.2027",
+      "time": "19:00",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
+    },
+    {
+      "title": "Swingin' to the Jazz Age: The Ultimate Tribute Concert",
+      "date": "10.04.2027",
+      "time": "21:15",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
+    },
+    {
       "title": "KONCERT",
       "date": "10.4.2027",
       "time": "20:00",
@@ -10441,6 +10761,16 @@
       "url": "https://www.modravopice.cz/akce/koncert-259/",
       "image": "https://www.modravopice.eu/art/plakat-default.jpg",
       "genre": ""
+    },
+    {
+      "title": "THE BEST JAZZ FROM NEW ORLEANS: JJ JAZZMEN & LUCI RADECKA",
+      "date": "11.04.2027",
+      "time": "19:00",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
     },
     {
       "title": "Skinshape / UK",
@@ -10461,6 +10791,16 @@
       "url": "https://goout.net/cs/listky/ghostkid-follow-the-white-rabbit-tour/rbqmb/",
       "image": "https://goout.net/i/139/1397775-383.jpg",
       "genre": ""
+    },
+    {
+      "title": "Ella Fitzgerald: The Voice of Jazz, Forever Resonating",
+      "date": "12.04.2027",
+      "time": "19:00",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
     },
     {
       "title": "Pražský salonní orchestr",
@@ -10493,6 +10833,16 @@
       "genre": ""
     },
     {
+      "title": "Queens Sing the Blue Notes: A Tribute to Bessie Smith, Dinah Washington, Etta James, Janis Joplin",
+      "date": "13.04.2027",
+      "time": "19:00",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
+    },
+    {
       "title": "WITCH CLUB SATAN / NO + OTAY:ONII / CN + KRØYER / DK",
       "date": "14.04.2027",
       "time": "19:00",
@@ -10511,6 +10861,16 @@
       "url": "https://klub007strahov.cz/events/genital-shame-us/",
       "image": "",
       "genre": "BLACK METAL EXPERIMENT"
+    },
+    {
+      "title": "The Essence of French Chanson: A Tribute to Piaf, Aznavour, Brel, and more...",
+      "date": "14.04.2027",
+      "time": "19:00",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
     },
     {
       "title": "F2 LIVE x HEARTNOIZE: Eartheater",
@@ -10543,6 +10903,16 @@
       "genre": ""
     },
     {
+      "title": "The Ray Charles Experience by Lee Andrew Davison (USA)",
+      "date": "15.04.2027",
+      "time": "19:00",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
+    },
+    {
       "title": "LIVE NATION present Wednesday Campanela",
       "date": "15.4.2027",
       "time": "",
@@ -10561,6 +10931,26 @@
       "url": "https://futurum.musicbar.cz/program/lautr-2/",
       "image": "https://futurum.musicbar.cz/wp-content/uploads/2026/11/LAUTR-800x480.jpg",
       "genre": "rock"
+    },
+    {
+      "title": "The Nina Simone Experience: An Unforgettable Jazz Tribute",
+      "date": "16.04.2027",
+      "time": "19:00",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
+    },
+    {
+      "title": "The Beatles Groove: A Jazz Tribute",
+      "date": "16.04.2027",
+      "time": "21:15",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
     },
     {
       "title": "The World of Hans Zimmer – A New Dimension",
@@ -10613,6 +11003,26 @@
       "genre": "Elektronická hudba"
     },
     {
+      "title": "Remembering Sinatra: A Timeless Tribute",
+      "date": "17.04.2027",
+      "time": "19:00",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
+    },
+    {
+      "title": "Swingin’ with Sinatra",
+      "date": "17.04.2027",
+      "time": "21:15",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
+    },
+    {
       "title": "KONCERT",
       "date": "17.4.2027",
       "time": "20:00",
@@ -10663,6 +11073,16 @@
       "genre": "Hiphop"
     },
     {
+      "title": "Louis Armstrong Forever: Celebrating a Jazz Icon with Old Timers Jazz Band",
+      "date": "18.04.2027",
+      "time": "19:00",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
+    },
+    {
       "title": "Edith Piaf: Dnes nechci spát sama",
       "date": "18.04.2027",
       "time": "20:00",
@@ -10683,6 +11103,16 @@
       "genre": "Elektronická"
     },
     {
+      "title": "Jazz Treasures: A Tribute Concert to the American Jazz Masters",
+      "date": "19.04.2027",
+      "time": "19:00",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
+    },
+    {
       "title": "Heroes of Marvel",
       "date": "20.4.2027",
       "time": "",
@@ -10691,6 +11121,16 @@
       "url": "https://www.forumkarlin.cz/udalost/heroes-of-marvel",
       "image": "https://www.forumkarlin.cz/wp-content/uploads/2026/12/CSP26_Marvel_ForumKarlin_PhotoBanner_2400x800.jpg",
       "genre": "Klasická"
+    },
+    {
+      "title": "The Ray Charles Experience by Lee Andrew Davison (USA)",
+      "date": "20.04.2027",
+      "time": "19:00",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
     },
     {
       "title": "Chase Atlantic — DON’T LOOK DOWN TOUR",
@@ -10723,6 +11163,16 @@
       "genre": "Metal"
     },
     {
+      "title": "The Billie Holiday Tribute: A Journey into the Jazz Era",
+      "date": "21.04.2027",
+      "time": "19:00",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
+    },
+    {
       "title": "VANGELIS Original Symphonic Concert",
       "date": "21.4.2027",
       "time": "19:00",
@@ -10743,6 +11193,16 @@
       "genre": "rock, pop"
     },
     {
+      "title": "Tribute to Jazz Legends: Timeless Melodies",
+      "date": "22.04.2027",
+      "time": "19:00",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
+    },
+    {
       "title": "Vapors of Morphine / US",
       "date": "22.4.2027",
       "time": "19:00",
@@ -10761,6 +11221,26 @@
       "url": "https://cafevlese.cz/events/jack-kays-and-his-band-us-2/",
       "image": "",
       "genre": ""
+    },
+    {
+      "title": "Bohemia Big Band: Tribute to Glenn Miller, Duke Ellington, Benny Goodman...",
+      "date": "23.04.2027",
+      "time": "19:00",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
+    },
+    {
+      "title": "Timeless Jazz: Bohemia Big Band Pays Tribute to Gershwin, Basie & Miller",
+      "date": "23.04.2027",
+      "time": "21:15",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
     },
     {
       "title": "ANNA K. – ČESKÝ NÁRODNÍ SYMFONICKÝ ORCHESTR",
@@ -10793,6 +11273,26 @@
       "genre": ""
     },
     {
+      "title": "The Ray Charles Experience by Lee Andrew Davison (USA)",
+      "date": "24.04.2027",
+      "time": "19:00",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
+    },
+    {
+      "title": "Masters of Groove: Jazz, Soul & Funk with Lee Andrew Davison (USA)",
+      "date": "24.04.2027",
+      "time": "21:15",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
+    },
+    {
       "title": "MIDI LIDI - křest alba, které se bude jmenovat a vyjde",
       "date": "24.04.2027",
       "time": "20:00",
@@ -10823,6 +11323,26 @@
       "genre": ""
     },
     {
+      "title": "Big Band Trumpets – Kings of Swing Tribute to Duke Ellington, Quincy Jones, Dizzy Gillespie, Glen Miller…",
+      "date": "25.04.2027",
+      "time": "19:00",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
+    },
+    {
+      "title": "Tribute to the Birth of Modern Jazz: From 1940s Bebop to 1950s Hard Bop",
+      "date": "26.04.2027",
+      "time": "19:00",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
+    },
+    {
       "title": "Pražský salonní orchestr",
       "date": "26.4.2027",
       "time": "15:00",
@@ -10833,6 +11353,26 @@
       "genre": ""
     },
     {
+      "title": "Legendary Pop Icons in Jazz: Adele / Lady Gaga / Amy Winehouse",
+      "date": "27.04.2027",
+      "time": "19:00",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
+    },
+    {
+      "title": "Timeless Legends: Celebrating the Legacy of Michael Jackson, AC Jobim, Herbie Hancock, and Duke Ellington",
+      "date": "28.04.2027",
+      "time": "19:00",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
+    },
+    {
       "title": "HolyBrune / FR",
       "date": "28.4.2027",
       "time": "22:40",
@@ -10841,6 +11381,36 @@
       "url": "https://cargogallery.cz/akce/holybrune-fr/",
       "image": "https://cargogallery.cz/wp-content/uploads/2026/12/HolyBrune_1600x550_web-756x454.jpg",
       "genre": "r&b, soul, funk"
+    },
+    {
+      "title": "Piano Legends Unite: A Tribute to Chick Corea, Herbie Hancock, and Oscar Peterson",
+      "date": "29.04.2027",
+      "time": "19:00",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
+    },
+    {
+      "title": "Ella Fitzgerald: The Voice of Jazz, Forever Resonating",
+      "date": "30.04.2027",
+      "time": "19:00",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
+    },
+    {
+      "title": "Swinging Melodies: A Journey through Unforgettable Jazz Performances",
+      "date": "30.04.2027",
+      "time": "21:15",
+      "venue": "Reduta Jazz Club",
+      "category": "hudba",
+      "url": "https://www.redutajazzclub.cz/program-cs",
+      "image": "",
+      "genre": "jazz"
     },
     {
       "title": "The Lord of the Rings: The Fellowship of the Ring in Concert",
@@ -11713,6 +12283,16 @@
       "genre": ""
     },
     {
+      "title": "ELECTRO SYMPHONY: Orchestra dance party",
+      "date": "29.5.2027",
+      "time": "20:00",
+      "venue": "O2 Arena",
+      "category": "hudba",
+      "url": "https://www.o2universum.cz/events/electro-symphony-orchestra-dance-party/",
+      "image": "https://www.o2arena.cz/wp-content/uploads/2026/12/1080x1080.png",
+      "genre": ""
+    },
+    {
       "title": "KONCERT",
       "date": "29.5.2027",
       "time": "20:00",
@@ -12393,6 +12973,16 @@
       "genre": ""
     },
     {
+      "title": "KONCERT",
+      "date": "1.10.2027",
+      "time": "20:00",
+      "venue": "Modrá Vopice",
+      "category": "hudba",
+      "url": "https://www.modravopice.cz/akce/koncert-326/",
+      "image": "https://www.modravopice.eu/art/plakat-default.jpg",
+      "genre": ""
+    },
+    {
       "title": "Ben Cristovao 2027 – BIG BANG 2",
       "date": "2.10.2027",
       "time": "20:00",
@@ -12440,16 +13030,6 @@
       "category": "hudba",
       "url": "https://goout.net/cs/young-sparks-and-petr-kus-a-famy/szpfmmy/",
       "image": "https://goout.net/i/140/1404033-800.jpg",
-      "genre": ""
-    },
-    {
-      "title": "KONCERT",
-      "date": "7.10.2027",
-      "time": "20:00",
-      "venue": "Modrá Vopice",
-      "category": "hudba",
-      "url": "https://www.modravopice.cz/akce/koncert-338/",
-      "image": "https://www.modravopice.eu/art/plakat-default.jpg",
       "genre": ""
     },
     {
@@ -12559,16 +13139,6 @@
       "venue": "Modrá Vopice",
       "category": "hudba",
       "url": "https://www.modravopice.cz/akce/koncert-310/",
-      "image": "https://www.modravopice.eu/art/plakat-default.jpg",
-      "genre": ""
-    },
-    {
-      "title": "KONCERT",
-      "date": "22.10.2027",
-      "time": "20:00",
-      "venue": "Modrá Vopice",
-      "category": "hudba",
-      "url": "https://www.modravopice.cz/akce/koncert-339/",
       "image": "https://www.modravopice.eu/art/plakat-default.jpg",
       "genre": ""
     },
@@ -12901,26 +13471,6 @@
       "url": "https://www.o2universum.cz/events/gregorian-the-magical-christmas-tour-2027/",
       "image": "https://www.o2arena.cz/wp-content/uploads/2026/10/gregorian-o2-banner-1080x1080-1.jpg",
       "genre": ""
-    },
-    {
-      "title": "SALO / X-RAY: Roklem ☆ Sebalo ☆ Silhouette ☆ Malcuth ☆ Facutum ☆ Fizzy ☆ Alyaz",
-      "date": "19.12.2027",
-      "time": "",
-      "venue": "Fuchs2",
-      "category": "hudba",
-      "url": "https://www.fuchs2.cz/events/salo-x-ray-roklem-sebalo-silhouette-malcuth-facutum-fizzy-alyaz",
-      "image": "https://static.wixstatic.com/media/742259_942d5daa7afe4d7296b27e01e70b6312~mv2.jpg",
-      "genre": ""
-    },
-    {
-      "title": "NIGHT RIDER: DJ Godfather ☆ Barbora ☆ Footclan ☆ Ryu",
-      "date": "19.12.2027",
-      "time": "",
-      "venue": "Fuchs2",
-      "category": "hudba",
-      "url": "https://www.fuchs2.cz/events/night-rider-dj-godfather-barbora-footclan-ryu",
-      "image": "https://static.wixstatic.com/media/742259_6faddf059aa645748ba543416f48ebd2~mv2.jpg",
-      "genre": "house, breakbeat, electro"
     },
     {
       "title": "TURNAJ MISTRŮ",
